@@ -10,8 +10,19 @@ I want to plan a summer trip in Europe. I live in Breda, the Netherlands. My ini
 - All destinations should be reachable by public transport
 - Luxembourg: brief visit (1 night max), focus on seeing friend
 - Switzerland/Zurich: 2 nights — see friend in Zurich + a day trip to one beautiful Alpine peak (e.g., Jungfraujoch, Pilatus, Rigi, or Titlis). Keep it short since Switzerland is expensive.
-- France: majority of the trip (6-7 nights) — Paris is a must, plus another city (e.g., Strasbourg, Lyon, or another city that connects well to the route)
-- The route should form a logical loop: Breda → Maastricht → Luxembourg → (France or Switzerland) → (France or Switzerland) → Paris → Breda
+- France: Strasbourg only (1-2 nights) — fits naturally between Luxembourg and Zurich
+- Austria: 1-2 nights — enjoy Alpine lakes on the way back. Suggestions:
+  - Achensee (Tyrol) — "Fjord of the Alps", turquoise water, ~4h from Zurich via Jenbach, excellent public transport
+  - Zell am See — crystal-clear lake with glacier backdrop, directly on the main rail line, ~6h from Zurich
+  - Hallstatt — iconic UNESCO village, ~7.5h from Zurich (ferry + train), most scenic but longest travel
+  - Wolfgangsee — Sound of Music scenery, Schafbergbahn summit ride, reachable via Salzburg
+- Germany: 1-2 nights — natural stopover on the train corridor from Austria back to NL. Suggestions:
+  - Munich — every train from Austria passes through here (~1.5h from Salzburg), English Garden, Marienplatz, beer garden culture
+  - Nuremberg — directly on the Munich→Frankfurt ICE line (~1h10m from Munich), Imperial Castle, medieval old town, Nuremberg Trials Memorial, underrated and less touristy
+  - Cologne — last major German city before NL (~1h from Frankfurt), cathedral right at the station, Kölsch beer culture, ~2h to Breda
+  - Frankfurt — biggest German rail hub, Römerberg old town, apple wine in Sachsenhausen, direct ICE to Amsterdam
+- UPDATED: We decided NOT to go through Paris. The Zurich→Paris train goes back through Strasbourg, which is redundant. Instead, from Zurich we head east into Austria, then north through Germany back to NL — a more natural loop.
+- The route should form a logical loop: Breda → Maastricht → Luxembourg → Strasbourg → Zurich → Austria → Germany → Breda
 - All legs should be reachable by train in under 4-5 hours
 - I want to know the exact timing for each destination and the total duration of the trip
 - I want to know the best way to travel to each destination
