@@ -5,16 +5,16 @@
 | Detail        | Info                                                                        |
 | ------------- | --------------------------------------------------------------------------- |
 | **Travelers** | 2 adults (Vietnamese, NL permanent residents — no visa needed for Schengen) |
-| **Duration**  | 10 nights / 11 days                                                         |
-| **Dates**     | Saturday June 6 – Tuesday June 16, 2026                                     |
+| **Duration**  | 9 nights / 10 days                                                          |
+| **Dates**     | Saturday June 6 – Monday June 15, 2026                                      |
 | **Style**     | Train-based, mix of city culture, alpine scenery, and local cuisine         |
 | **Start/End** | Breda, Netherlands                                                          |
 
 ## Route Summary
 
-**Breda → Maastricht → Luxembourg City → Strasbourg → Zurich → Achensee → Munich → Cologne → Breda**
+**Breda → Maastricht → Luxembourg City → Strasbourg → Zurich → Achensee → Munich → Breda**
 
-This route forms a logical clockwise loop: south through the Benelux, east through Alsace, into Switzerland, then east into the Austrian Alps, north through Bavaria and the Rhineland, and home.
+This route forms a logical clockwise loop: south through the Benelux, east through Alsace, into Switzerland, then east into the Austrian Alps, north through Bavaria, and home.
 
 | #   | City            | Nights        | Dates                   | Purpose                                     |
 | --- | --------------- | ------------- | ----------------------- | ------------------------------------------- |
@@ -24,10 +24,9 @@ This route forms a logical clockwise loop: south through the Benelux, east throu
 | 4   | Zurich          | 2             | Tue Jun 9 – Thu Jun 11  | Visit friend + Alpine day trip (Pilatus)    |
 | 5   | Achensee        | 2             | Thu Jun 11 – Sat Jun 13 | Alpine lake relaxation, "Fjord of the Alps" |
 | 6   | Munich          | 2             | Sat Jun 13 – Mon Jun 15 | Bavarian culture, beer gardens, sightseeing |
-| 7   | Cologne         | 1             | Mon Jun 15 – Tue Jun 16 | Cathedral, Kölsch beer, last stop before NL |
-| —   | Breda           | —             | Tue Jun 16              | Return home                                 |
+| —   | Breda           | —             | Mon Jun 15              | Return home (evening)                       |
 
-**Total: 10 nights (Sat Jun 6 – Tue Jun 16), matching the requested duration.**
+**Total: 9 nights (Sat Jun 6 – Mon Jun 15).**
 
 ### Why this route order?
 
@@ -36,10 +35,9 @@ This route forms a logical clockwise loop: south through the Benelux, east throu
 3. **Strasbourg → Zurich** via Basel (~3.5h) keeps the loop going east.
 4. **Zurich → Achensee** via Innsbruck & Jenbach (~4h) enters the Austrian Alps.
 5. **Achensee → Munich** via Jenbach (~2.5h) is a short hop into Bavaria.
-6. **Munich → Cologne** by ICE (~4h 30m) heads north through Germany.
-7. **Cologne → Breda** (~2h 15m) closes the loop back to the Netherlands.
+6. **Munich → Breda** by ICE via Cologne/Eindhoven (~7-8h with transfers) heads home.
 
-All legs are under 5 hours by train. No backtracking — a true loop.
+All legs are manageable by train. No backtracking — a true loop.
 
 ### Why Achensee as the Austrian stop?
 
@@ -381,97 +379,62 @@ Check weather the evening before (Day 4) using:
 
 ---
 
-### Day 10 — Monday, June 15: Munich → Cologne
-*Cross Germany by high-speed train*
+### Day 10 — Monday, June 15: Munich → Breda
+*Travel day — heading home*
 
-- **08:30** Breakfast, pack, check out
-- **09:30** Any last-minute sightseeing or shopping
+- **08:00** Breakfast, pack, check out
+- **09:00** Any last-minute sightseeing or shopping
   - Quick visit to any missed highlight, or browse the shops around Marienplatz
   - Pick up Bavarian souvenirs: Lebkuchen (gingerbread), Weißwurst mustard, beer stein
-- **11:00** Depart Munich Hbf by ICE to Cologne (Köln Hbf)
-  - ~4h 30m direct ICE, or ~4h via Nuremberg/Frankfurt
+- **10:00** Depart Munich Hbf by ICE toward the Netherlands
+  - **Route**: Munich → Cologne (~4h 30m ICE), Cologne → Eindhoven (~1h 30m ICE), Eindhoven → Breda (~25 min NS Sprinter)
   - Book on bahn.de — Sparpreis tickets from €17.90 when booked early
   - Enjoy the scenery: the ICE follows the Rhine valley in the final stretch — castles, vineyards, and river views
-- **~15:30** Arrive Köln Hbf
-  - Step out of the station and the **Kölner Dom** (Cologne Cathedral) is RIGHT THERE — one of the most dramatic arrivals in Europe
-- **15:45** Check in to hotel (stay near the Altstadt/old town)
-- **16:00–18:00** Cologne Cathedral & surroundings
-  - **Kölner Dom** — Gothic masterpiece, free entry (tower climb €6, 533 steps)
-  - UNESCO World Heritage Site, took 632 years to complete (1248–1880)
-  - Walk to the Hohenzollernbrücke (Love Lock Bridge) for views of the cathedral and Rhine
-- **18:30** Evening Kölsch beer crawl
-  - Cologne's unique beer tradition: small 0.2L glasses (Stangen) served by surly waiters (Köbes) who keep bringing more until you put your coaster on top
-  - **Top pick**: *Früh am Dom* (Am Hof 12-18) — right next to the cathedral, classic Kölsch house, try Himmel un Ääd (black pudding with apple and mashed potato) (~€12-20/pp)
-  - **Atmospheric**: *Peters Brauhaus* (Mühlengasse 1) — cozy traditional Brauhaus with dark wood interiors, hearty Rhineland food (~€12-20/pp)
-  - **Local favorite**: *Päffgen* (Friesenstraße 64-66) — family-run brewery, unfiltered Kölsch straight from the barrel, unpretentious (~€10-18/pp)
-- **20:30** Evening stroll along the Rhine promenade
-  - Beautiful sunset views over the river with the cathedral silhouette
-
-**Accommodation**: Hotel in Cologne Altstadt (1 night)
-**Meals**: Breakfast in Munich, dinner in Cologne
-
----
-
-### Day 11 — Tuesday, June 16: Cologne → Breda
-*Return home*
-
-- **08:30** Breakfast at hotel
-- **09:30** Morning in Cologne — last sights
-  - **Schokoladenmuseum** (Chocolate Museum, Am Schokoladenmuseum 1a) — interactive chocolate-making exhibits, chocolate fountain with free samples (~€14/person). Opens 10:00.
-  - Or: Walk through the Belgian Quarter (Belgisches Viertel) — hip cafés, boutiques, street art
-  - Or: Quick visit to Museum Ludwig (modern art, great Pop Art collection, €13) right next to the cathedral
-- **12:00** Light lunch before departure
-  - *Salon Schmitz* (Aachener Straße 28) — stylish café/restaurant in the Belgian Quarter (~€10-18/pp)
-  - Or: grab a Flammkuchen or currywurst at the station
-- **13:00** Depart Cologne by train toward Breda
-  - Option A: ICE Köln → Eindhoven (~1h 30m), then NS Sprinter to Breda (~25 min) — total ~2h 15m
-  - Option B: IC Köln → Venlo → Eindhoven → Breda (~2h 30m)
-  - Option C: Flixbus Köln → Breda (~3h, budget option ~€12-20)
-- **~15:15** Arrive Breda — home!
+  - ~30-45 min transfer in Cologne — enough time to step outside the station for a quick look at the **Kölner Dom** (Cologne Cathedral) right across the square
+- **~14:30** Arrive Köln Hbf — quick transfer (or stretch your legs and see the cathedral facade)
+- **~16:00** Arrive Eindhoven, connect to NS Sprinter
+- **~16:30** Arrive Breda — home by Monday evening!
 
 ---
 
 ## Budget Estimate (Per Person)
 
-| Category                                            | Estimated Cost (€) | Notes                                                  |
-| --------------------------------------------------- | -----------------: | ------------------------------------------------------ |
-| **Transport**                                       |                    |                                                        |
-| Breda → Maastricht                                  |                 23 | NS Intercity (OV-chipkaart, no reservation)            |
-| Maastricht → Luxembourg                             |                 30 | Via Liège-Guillemins (~3h)                             |
-| Luxembourg → Strasbourg                             |                 25 | TER via Metz (~2h 15m)                                 |
-| Strasbourg → Zurich                                 |                 50 | TER to Basel + SBB to Zurich (advance)                 |
-| Zurich → Jenbach                                    |                 45 | ÖBB/SBB EC via Innsbruck (~3h 40m + 25m)               |
-| Jenbach → Achensee (bus)                            |                  5 | VVT Bus 4080 (~20 min)                                 |
-| Achensee → Munich                                   |                 30 | Bus to Jenbach + ÖBB/DB via Innsbruck (~2.5h total)    |
-| Munich → Cologne (ICE)                              |                 30 | DB Sparpreis advance booking on bahn.de                |
-| Cologne → Breda                                     |                 22 | ICE to Eindhoven + NS to Breda                         |
-| Local transport (buses, trams)                      |                 25 | Zurich day pass CHF 14, Innsbruck/Munich/Cologne local |
-| **Subtotal Transport**                              |            **285** |                                                        |
-|                                                     |                    |                                                        |
-| **Accommodation** (per person, sharing double room) |                    |                                                        |
-| Luxembourg (1 night)                                |                 60 | Budget hotel ~€120/room                                |
-| Strasbourg (2 nights)                               |                100 | ~€100/room/night                                       |
-| Zurich (2 nights)                                   |                160 | ~€160/room/night (Switzerland is expensive)            |
-| Achensee (2 nights)                                 |                 90 | ~€90/room/night (Tirolean guesthouse/hotel)            |
-| Munich (2 nights)                                   |                100 | ~€100/room/night                                       |
-| Cologne (1 night)                                   |                 45 | ~€90/room                                              |
-| **Subtotal Accommodation**                          |            **555** |                                                        |
-|                                                     |                    |                                                        |
-| **Food**                                            |                    |                                                        |
-| 11 days × ~€45/day                                  |                495 | Mix of restaurants, beer gardens, markets, bakeries    |
-|                                                     |                    |                                                        |
-| **Activities**                                      |                    |                                                        |
-| Pilatus Golden Round Trip                           |                100 | ~CHF 100 (Plan B: ~€80; Plan C: ~€40)                  |
-| Rofan Cable Car (Achensee)                          |                 33 | ~€30-36 round trip                                     |
-| Achensee boat cruise                                |                 18 | Round trip on the lake                                 |
-| Batorama boat (Strasbourg)                          |                 15 |                                                        |
-| Cologne Cathedral tower                             |                  6 |                                                        |
-| Munich museum (1-2)                                 |                 15 | Alte Pinakothek Sunday rate or BMW Museum              |
-| Other entries/tips                                  |                 25 |                                                        |
-| **Subtotal Activities**                             |            **212** |                                                        |
-|                                                     |                    |                                                        |
-| **TOTAL PER PERSON**                                |        **~€1,547** |                                                        |
-| **TOTAL FOR 2 PERSONS**                             |        **~€3,094** |                                                        |
+| Category                                            | Estimated Cost (€) | Notes                                               |
+| --------------------------------------------------- | -----------------: | --------------------------------------------------- |
+| **Transport**                                       |                    |                                                     |
+| Breda → Maastricht                                  |                 23 | NS Intercity (OV-chipkaart, no reservation)         |
+| Maastricht → Luxembourg                             |                 30 | Via Liège-Guillemins (~3h)                          |
+| Luxembourg → Strasbourg                             |                 25 | TER via Metz (~2h 15m)                              |
+| Strasbourg → Zurich                                 |                 50 | TER to Basel + SBB to Zurich (advance)              |
+| Zurich → Jenbach                                    |                 45 | ÖBB/SBB EC via Innsbruck (~3h 40m + 25m)            |
+| Jenbach → Achensee (bus)                            |                  5 | VVT Bus 4080 (~20 min)                              |
+| Achensee → Munich                                   |                 30 | Bus to Jenbach + ÖBB/DB via Innsbruck (~2.5h total) |
+| Munich → Breda (via Cologne)                        |                 52 | DB Sparpreis ICE + NS Sprinter                      |
+| Local transport (buses, trams)                      |                 25 | Zurich day pass CHF 14, Innsbruck/Munich local      |
+| **Subtotal Transport**                              |            **285** |                                                     |
+|                                                     |                    |                                                     |
+| **Accommodation** (per person, sharing double room) |                    |                                                     |
+| Luxembourg (1 night)                                |                 60 | Budget hotel ~€120/room                             |
+| Strasbourg (2 nights)                               |                100 | ~€100/room/night                                    |
+| Zurich (2 nights)                                   |                160 | ~€160/room/night (Switzerland is expensive)         |
+| Achensee (2 nights)                                 |                 90 | ~€90/room/night (Tirolean guesthouse/hotel)         |
+| Munich (2 nights)                                   |                100 | ~€100/room/night                                    |
+| **Subtotal Accommodation**                          |            **510** |                                                     |
+|                                                     |                    |                                                     |
+| **Food**                                            |                    |                                                     |
+| 10 days × ~€45/day                                  |                450 | Mix of restaurants, beer gardens, markets, bakeries |
+|                                                     |                    |                                                     |
+| **Activities**                                      |                    |                                                     |
+| Pilatus Golden Round Trip                           |                100 | ~CHF 100 (Plan B: ~€80; Plan C: ~€40)               |
+| Rofan Cable Car (Achensee)                          |                 33 | ~€30-36 round trip                                  |
+| Achensee boat cruise                                |                 18 | Round trip on the lake                              |
+| Batorama boat (Strasbourg)                          |                 15 |                                                     |
+| Munich museum (1-2)                                 |                 15 | Alte Pinakothek Sunday rate or BMW Museum           |
+| Other entries/tips                                  |                 25 |                                                     |
+| **Subtotal Activities**                             |            **206** |                                                     |
+|                                                     |                    |                                                     |
+| **TOTAL PER PERSON**                                |        **~€1,451** |                                                     |
+| **TOTAL FOR 2 PERSONS**                             |        **~€2,902** |                                                     |
 
 ### Money-Saving Tips
 - Book DB ICE tickets (Munich→Cologne) on bahn.de 3 months in advance — Sparpreis from €17.90
@@ -498,7 +461,7 @@ Early-to-mid June is early summer in Central Europe with average highs of 20-25�
 | **Achensee lake day** (Day 7)         | MEDIUM — swimming/hiking less fun in rain          | Rofan cable car (dramatic in clouds), Achensee Museum, or bus to Jenbach/Zillertal |
 | **Rofan Cable Car** (Day 7)           | LOW — operates in most conditions                  | Views may be limited in fog; cable car closes in high winds/thunderstorms          |
 | **Englischer Garten** (Day 9)         | LOW — mostly outdoor but parks are fine in drizzle | Move to a museum morning (Alte Pinakothek, Deutsches Museum)                       |
-| **Cologne Rhine walk** (Day 10)       | LOW — short outdoor segment                        | Schokoladenmuseum, Museum Ludwig, or shelter in a Brauhaus                         |
+| **Munich → Breda travel** (Day 10)    | N/A — indoor train travel                          | N/A                                                                                |
 
 **Weather apps to install before the trip:**
 - **MeteoSwiss** — best for Swiss Alps (Pilatus decision)
@@ -522,7 +485,7 @@ Early-to-mid June is early summer in Central Europe with average highs of 20-25�
 
 ## Key Bookings to Make in Advance
 
-1. **DB ICE** Munich → Cologne (3 months ahead, bahn.de — Sparpreis from €17.90)
+1. **DB ICE** Munich → Cologne → Eindhoven (3 months ahead, bahn.de — Sparpreis from €17.90)
 2. **ÖBB** Zurich → Innsbruck/Jenbach (2-3 months ahead, oebb.at — Sparschiene deals)
 3. **Pilatus Golden Round Trip** tickets (can often buy day-of, but check pilatus.ch)
 4. **Hotels** throughout (earlier = better prices, especially Achensee in summer)
