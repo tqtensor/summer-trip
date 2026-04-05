@@ -80,20 +80,20 @@
 - Duration: ~70 min
 - Rarely cancelled; heavy thunderstorms may cause brief delays
 
-### Versailles Gardens
-- Open daily, free most days (fountain shows €10 on weekends)
-- In rain: Palace interior, Gallery of Coaches, Grand/Petit Trianon interiors all provide shelter
-- Palace is crowded on rainy days — expect longer interior queues
+### Achensee, Austria — Lake Activities
+- Swimming and boat trips weather-dependent; Achensee Schiffahrt ferries run rain or shine but less enjoyable
+- Backup: Notburga Museum in Eben am Achensee, or take the Rofan cable car (operates in most weather; summit views may be clouded)
+- Indoor option: Atoll Achensee water park (swimming, sauna, wellness)
 
-### Paris Seine Cruise
-- Bateaux Mouches: covered lower deck, open upper deck
-- Operates year-round, rain or shine
-- Best moved to a clear evening for photos
+### Munich, Germany — Outdoor Plans
+- English Garden and beer gardens are weather-dependent
+- Backup: Alte Pinakothek, Deutsches Museum, BMW Welt (all indoors, excellent rainy-day options)
+- Viktualienmarkt has some covered sections but is best in dry weather
 
-### Paris Eiffel Tower
-- Operates in most weather; summit closes in very high winds or lightning
-- Stairs to 2nd floor remain open longer than summit lift
-- Summer hours (July): 9:00–00:45 — plenty of evening time slots available
+### Cologne, Germany — Cathedral & Old Town
+- Cologne Cathedral is indoors; not weather-dependent
+- Museum Ludwig, Chocolate Museum, and Romano-Germanic Museum all provide indoor alternatives
+- Rhein river walks best in dry weather; Kölsch pub crawl is entirely indoors
 
 ## July Weather Averages by City
 
@@ -105,6 +105,8 @@
 | Zurich         | 25°C     | 15°C    | 12        | 130mm        |
 | Lucerne        | 24°C     | 14°C    | 14        | 155mm        |
 | Pilatus summit | 10°C     | 4°C     | 15        | 200mm+       |
-| Paris          | 26°C     | 16°C    | 8         | 55mm         |
+| Achensee       | 23°C     | 12°C    | 13        | 140mm        |
+| Munich         | 24°C     | 14°C    | 12        | 120mm        |
+| Cologne        | 24°C     | 14°C    | 10        | 75mm         |
 
-*Note: Web search was blocked during research. Data based on established climate knowledge (up to May 2025). Verify real-time conditions using MeteoSwiss and Météo-France apps during the trip.*
+*Note: Data based on established climate knowledge (up to May 2025). Verify real-time conditions using MeteoSwiss, ZAMG (Austria), and DWD (Germany) apps/websites during the trip.*

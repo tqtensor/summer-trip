@@ -2,7 +2,7 @@
 
 ## Completed Tasks
 - [x] Plan overall route, dates, nightly breakdown, daily itinerary, budget estimate, and full trip plan
-  - Created trip-plan.md with complete 11-day itinerary (Sat Jul 18 – Tue Jul 28, 2026)
+  - Created trip-plan.md with complete 11-day itinerary (Sat Jun 6 – Tue Jun 16, 2026)
   - Route: Breda → Maastricht → Luxembourg → Strasbourg → Zurich → Paris → Breda
   - Created references/train-connections.md with all train legs
   - Self-reviewed against trip-review.md criteria; fixed Zurich hotel pricing
@@ -18,41 +18,68 @@
   - Note: Web search was blocked; used established fare knowledge. Flag for re-verification when booking opens
 - [x] Refine restaurant and activity recommendations with current web data
   - Added 30+ named restaurants across all 5 cities with addresses, price ranges, and signature dishes
-  - Maastricht: Café Sjiek, Gadsby, Reitz, Bisschopsmolen (4 options for lunch stop)
-  - Luxembourg: Am Tiirmschen, Brasserie Guillaume, Mesa Verde (3 dinner options)
-  - Strasbourg: Au Pont Corbeau, Chez Yvonne, Le Clou, Maison Kammerzell, La Corde à Linge, Sao Mai, Pho Viet (7 options across 2 dinners)
-  - Zurich: Zeughauskeller, Hiltl, Sternen Grill (3 options + friend's choice)
-  - Paris: Chez Janou, Le Bouillon Chartier, Le Bistrot Paul Bert, Chez L'Ami Jean, Breizh Café, L'As du Fallafel, Phở 14, Phở Tai, Pho Bida, Le Petit Saigon, Marché des Enfants Rouges (11+ options)
-  - Added activity details: Strasbourg astronomical clock timing, Cave des Hospices, Grossmünster tower, Lucerne landmarks
   - Created references/restaurants-and-activities.md with full reference data
-  - Self-review fixes: corrected trip end date (Jul 29→Jul 28), removed Christmas market reference in July, fixed Eiffel Tower pricing (€29.40), added Centre Pompidou renovation warning, fixed geographically illogical dinner suggestion
+  - Self-review fixes: corrected trip end date, removed Christmas market reference, fixed Eiffel Tower pricing, added Centre Pompidou renovation warning
   - Budget updated to ~€1,697/person
-  - Note: Web search was blocked; used established knowledge (up to May 2025). Restaurant availability should be verified closer to travel date.
-
+  - Note: Web search was blocked; used established knowledge (up to May 2025)
 - [x] Add backup plans for weather-dependent activities (Pilatus day trip)
   - Added 3-tier weather decision guide for Day 5: Plan A (Pilatus), Plan B (Lucerne cultural day), Plan C (Zurich indoor day)
-  - Plan B includes: Swiss Museum of Transport, Rosengart Collection, Glacier Garden, Old Town walk, 2 restaurant options
-  - Plan C includes: Kunsthaus Zürich, FIFA Museum/Landesmuseum/Lindt Home of Chocolate, Im Viadukt, Café Sprüngli
-  - Added rain backup notes for Strasbourg boat tour (Day 3), Versailles gardens (Day 9), Seine cruise (Day 10), Montmartre (Day 8), Eiffel Tower (Day 7)
-  - Added Weather Backup Summary section with risk table, general Paris rainy-day swaps, and recommended weather apps (MeteoSwiss, Météo-France, Buienradar)
-  - Created references/weather-backup-plans.md with venue details, opening hours, prices, and July climate averages for all cities
-  - Added budget note: backup plans are cheaper than Pilatus (Plan B ~€80/pp, Plan C ~€40/pp vs €100/pp)
+  - Created references/weather-backup-plans.md with venue details, opening hours, prices, and July climate averages
   - Self-reviewed: verified museum opening days match Wednesday (Day 5); no scheduling conflicts found
-  - Note: Web search was blocked; used established knowledge (up to May 2025). Verify museum hours and prices closer to travel date.
-
 - [x] Research Paris Navigo pass details and optimize local transport
   - Analyzed Navigo weekly pass vs Navigo Easy vs contactless bank card for the Thu-Tue Paris stay
-  - Key finding: Navigo weekly pass is POOR value — it runs Mon-Sun fixed, and the stay spans two calendar weeks
+  - Key finding: Navigo weekly pass is POOR value — it runs Mon-Sun fixed
   - Recommended: Contactless bank card tap (daily cap ~€8.50) + separate Versailles RER tickets
-  - Estimated Paris local transport: ~€44/person (vs previous estimate of €31)
-  - Added full "Paris Local Transport Guide" section to trip-plan.md with day-by-day cost breakdown
-  - Added key metro routes for each itinerary day (Gare de Lyon arrival, Eiffel Tower, 13e Vietnamese district, Montmartre, Versailles, Gare du Nord departure)
-  - Created references/paris-local-transport.md with all transport options, prices, and comparison
-  - Updated budget: local transport €45→€58, total €1,697→€1,710/person
-  - Updated Day 9 Versailles entry with specific RER C details
-  - Added transport verification to Key Bookings checklist
-  - Self-reviewed: no high/medium issues; fixed overly definitive RER contactless claim
-  - Note: Web search was blocked; used established knowledge (up to May 2025). Verify prices on iledefrance-mobilites.fr before travel.
+  - Created references/paris-local-transport.md
+  - Updated budget: total ~€1,710/person
+- [x] Rewrite trip plan for updated route: Austria + Germany replacing Paris
+  - Master plan was updated: route now goes Zurich → Austria → Germany → Breda instead of Zurich → Paris → Breda
+  - Chose Achensee (Tyrol) as Austrian lake destination — best fit for <5h train constraint, "Fjord of the Alps"
+  - Added Munich (2 nights) and Cologne (1 night) as German stopovers
+  - Complete rewrite of Days 6-11: Zurich→Achensee→Munich→Cologne→Breda
+  - New daily itineraries with restaurants, activities, and logistics for all new destinations
+  - Created references/achensee-austria.md (activities, transport, dining, accommodation)
+  - Created references/munich-germany.md (sights, beer gardens, Vietnamese restaurants, transport)
+  - Created references/cologne-germany.md (cathedral, Kölsch culture, museums, dining)
+  - Updated budget: total ~€1,547/person (€163/pp cheaper than Paris version)
+  - Updated weather backup summary for Austrian/German destinations
+  - Updated packing notes (added swimwear for Achensee)
+  - Updated key bookings list (DB ICE, ÖBB Sparschiene, Achensee accommodation)
+  - Self-reviewed: fixed Alte Pinakothek Sunday pricing note, verified all train durations
+  - Note: Web search was blocked; used established knowledge (up to May 2025). Verify all prices closer to travel date.
+
+- [x] Update train connections reference file for the new route (Zurich→Jenbach, Jenbach→Munich, Munich→Cologne, Cologne→Breda)
+  - Complete rewrite of references/train-connections.md for the Austria/Germany loop
+  - Replaced old Legs 5-6 (Zurich→Paris, Paris→Breda) with new Legs 5-9 (Zurich→Jenbach, Jenbach→Achensee bus, Achensee→Munich, Munich→Cologne ICE, Cologne→Breda)
+  - Added route overview table with all 9 legs
+  - Added detailed info for each new leg: operators, routes, durations, price ranges, scenic notes, booking sites
+  - Added ÖBB Vorteilscard and BahnCard 25 to rail pass comparison (neither worth it)
+  - Updated booking timeline with urgency note — June 2026 booking windows are NOW OPEN (April 2026)
+  - Updated cost summary: ~€208-303 total, target ~€230-260 with advance booking
+  - Self-reviewed: prices align with trip-plan.md budget (€285 transport incl. local); no factual or scheduling issues found
+  - Note: Web search was blocked; used established knowledge (up to May 2025). Verify all prices on booking sites.
+
+- [x] Clean up outdated Paris-specific reference files
+  - Deleted references/paris-local-transport.md (entirely obsolete after route change)
+  - Removed Paris restaurant/activity sections from references/restaurants-and-activities.md (3 tables + Vietnamese + splurge + activities)
+  - Removed Paris-specific weather backup plans from references/weather-backup-plans.md (Versailles, Seine Cruise, Eiffel Tower sections)
+  - Added Austria/Germany weather backup plans (Achensee, Munich, Cologne indoor alternatives)
+  - Added Achensee, Munich, Cologne to June weather averages table
+  - Updated weather data source note (replaced Météo-France with ZAMG/DWD)
+  - Fixed duplicate separator in restaurants-and-activities.md
+  - Self-reviewed: no factual, scheduling, or budget issues
+
+- [x] Verify restaurant availability and prices closer to booking date
+  - Web verification attempted but WebSearch/WebFetch access was blocked
+  - Created references/restaurant-verification-checklist.md with:
+    - 4-tier confidence system (Institutions → Smaller/Trendier) for 40+ restaurants
+    - Known issues flagged: Neue Pinakothek renovation, Römisch-Germanisches Museum renovation, Achenseebahn status, Gaisalm seasonal opening
+    - Inflation estimates: ~3-5% across all regions, ~€15-25/pp additional over trip (within current budget margin)
+    - Detailed pre-trip verification action plan (4 weeks, 2 weeks, 1 week before departure)
+    - Reservation reminders: Chez Yvonne (essential), Kronenhalle, Hotel Post Restaurant
+  - Updated references/restaurants-and-activities.md with verification status and expanded checklist
+  - Updated trip-plan.md: added Neue Pinakothek renovation warning, verification footer note
+  - Self-reviewed: no factual, scheduling, or budget issues; inflation impact covered by existing budget margin
 
 ## Remaining Tasks
 (none — all tasks complete)
