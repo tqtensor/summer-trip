@@ -7,7 +7,7 @@
 | **Travelers** | 2 adults (Vietnamese, NL permanent residents — no visa needed for Schengen) |
 | **Duration**  | 9 nights / 10 days                                                          |
 | **Dates**     | Saturday June 6 – Monday June 15, 2026                                      |
-| **Style**     | Train-based, mix of city culture, alpine scenery, and local cuisine         |
+| **Style**     | Train + flight home, mix of city culture, alpine scenery, and local cuisine |
 | **Start/End** | Breda, Netherlands                                                          |
 
 ## Route Summary
@@ -30,14 +30,14 @@ This route forms a logical clockwise loop: south through the Benelux, east throu
 
 ### Why this route order?
 
-1. **Maastricht as a stopover** (not overnight): It's only ~1h 40m from Breda, and the friend visit is just coffee/lunch. Continue to Luxembourg the same afternoon.
-2. **Luxembourg → Strasbourg** is a natural southeast progression (~2h 15m train).
-3. **Strasbourg → Zurich** via Basel (~3.5h) keeps the loop going east.
+1. **Maastricht as a stopover** (not overnight): It's ~2h from Breda (transfer at Eindhoven), and the friend visit is just coffee/lunch. Continue to Luxembourg the same afternoon.
+2. **Luxembourg → Strasbourg** is a natural southeast progression (~1h 30m direct TGV INOUI, or ~2h 15m slower trains).
+3. **Strasbourg → Zurich** via Basel (~2.5–3h) keeps the loop going east.
 4. **Zurich → Achensee** via Innsbruck & Jenbach (~4h) enters the Austrian Alps.
-5. **Achensee → Munich** via Jenbach (~2.5h) is a short hop into Bavaria.
-6. **Munich → Breda** by ICE via Cologne/Eindhoven (~7-8h with transfers) heads home.
+5. **Achensee → Munich** via Jenbach (~2h total: bus ~25 min + train ~1h 15m) is a short hop into Bavaria.
+6. **Munich → Breda** by flight to Amsterdam Schiphol (~1h 25m) then train to Breda (~1h 15m) — home by 17:00.
 
-All legs are manageable by train. No backtracking — a true loop.
+All legs are manageable by train except the return (flight MUC→AMS). No backtracking — a true loop.
 
 ### Why Achensee as the Austrian stop?
 
@@ -54,14 +54,14 @@ All legs are manageable by train. No backtracking — a true loop.
 ### Day 1 — Saturday, June 6: Breda → Maastricht → Luxembourg City
 *Travel day with friend visit*
 
-- **08:30** Depart Breda by NS Intercity
-- **10:15** Arrive Maastricht
-- **10:30–13:00** Coffee/lunch with friend in Maastricht
+- **08:30** Depart Breda by NS Intercity (transfer at Eindhoven Centraal)
+- **10:30** Arrive Maastricht (~2h journey)
+- **10:45–13:00** Coffee/lunch with friend in Maastricht
   - **Option A**: *Café Sjiek* (Sint Pieterstraat 13) — classic Maastricht café, try zoervleis (Limburgish sweet-sour stew) and Limburgse vlaai (~€15-25/pp)
   - **Option B**: *Gadsby* (Rechtstraat 73, Wyck) — trendy brunch/café in the Wyck neighborhood (~€12-20/pp)
   - **Option C**: *Reitz* (Vrijthof 4) — terrace right on Vrijthof square for coffee & light lunch with views (~€10-20/pp)
   - Detour: *Bisschopsmolen* (Stenenbrug 3) — oldest working watermill bakery in NL, pick up fresh Limburgse vlaai for the train
-- **13:30** Depart Maastricht by train to Luxembourg City (via Liège or Arlon)
+- **13:30** Depart Maastricht by train to Luxembourg City (via Liège, SNCB, 1 change, ~3h)
 - **~16:30–17:00** Arrive Luxembourg City
 - **Evening**: Settle in hotel, walk around Ville Haute (old town), dinner
   - Walk along Chemin de la Corniche ("Europe's most beautiful balcony")
@@ -82,8 +82,8 @@ All legs are manageable by train. No backtracking — a true loop.
   - Coffee and campus walk
   - If time: quick visit to MUDAM (Museum of Modern Art) near Kirchberg
 - **12:30** Lunch near the station or in the Grund district
-- **14:00** Depart Luxembourg by train to Strasbourg
-- **~16:15** Arrive Strasbourg
+- **14:00** Depart Luxembourg by TGV INOUI to Strasbourg (~1h 30m direct)
+- **~15:30** Arrive Strasbourg
 - **Late afternoon**: Check in, walk to Grande Île
 - **Evening**: First taste of Alsatian cuisine at a winstub (traditional Alsatian tavern)
   - **Top pick**: *Au Pont Corbeau* (Quai Saint-Nicolas 21) — waterfront winstub, excellent tarte flambée and foie gras (~€18-30/pp)
@@ -131,10 +131,11 @@ All legs are manageable by train. No backtracking — a true loop.
 - **09:00** Breakfast, check out
 - **09:30** Quick visit to a local morning market or browse shops near Grande Île
 - **10:30** Depart Strasbourg by train to Zurich (via Basel SBB)
-  - Strasbourg → Basel: ~1h 30m
-  - Basel → Zurich: ~1h
+  - Strasbourg → Basel: ~1h 30m (TER/TGV)
+  - Basel → Zurich: ~1h (SBB)
+  - Total ~2h 30m–3h depending on connection
   - Enjoy Rhine valley scenery
-- **~14:00** Arrive Zurich HB (main station)
+- **~13:00–13:30** Arrive Zurich HB (main station)
 - **14:30** Check in to hotel
 - **15:00–17:00** Walk along Bahnhofstrasse, Limmat river, Old Town (Altstadt)
   - Lindenhof viewpoint for panoramic views (free, best photo spot in Zurich)
@@ -255,8 +256,9 @@ Check weather the evening before (Day 4) using:
   - Golden Roof (Goldenes Dachl) — the iconic gilded balcony, free to see from outside
   - Maria-Theresien-Straße — main boulevard with mountain views
 - **15:15** Train from Innsbruck to Jenbach (~25 min, frequent ÖBB service)
-- **15:45** Arrive Jenbach, take Bus 4080 to Maurach/Pertisau (~20-25 min)
-- **~16:15** Arrive Achensee area (Maurach or Pertisau)
+- **15:45** Arrive Jenbach, take Bus 8332 to Pertisau (~33 min) or Maurach (~24 min)
+  - Alternative: Achenseebahn heritage steam cog railway to Seespitz (~40 min, €35.50/pp — scenic but pricey)
+- **~16:15–16:30** Arrive Achensee area (Maurach or Pertisau)
 - **16:30** Check in to hotel/guesthouse
 - **17:00–19:00** First swim or lakeside walk — the turquoise water is stunning in late afternoon light
   - Pertisau beach/lido or walk along the lakeside promenade
@@ -318,14 +320,13 @@ Check weather the evening before (Day 4) using:
 
 - **08:00** Breakfast, pack, check out
 - **09:00** Last lakeside walk or quick swim if weather permits
-- **10:00** Bus 4080 from Maurach/Pertisau to Jenbach (~20-25 min)
+- **10:00** Bus 8332 from Maurach/Pertisau to Jenbach (~25-33 min)
 - **10:30** Train from Jenbach to Munich Hbf
-  - Jenbach → Innsbruck: ~25 min (ÖBB)
-  - Innsbruck → Munich: ~1h 45m (EC/RailJet, scenic route through the Brenner corridor and Bavarian Alps)
-  - Or: direct Jenbach → München trains (less frequent, ~2h 10m)
-- **~13:00** Arrive Munich Hauptbahnhof
-- **13:30** Check in to hotel, drop bags
-- **14:00** Lunch at Viktualienmarkt
+  - Direct Jenbach → München Hbf: ~1h 15m (DB IC or ÖBB RailJet, several per day)
+  - Alternative via Innsbruck: ~25 min + ~1h 45m with transfer
+- **~11:45** Arrive Munich Hauptbahnhof
+- **12:00** Check in to hotel, drop bags
+- **12:30** Lunch at Viktualienmarkt
   - Munich's famous daily food market — Bavarian sausages, pretzels, cheese, fresh fruit
   - Grab a Weißwurst (white sausage, eaten before noon traditionally — but tourists get a pass!) and a Brezn (pretzel) (~€8-12)
   - Or sit at the Biergarten in the middle of the market for a beer + snack
@@ -379,21 +380,21 @@ Check weather the evening before (Day 4) using:
 
 ---
 
-### Day 10 — Monday, June 15: Munich → Breda
-*Travel day — heading home*
+### Day 10 — Monday, June 15: Munich → Breda (by flight)
+*Morning in Munich, fly home via Amsterdam*
 
 - **08:00** Breakfast, pack, check out
-- **09:00** Any last-minute sightseeing or shopping
+- **09:00–11:00** Last-minute sightseeing or shopping
   - Quick visit to any missed highlight, or browse the shops around Marienplatz
   - Pick up Bavarian souvenirs: Lebkuchen (gingerbread), Weißwurst mustard, beer stein
-- **10:00** Depart Munich Hbf by ICE toward the Netherlands
-  - **Route**: Munich → Cologne (~4h 30m ICE), Cologne → Eindhoven (~1h 30m ICE), Eindhoven → Breda (~25 min NS Sprinter)
-  - Book on bahn.de — Sparpreis tickets from €17.90 when booked early
-  - Enjoy the scenery: the ICE follows the Rhine valley in the final stretch — castles, vineyards, and river views
-  - ~30-45 min transfer in Cologne — enough time to step outside the station for a quick look at the **Kölner Dom** (Cologne Cathedral) right across the square
-- **~14:30** Arrive Köln Hbf — quick transfer (or stretch your legs and see the cathedral facade)
-- **~16:00** Arrive Eindhoven, connect to NS Sprinter
-- **~16:30** Arrive Breda — home by Monday evening!
+- **11:30** S-Bahn S1/S8 from München Hbf to Munich Airport (MUC) (~40-47 min, ~€13-16/pp)
+- **~13:00** Fly Munich (MUC) → Amsterdam Schiphol (AMS)
+  - Direct flight ~1h 25m (KLM, easyJet, or Lufthansa)
+  - Estimated one-way price: **€85–120 per person** (book early for best fares)
+  - Check Google Flights / Skyscanner for exact pricing closer to trip
+- **~14:30** Arrive Amsterdam Schiphol
+- **15:00** NS Intercity Direct or IC from Schiphol → Breda (direct trains available, ~53 min–1h)
+- **~16:00** Arrive Breda — home well before 17:00!
 
 ---
 
@@ -402,16 +403,18 @@ Check weather the evening before (Day 4) using:
 | Category                                            | Estimated Cost (€) | Notes                                               |
 | --------------------------------------------------- | -----------------: | --------------------------------------------------- |
 | **Transport**                                       |                    |                                                     |
-| Breda → Maastricht                                  |                 23 | NS Intercity (OV-chipkaart, no reservation)         |
-| Maastricht → Luxembourg                             |                 30 | Via Liège-Guillemins (~3h)                          |
-| Luxembourg → Strasbourg                             |                 25 | TER via Metz (~2h 15m)                              |
-| Strasbourg → Zurich                                 |                 50 | TER to Basel + SBB to Zurich (advance)              |
-| Zurich → Jenbach                                    |                 45 | ÖBB/SBB EC via Innsbruck (~3h 40m + 25m)            |
-| Jenbach → Achensee (bus)                            |                  5 | VVT Bus 4080 (~20 min)                              |
-| Achensee → Munich                                   |                 30 | Bus to Jenbach + ÖBB/DB via Innsbruck (~2.5h total) |
-| Munich → Breda (via Cologne)                        |                 52 | DB Sparpreis ICE + NS Sprinter                      |
+| Breda → Maastricht                                  |                 27 | NS Intercity via Eindhoven (~2h, transfer)          |
+| Maastricht → Luxembourg                             |                 25 | Via Liège, SNCB (~3h, 1 change)                     |
+| Luxembourg → Strasbourg                             |                 25 | TGV INOUI direct (~1h 30m)                          |
+| Strasbourg → Zurich                                 |                 60 | Via Basel SBB (~2.5–3h, 1 change)                   |
+| Zurich → Jenbach                                    |                 40 | ÖBB RailJet via Arlberg (~3h 40m–4h)                |
+| Jenbach → Achensee (bus)                            |                  3 | VVT Bus 8332 (~25-33 min)                           |
+| Achensee → Munich                                   |                 30 | Bus to Jenbach + DB IC/ÖBB direct (~1h 15m)         |
+| Munich → Amsterdam (flight)                         |                103 | One-way ~€85-120/pp (KLM/easyJet/Lufthansa)         |
+| Munich S-Bahn to airport                            |                 15 | S1/S8 to MUC (~40-47 min)                           |
+| Schiphol → Breda (train)                            |                 18 | NS IC direct (~53 min–1h)                           |
 | Local transport (buses, trams)                      |                 25 | Zurich day pass CHF 14, Innsbruck/Munich local      |
-| **Subtotal Transport**                              |            **285** |                                                     |
+| **Subtotal Transport**                              |            **371** |                                                     |
 |                                                     |                    |                                                     |
 | **Accommodation** (per person, sharing double room) |                    |                                                     |
 | Luxembourg (1 night)                                |                 60 | Budget hotel ~€120/room                             |
@@ -433,11 +436,11 @@ Check weather the evening before (Day 4) using:
 | Other entries/tips                                  |                 25 |                                                     |
 | **Subtotal Activities**                             |            **206** |                                                     |
 |                                                     |                    |                                                     |
-| **TOTAL PER PERSON**                                |        **~€1,451** |                                                     |
-| **TOTAL FOR 2 PERSONS**                             |        **~€2,902** |                                                     |
+| **TOTAL PER PERSON**                                |        **~€1,537** |                                                     |
+| **TOTAL FOR 2 PERSONS**                             |        **~€3,074** |                                                     |
 
 ### Money-Saving Tips
-- Book DB ICE tickets (Munich→Cologne) on bahn.de 3 months in advance — Sparpreis from €17.90
+- Book Munich→Amsterdam flight early — easyJet/KLM often cheapest at ~€85-120/pp one-way
 - Book ÖBB tickets (Zurich→Innsbruck/Jenbach) on oebb.at for advance discounts (Sparschiene from ~€29)
 - Consider a Swiss Half Fare card (CHF 120) only if adding Swiss travel beyond Pilatus
 - Book SNCF TER tickets in advance on sncf-connect.com for modest savings
@@ -461,7 +464,7 @@ Early-to-mid June is early summer in Central Europe with average highs of 20-25�
 | **Achensee lake day** (Day 7)         | MEDIUM — swimming/hiking less fun in rain          | Rofan cable car (dramatic in clouds), Achensee Museum, or bus to Jenbach/Zillertal |
 | **Rofan Cable Car** (Day 7)           | LOW — operates in most conditions                  | Views may be limited in fog; cable car closes in high winds/thunderstorms          |
 | **Englischer Garten** (Day 9)         | LOW — mostly outdoor but parks are fine in drizzle | Move to a museum morning (Alte Pinakothek, Deutsches Museum)                       |
-| **Munich → Breda travel** (Day 10)    | N/A — indoor train travel                          | N/A                                                                                |
+| **Munich → Breda flight** (Day 10)    | LOW — flight cancellation/delay possible           | Book flexible fare or have DB train backup (7-8h via Cologne)                      |
 
 **Weather apps to install before the trip:**
 - **MeteoSwiss** — best for Swiss Alps (Pilatus decision)
@@ -485,7 +488,7 @@ Early-to-mid June is early summer in Central Europe with average highs of 20-25�
 
 ## Key Bookings to Make in Advance
 
-1. **DB ICE** Munich → Cologne → Eindhoven (3 months ahead, bahn.de — Sparpreis from €17.90)
+1. **Flight** Munich → Amsterdam Schiphol (book early on Google Flights/Skyscanner — KLM, easyJet, or Lufthansa, ~€85-120/pp one-way)
 2. **ÖBB** Zurich → Innsbruck/Jenbach (2-3 months ahead, oebb.at — Sparschiene deals)
 3. **Pilatus Golden Round Trip** tickets (can often buy day-of, but check pilatus.ch)
 4. **Hotels** throughout (earlier = better prices, especially Achensee in summer)
