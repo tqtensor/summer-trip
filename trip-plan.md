@@ -1,503 +1,432 @@
-# Summer Europe Trip Plan
+# Summer Europe Trip Plan 2026
 
-## Trip Overview
+## Overview
 
-| Detail        | Info                                                                        |
-| ------------- | --------------------------------------------------------------------------- |
-| **Travelers** | 2 adults (Vietnamese, NL permanent residents — no visa needed for Schengen) |
-| **Duration**  | 9 nights / 10 days                                                          |
-| **Dates**     | Saturday June 6 – Monday June 15, 2026                                      |
-| **Style**     | Train + flight home, mix of city culture, alpine scenery, and local cuisine |
-| **Start/End** | Breda, Netherlands                                                          |
+| Detail           | Info                                                                           |
+| ---------------- | ------------------------------------------------------------------------------ |
+| **Route**        | Breda → Paris → Luxembourg City → Frankfurt → Breda                            |
+| **Dates**        | Saturday June 6 – Sunday June 14, 2026 (8 nights, 9 days)                      |
+| **Travelers**    | 2 people (Vietnamese, NL permanent residents — no visa needed for EU/Schengen) |
+| **Travel style** | Train-based, budget-conscious, food & culture focused                          |
+| **Must be home** | Before 8:00 PM Sunday June 14                                                  |
 
-## Route Summary
+## Nightly Breakdown
 
-**Breda → Maastricht → Luxembourg City → Strasbourg → Zurich → Achensee → Munich → Breda**
+| Night | Date       | City            | Accommodation                     |
+| ----- | ---------- | --------------- | --------------------------------- |
+| 1     | Sat Jun 6  | Paris           | Hotel (Latin Quarter / 11th arr.) |
+| 2     | Sun Jun 7  | Paris           | "                                 |
+| 3     | Mon Jun 8  | Paris           | "                                 |
+| 4     | Tue Jun 9  | Paris           | "                                 |
+| 5     | Wed Jun 10 | Paris           | "                                 |
+| 6     | Thu Jun 11 | Paris           | "                                 |
+| 7     | Fri Jun 12 | Luxembourg City | Hotel near Gare Centrale          |
+| 8     | Sat Jun 13 | Frankfurt       | Hotel near Hauptbahnhof           |
 
-This route forms a logical clockwise loop: south through the Benelux, east through Alsace, into Switzerland, then east into the Austrian Alps, north through Bavaria, and home.
+---
 
-| #   | City            | Nights        | Dates                   | Purpose                                     |
-| --- | --------------- | ------------- | ----------------------- | ------------------------------------------- |
-| 1   | Maastricht      | 0 (day visit) | Sat Jun 6               | Coffee/lunch with friend, then continue     |
-| 2   | Luxembourg City | 1             | Sat Jun 6 – Sun Jun 7   | Visit friend at University of Luxembourg    |
-| 3   | Strasbourg      | 2             | Sun Jun 7 – Tue Jun 9   | Alsatian culture & cuisine                  |
-| 4   | Zurich          | 2             | Tue Jun 9 – Thu Jun 11  | Visit friend + Alpine day trip (Pilatus)    |
-| 5   | Achensee        | 2             | Thu Jun 11 – Sat Jun 13 | Alpine lake relaxation, "Fjord of the Alps" |
-| 6   | Munich          | 2             | Sat Jun 13 – Mon Jun 15 | Bavarian culture, beer gardens, sightseeing |
-| —   | Breda           | —             | Mon Jun 15              | Return home (evening)                       |
+## Train Legs Summary
 
-**Total: 9 nights (Sat Jun 6 – Mon Jun 15).**
-
-### Why this route order?
-
-1. **Maastricht as a stopover** (not overnight): It's ~2h from Breda (transfer at Eindhoven), and the friend visit is just coffee/lunch. Continue to Luxembourg the same afternoon.
-2. **Luxembourg → Strasbourg** is a natural southeast progression (~1h 30m direct TGV INOUI, or ~2h 15m slower trains).
-3. **Strasbourg → Zurich** via Basel (~2.5–3h) keeps the loop going east.
-4. **Zurich → Achensee** via Innsbruck & Jenbach (~4h) enters the Austrian Alps.
-5. **Achensee → Munich** via Jenbach (~2h total: bus ~25 min + train ~1h 15m) is a short hop into Bavaria.
-6. **Munich → Breda** by flight to Amsterdam Schiphol (~1h 25m) then train to Breda (~1h 15m) — home by 17:00.
-
-All legs are manageable by train except the return (flight MUC→AMS). No backtracking — a true loop.
-
-### Why Achensee as the Austrian stop?
-
-- Called the "Fjord of the Alps" — turquoise water surrounded by mountains
-- Largest lake in Tyrol, excellent swimming in June
-- Only ~30 min from Jenbach (main rail line), which is directly on the Innsbruck–Munich corridor
-- Less touristy than Hallstatt, much more accessible than Zell am See from Zurich
-- Excellent hiking, boat cruises, and Rofan cable car
+| Leg | Route                      | Duration                 | Operator               | Est. Price (pp) |
+| --- | -------------------------- | ------------------------ | ---------------------- | --------------- |
+| 1   | Breda → Paris Nord         | ~2h 53m–3h (1 change)    | NS + Eurostar          | €38–80          |
+| 2   | Paris Est → Luxembourg     | ~2h 10m (direct TGV)     | SNCF TGV inOui / OUIGO | €30–50          |
+| 3   | Luxembourg → Frankfurt Hbf | ~3h 50–4h 30m (1 change) | DB ICE/RE              | €20–30          |
+| 4   | Frankfurt Hbf → Breda      | ~4h–4h 30m (1–2 changes) | DB ICE + NS            | €38–60          |
+|     | **Total transport**        |                          |                        | **€126–220 pp** |
 
 ---
 
 ## Daily Itinerary
 
-### Day 1 — Saturday, June 6: Breda → Maastricht → Luxembourg City
-*Travel day with friend visit*
+### Day 1 — Saturday June 6: Breda → Paris
 
-- **08:30** Depart Breda by NS Intercity (transfer at Eindhoven Centraal)
-- **10:30** Arrive Maastricht (~2h journey)
-- **10:45–13:00** Coffee/lunch with friend in Maastricht
-  - **Option A**: *Café Sjiek* (Sint Pieterstraat 13) — classic Maastricht café, try zoervleis (Limburgish sweet-sour stew) and Limburgse vlaai (~€15-25/pp)
-  - **Option B**: *Gadsby* (Rechtstraat 73, Wyck) — trendy brunch/café in the Wyck neighborhood (~€12-20/pp)
-  - **Option C**: *Reitz* (Vrijthof 4) — terrace right on Vrijthof square for coffee & light lunch with views (~€10-20/pp)
-  - Detour: *Bisschopsmolen* (Stenenbrug 3) — oldest working watermill bakery in NL, pick up fresh Limburgse vlaai for the train
-- **13:30** Depart Maastricht by train to Luxembourg City (via Liège, SNCB, 1 change, ~3h)
-- **~16:30–17:00** Arrive Luxembourg City
-- **Evening**: Settle in hotel, walk around Ville Haute (old town), dinner
-  - Walk along Chemin de la Corniche ("Europe's most beautiful balcony")
-  - **Dinner option A**: *Am Tiirmschen* (Rue de l'Eau 32, Old Town) — traditional Luxembourgish cuisine, try Judd mat Gaardebounen (smoked pork with broad beans) (~€30-45/pp)
-  - **Dinner option B**: *Brasserie Guillaume* (Place Guillaume II) — French-Luxembourgish brasserie with great terrace on the main square (~€25-40/pp)
-  - **Budget option**: *Mesa Verde* (Rue du St Esprit 11) — international/vegetarian, casual, near the Corniche (~€15-25/pp)
-  - Pair dinner with a glass of Luxembourgish Moselle Riesling
+**Travel:** Breda → Paris Gare du Nord
+- Depart Breda ~8:42 AM → Arrive Paris ~11:39 AM (2h 57m, 1 change Rotterdam/Antwerp)
+- Book via nsinternational.com or eurostar.com
 
-**Accommodation**: Hotel in Luxembourg City centre (1 night)
-**Meals**: Lunch in Maastricht, dinner in Luxembourg
+**Afternoon:**
+- Check in to hotel (Latin Quarter area, ~€100–130/night)
+- Walk along the Seine — Île de la Cité, Notre-Dame Cathedral interior visit (reopened Dec 2024 — free entry, book timed reservation via notredamedeparis.fr; towers also open, 424 steps)
+- **Sainte-Chapelle** (same island, 5-min walk from Notre-Dame) — stunning 13th-century stained glass, €13/pp (open 9:00–19:00, combo with Conciergerie €25)
+- Explore Latin Quarter: Rue Mouffetard market street (daily, busiest mornings — cheeses, olives, merguez sandwiches €3–8), Panthéon exterior
+
+**Evening:**
+- Dinner: **Au P'tit Grec** (~21 Rue de la Montagne Sainte-Geneviève, 5th arr.) — excellent savory & sweet crêpes (€10–15/pp), or a Latin Quarter bistro *plat du jour* (€15–22/pp)
+- Evening stroll along Pont des Arts / Pont Neuf
 
 ---
 
-### Day 2 — Sunday, June 7: Luxembourg City → Strasbourg
-*Morning with friend, afternoon travel*
+### Day 2 — Sunday June 7: Paris — Iconic Sights
 
-- **09:00–12:00** Visit friend at University of Luxembourg (Kirchberg campus or Belval)
-  - Coffee and campus walk
-  - If time: quick visit to MUDAM (Museum of Modern Art) near Kirchberg
-- **12:30** Lunch near the station or in the Grund district
-- **14:00** Depart Luxembourg by TGV INOUI to Strasbourg (~1h 30m direct)
-- **~15:30** Arrive Strasbourg
-- **Late afternoon**: Check in, walk to Grande Île
-- **Evening**: First taste of Alsatian cuisine at a winstub (traditional Alsatian tavern)
-  - **Top pick**: *Au Pont Corbeau* (Quai Saint-Nicolas 21) — waterfront winstub, excellent tarte flambée and foie gras (~€18-30/pp)
-  - **Alternative**: *Winstub Le Tire-Bouchon* (Rue des Tailleurs de Pierre 5) — near the cathedral, friendly and good value (~€15-25/pp)
-  - Must-order: **Tarte flambée / Flammekueche** (the Alsatian "pizza" — crème fraîche, onions, lardons)
+**Morning:**
+- Eiffel Tower — book timed tickets in advance (€29.40/pp to summit, or €11.80 stairs to 2nd floor)
+- Walk through Champ de Mars
+- 💡 Buy **Navigo Semaine** pass today (€30.75/pp, covers all zones Sun Jun 7 – Sat Jun 13 including Versailles RER)
 
-**Accommodation**: Hotel in Strasbourg centre (Night 1 of 2)
-**Meals**: Lunch in Luxembourg, dinner in Strasbourg
+**Afternoon:**
+- Lunch: Picnic from Rue Cler market street (near Eiffel Tower, daily shops, boulangeries) — €8–12/pp
+- Musée d'Orsay (€16/pp, closed Mondays — perfect for Sunday)
+- Walk through Tuileries Garden
+
+**Evening:**
+- Dinner: **L'As du Fallafel** (34 Rue des Rosiers, Le Marais, 4th arr.) — legendary loaded falafel/shawarma (€8–10/pp), or for something fancier: **Le Mary Celeste** (55 Rue des Gravilliers, 3rd arr.) — small plates, oysters & natural wines (€25–40/pp sharing)
+- Seine river walk at sunset
 
 ---
 
-### Day 3 — Monday, June 8: Strasbourg — Full Day
-*Explore Alsatian culture and cuisine*
+### Day 3 — Monday June 8: Paris — Louvre & Culture
 
-- **09:00** Breakfast at a local boulangerie
-- **09:30–11:30** Strasbourg Cathedral (Notre-Dame) + astronomical clock
-  - Climb the platform for panoramic views (330 steps, €8)
-  - Astronomical clock show at **12:30 daily** (€3 extra, arrive by 12:00 for seats)
-- **11:30–13:00** Wander Petite France quarter
-  - Half-timbered houses, canals, covered bridges (Ponts Couverts)
-- **13:00** Lunch: Choucroute garnie or baeckeoffe at a traditional winstub
-  - **Top pick**: *Chez Yvonne / S'Burjerstuewel* (Rue du Sanglier 10) — most famous winstub in Strasbourg; reservations essential (~€20-35/pp)
-  - **Alternative**: *Le Clou* (Rue du Chaudron 3) — authentic, less touristy, excellent choucroute garnie (~€18-28/pp)
-- **14:30–16:00** Batorama boat tour on the Ill river (~70 min, ~€15/person)
-  - Passes European Parliament, Petite France, and covered bridges
-  - *Rain backup*: boats run rain or shine (covered boats available), but if heavy rain: swap with Cave des Hospices or Alsatian Museum instead
-- **16:00–17:30** European Quarter walk (European Parliament, Council of Europe)
-  - Or: Alsatian Museum (€7.50) — three connected 16th-century houses showing traditional Alsatian life
-  - Hidden gem: *Cave des Hospices de Strasbourg* — oldest wine cellar in France (1395), free tasting in a medieval hospital basement
-- **18:00** Free time / rest at hotel
-- **19:30** Dinner: Choose between fine dining and a taste of home
-  - **French option**: *Maison Kammerzell* (Place de la Cathédrale 16) — stunning 15th-century building right at the cathedral, upscale Alsatian (~€35-55/pp)
-  - **Modern option**: *La Corde à Linge* (Place Benjamin Zix 2, Petite France) — terrace on the canal, lighter modern fare (~€20-30/pp)
-  - **Vietnamese option**: *Sao Mai* (Rue du Fossé des Tanneurs) — well-reviewed homestyle Vietnamese (~€12-18/pp)
-  - **Vietnamese option**: *Pho Viet* — reliable phở and bun bo Hue (~€12-18/pp)
+**Morning:**
+- Louvre Museum — book timed entry (€22/pp, closed Tuesdays)
+- Focus on highlights: Mona Lisa, Venus de Milo, Winged Victory
+- Allow 3–4 hours
 
-**Accommodation**: Strasbourg (Night 2 of 2)
-**Meals**: Breakfast, lunch, dinner in Strasbourg
+**Afternoon:**
+- Lunch: Near Palais Royal — walk through **Galerie Vivienne** (covered passage with mosaic floors, boutiques, historic café atmosphere) — café lunch €12–18/pp
+- Walk through Jardin des Tuileries → Place de la Concorde → Champs-Élysées
+- Arc de Triomphe rooftop (€16/pp) — panoramic city views
+  - *Note: Montparnasse Tower observation deck is CLOSED since Mar 2026 for renovation — Arc de Triomphe is the best panoramic alternative*
+
+**Evening:**
+- Dinner: Vietnamese in the 13th arr. — **Dong Tam** (12bis Rue Caillaux) for authentic phở & bánh cuốn (€12–14/pp), or **Le Bambou** (70 Rue Baudricourt) for spring rolls & papaya salads (open Wed–Sat)
+- Evening walk through Saint-Germain-des-Prés or along the illuminated Seine
 
 ---
 
-### Day 4 — Tuesday, June 9: Strasbourg → Zurich
-*Travel day with scenic route*
+### Day 4 — Tuesday June 9: Paris — Versailles Day Trip
 
-- **09:00** Breakfast, check out
-- **09:30** Quick visit to a local morning market or browse shops near Grande Île
-- **10:30** Depart Strasbourg by train to Zurich (via Basel SBB)
-  - Strasbourg → Basel: ~1h 30m (TER/TGV)
-  - Basel → Zurich: ~1h (SBB)
-  - Total ~2h 30m–3h depending on connection
-  - Enjoy Rhine valley scenery
-- **~13:00–13:30** Arrive Zurich HB (main station)
-- **14:30** Check in to hotel
-- **15:00–17:00** Walk along Bahnhofstrasse, Limmat river, Old Town (Altstadt)
-  - Lindenhof viewpoint for panoramic views (free, best photo spot in Zurich)
-  - Grossmünster church — climb the tower for views (CHF 5)
-- **17:30** Meet friend for coffee/drinks
-  - Quick snack: *Sternen Grill* (Theaterstrasse 22) — best Bratwurst in Zurich, fast casual (~CHF 8-12)
-- **19:30** Dinner with friend
-  - **Classic pick**: *Zeughauskeller* (Bahnhofstrasse 28a) — historic 1487 beer hall, try Zürcher Geschnetzeltes (sliced veal in cream sauce) (~CHF 25-40/pp)
-  - **Vegetarian pick**: *Hiltl* (Sihlstrasse 28) — world's oldest vegetarian restaurant (since 1898), buffet-style (~CHF 20-35/pp)
-  - **Or**: let your Zurich friend choose — locals know best!
+**Morning:**
+- RER C to Versailles (~45 min, covered by Navigo Semaine purchased Sun Jun 7)
+- Palace of Versailles: book timed entry (€21/pp) via chateauversailles.fr
+- Palace interior + Hall of Mirrors (~2–3 hours)
 
-**Accommodation**: Hotel in Zurich (Night 1 of 2)
-**Meals**: Breakfast in Strasbourg, dinner in Zurich
+**Afternoon:**
+- Gardens of Versailles — **Tuesday is a Musical Fountains day** (Apr–Oct): €10/pp for spectacular fountain shows set to baroque music
+- Lunch: Picnic in gardens (bring baguette, cheese, charcuterie from a Paris boulangerie) or café in Versailles town (€10–15/pp)
+
+**Evening:**
+- Return to Paris by RER C
+- Dinner: **Allard** (41 Rue Saint-André des Arts, Saint-Germain, 6th arr.) — classic Burgundian bistro, 2-course menu €37/pp; or **Brasserie des Prés** (15 Rue de Sèvres, 6th arr.) — steak-frites, oeuf-mayo (€25–35/pp)
+- Browse bookstalls (*bouquinistes*) along the Seine
 
 ---
 
-### Day 5 — Wednesday, June 10: Zurich — Alpine Day Trip
-*Mountain excursion*
+### Day 5 — Wednesday June 10: Paris — Montmartre & Local Life
 
-#### Plan A: Mount Pilatus Golden Round Trip (fair weather)
+**Morning:**
+- Montmartre morning walk: Sacré-Cœur basilica (free, great city views from steps), vineyard, Moulin Rouge exterior, Place du Tertre artists
+- Pick up pastries from a Montmartre boulangerie for breakfast
 
-**Recommended: Mount Pilatus (via Lucerne)**
-- Why Pilatus: dramatic peak (2,132m), the "Golden Round Trip" combines boat, cogwheel railway, and cable car. Lucerne is only ~45min from Zurich.
+**Afternoon:**
+- Lunch: Vietnamese in the 13th arr. — **Comme au Vietnam** (195 Avenue de Choisy) for bánh xèo & Black Angus phở (€14–20/pp), or **Le Bambou** (70 Rue Baudricourt) for bánh cuốn (€6.80). Metro from Montmartre to Place d'Italie ~25 min.
+- After lunch, walk through nearby **Buttes-aux-Cailles** (13th arr.) — colorful hilly streets with street art, quiet residential charm
+- **Musée de l'Orangerie** (€12.50/pp) — Monet's Water Lilies in stunning oval rooms
+  - *Centre Pompidou is CLOSED for renovation until 2030*
+  - *Montparnasse Tower is CLOSED since Mar 2026 for renovation*
+- Alternative: **Musée Rodin** (€13/pp) — beautiful sculpture garden, less crowded
 
-- **07:30** Depart Zurich HB → Lucerne by train (~45 min, frequent service)
-- **08:30** Arrive Lucerne, walk to boat pier
-- **09:00** Boat from Lucerne to Alpnachstad (~1.5h scenic lake cruise on Lake Lucerne)
-- **10:30** Cogwheel railway from Alpnachstad to Pilatus Kulm (steepest cogwheel railway in the world, ~30 min)
-- **11:00–13:00** Summit: panoramic views of Alps and lakes, lunch at summit restaurant
-- **13:30** Gondola/cable car down to Fräkmüntegg, then to Kriens
-- **14:30** Bus from Kriens back to Lucerne centre
-- **15:00–16:30** Quick walk in Lucerne:
-  - Chapel Bridge (Kapellbrücke) — oldest covered wooden bridge in Europe (1333), free
-  - Lion Monument — carved into rock face; Mark Twain called it "the most mournful piece of stone in the world", free
-  - Stroll through painted-facade Old Town
-- **17:00** Train back to Zurich (~45 min)
-- **Evening**: Relaxed dinner in Zurich
-
-**Pilatus Golden Round Trip ticket**: ~CHF 75-115/person (€75-115)
-**Zurich–Lucerne train**: ~CHF 25/person each way (or Swiss Half Fare card)
-
-#### Weather Decision Guide
-
-Check weather the evening before (Day 4) using:
-- **MeteoSwiss app** (official Swiss weather service, most accurate for Alpine conditions)
-- **pilatus.ch/en** — live webcams and operating status for all transport segments
-
-| Condition                                        | Recommendation                                             |
-| ------------------------------------------------ | ---------------------------------------------------------- |
-| Clear or partly cloudy                           | **Plan A** — full Golden Round Trip                        |
-| Overcast but dry, cloud base above ~1,800m       | **Plan A** — go, views may be partial but still worthwhile |
-| Low clouds/fog below ~1,500m, or persistent rain | **Plan B** — Lucerne cultural day                          |
-| Heavy rain or thunderstorm warnings              | **Plan C** — Zurich indoor day                             |
-
-**Key Pilatus weather facts:**
-- The cogwheel railway and aerial cableways can close in high winds, thunderstorms, or heavy snow (rare in June but possible at 2,132m)
-- Even in June, summit temperatures can be 10-15°C colder than the valley — bring a warm layer regardless
-- Morning fog in the valley often clears by 10:00; if forecast shows clearing, delay departure by 1-2 hours rather than switching plans
-- Golden Round Trip tickets are typically refundable or exchangeable if operations are suspended due to weather — check at purchase
-
-#### Plan B: Lucerne Cultural Day (overcast / light rain)
-*Skip the summit, enjoy Lucerne at lake level*
-
-- **08:30** Depart Zurich HB → Lucerne by train (~45 min)
-- **09:30–11:00** Swiss Museum of Transport (Verkehrshaus der Schweiz)
-  - Switzerland's most-visited museum — interactive exhibits on trains, planes, cars, space
-  - ~CHF 36/person (or CHF 18 with Swiss Half Fare)
-- **11:00–12:30** Walk Lucerne Old Town (covered, mostly sheltered by arcades):
-  - Chapel Bridge (Kapellbrücke) — covered, so fine in rain
-  - Spreuer Bridge (Spreuerbrücke) — covered medieval bridge with Dance of Death paintings
-  - Jesuitenkirche (Jesuit Church) — ornate Baroque interior, free
-- **12:30** Lunch in Old Town
-  - *Wirtshaus Galliker* (Schützengasse 1) — traditional Lucerne cooking since 1856, try Luzerner Chügelipastete (~CHF 25-35/pp)
-  - *Rathaus Brauerei* (Unter der Egg 2) — brewpub right on the Reuss river (~CHF 20-30/pp)
-- **14:00–15:30** Rosengart Collection (Pilatusstrasse 10)
-  - Outstanding Picasso and Klee collection in an intimate setting, ~CHF 20/person
-- **15:30–16:30** Löwendenkmal (Lion Monument) + Glacier Garden (Gletschergarten)
-  - Glacier Garden: geological museum with ice-age potholes and a mirror maze, ~CHF 18/person
-- **17:00** Train back to Zurich (~45 min)
-- **Evening**: Relaxed dinner in Zurich
-
-**Estimated cost**: ~CHF 80-100/person (transport + museums), saving ~CHF 30-50 vs Pilatus
-
-#### Plan C: Zurich Indoor Day (heavy rain / storms)
-*Stay in Zurich, explore the city in depth*
-
-- **09:30** Kunsthaus Zürich (Zurich's art museum)
-  - One of Switzerland's largest art collections: Monet, Chagall, Giacometti, Munch
-  - New David Chipperfield extension opened 2021, ~CHF 23/person
-- **12:00** Lunch in the Old Town
-  - *Café Sprüngli* (Bahnhofstrasse 21) — iconic Zurich confectionery since 1836; try Luxemburgerli (macarons) (~CHF 20-30/pp)
-- **13:30–15:00** Choose one:
-  - **FIFA Museum** (Seestrasse 27) — interactive football history museum (~CHF 24/person)
-  - **Landesmuseum** (National Museum, right at Zurich HB) — Swiss history from medieval to modern (~CHF 10/person)
-  - **Lindt Home of Chocolate** (Schokoladenplatz 1, Kilchberg) — world's largest chocolate fountain (~CHF 16/person, 20 min by S-Bahn)
-- **15:30–17:00** Im Viadukt (Viaduktstrasse) — shops and restaurants under railway arches
-- **19:30** Dinner (restaurant picks from Day 4 evening)
-
-**Estimated cost**: ~CHF 40-60/person (museums only), significant saving vs Pilatus day
-
-**Accommodation**: Zurich (Night 2 of 2)
-**Meals**: Lunch in Lucerne/Zurich, dinner in Zurich
+**Evening:**
+- Dinner: **Canal Saint-Martin** area (10th arr.) — laid-back local vibe, trendy wine bars and restaurants (€15–22/pp). Grab drinks by the canal for a relaxed *apéro* atmosphere
+- Seine evening cruise (Bateaux Mouches, €16/pp) or walk the riverbanks
 
 ---
 
-### Day 6 — Thursday, June 11: Zurich → Achensee
-*Into the Austrian Alps*
+### Day 6 — Thursday June 11: Paris — Final Day & Hidden Gems
 
-- **08:30** Breakfast, check out
-- **09:30** Depart Zurich HB by EC/RailJet toward Innsbruck
-  - Zurich → Innsbruck: ~3h 40m via the scenic Arlberg route (through Sargans, Feldkirch, St. Anton)
-  - Spectacular Alpine scenery through the Arlberg pass — sit on the right side for best views
-- **~13:10** Arrive Innsbruck Hbf
-- **13:30** Quick lunch at Innsbruck station or in the Old Town
-  - *Stiftskeller* (Stiftgasse 1) — traditional Tirolean inn, try Tiroler Gröstl (pan-fried potato and meat dish) (~€12-18/pp)
-  - Or quick Leberkäsesemmel (meatloaf roll) from a station bakery (~€4-5)
-- **14:30** Optional: quick walk through Innsbruck Old Town (~30 min)
-  - Golden Roof (Goldenes Dachl) — the iconic gilded balcony, free to see from outside
-  - Maria-Theresien-Straße — main boulevard with mountain views
-- **15:15** Train from Innsbruck to Jenbach (~25 min, frequent ÖBB service)
-- **15:45** Arrive Jenbach, take Bus 8332 to Pertisau (~33 min) or Maurach (~24 min)
-  - Alternative: Achenseebahn heritage steam cog railway to Seespitz (~40 min, €35.50/pp — scenic but pricey)
-- **~16:15–16:30** Arrive Achensee area (Maurach or Pertisau)
-- **16:30** Check in to hotel/guesthouse
-- **17:00–19:00** First swim or lakeside walk — the turquoise water is stunning in late afternoon light
-  - Pertisau beach/lido or walk along the lakeside promenade
-  - Water temperature in June: ~18-20°C — refreshing!
-- **19:30** Dinner at a lakeside restaurant
-  - **Pertisau**: *Seerestaurant Panorama* — lakefront dining, Austrian and Tirolean specialties (~€15-25/pp)
-  - **Maurach**: *Gasthof Buchauer* — traditional Tirolean Gasthaus, try Kasnocken (cheese dumplings) or Kaiserschmarrn (~€12-22/pp)
-  - Try a local Tirolean beer (Zillertal Bier or Baumgartner)
+**Morning:**
+- **Marché Bastille** (Thu & Sun, 7:00–14:00) — one of Paris's best open-air markets: oysters, charcuterie, crêpes, fresh produce (snacks €3–8/pp)
+- Brunch from market stalls (€5–10/pp)
+- **Place des Vosges** — Paris's oldest planned square, beautiful arcades
+- **Promenade Plantée** (Coulée Verte René-Dumont, starts near Bastille) — elevated 3-mile tree-lined walkway on an abandoned railway viaduct, rarely crowded, leafy arches & flowers (free)
 
-**Accommodation**: Hotel/guesthouse in Pertisau or Maurach (Night 1 of 2)
-**Meals**: Lunch in Innsbruck, dinner at Achensee
+**Afternoon:**
+- Lunch: **Marché des Enfants Rouges** (oldest covered market, Le Marais, Tue–Sun 8:30–19:30) — global food stalls: Moroccan couscous, Japanese, Italian (meals €10–20/pp)
+- **Passage des Panoramas** (near Grands Boulevards) — historic 19th-century glass-roofed covered passage, antique shops, atmospheric cafés (free to walk)
+- Père Lachaise Cemetery — free, peaceful walk among famous graves (Oscar Wilde, Jim Morrison, Chopin)
 
-**Transport note**: Zurich → Jenbach tickets via ÖBB (oebb.at) or SBB. The Innsbruck stop is not required — direct Zurich→Jenbach trains exist but are less frequent. Check both options when booking.
+**Evening:**
+- Farewell dinner: **Bouillon Chartier** (7 Rue du Faubourg Montmartre, 9th arr.) — iconic 1896 workers' canteen, classic French (steak-frites, escargots, €15–25/pp, no reservations — queue is part of the charm); or **Bouillon Julien** (10 Rue du Faubourg Saint-Denis, 10th arr.) — Art Nouveau splendor, onion soup & profiteroles (€20–30/pp)
+- Pack for tomorrow's Luxembourg train
 
 ---
 
-### Day 7 — Friday, June 12: Achensee — Lake & Mountain Day
-*Alpine relaxation and adventure*
+### Day 7 — Friday June 12: Paris → Luxembourg City
 
-- **08:00** Breakfast at hotel (many Tirolean guesthouses include breakfast with fresh bread, cold cuts, cheese, and eggs)
-- **09:00–11:30** Morning activity — choose one:
-  - **Option A: Rofan Cable Car** (from Maurach)
-    - Ride to Rofan summit station (~1,840m) for spectacular lake and mountain views
-    - Easy summit walks at the top (30-60 min loops)
-    - AirRofan — tandem paragliding launch point (if adventurous!)
-    - Cable car: ~€30-36 round trip/person
-  - **Option B: Achensee boat cruise**
-    - MS Stadt Innsbruck or MS Tirol — scenic cruise across the lake
-    - Full lake cruise ~1.5h, Pertisau↔Seespitz route ~30 min
-    - ~€15-20/person for a round trip
-  - **Option C: Hiking** — Gaisalm trail
-    - The most famous Achensee hike: lakeside path from Pertisau to Gaisalm (alpine hut)
-    - ~1.5h one way, relatively flat, stunning lake views the entire way
-    - Return by boat from Gaisalm (~€10 one-way)
-    - Pack water and snacks; Gaisalm serves food and drinks
-- **12:00** Lunch
-  - If at Rofan summit: snack at the Rofan Alm mountain hut
-  - If in town: *Café Christine* (Pertisau) — cakes and light lunch with terrace views
-  - *Gaisalm* — rustic mountain hut right on the lake, reachable only by foot or boat; Tirolean classics in a magical setting (~€10-18/pp)
-- **14:00–16:00** Afternoon relaxation
-  - Swimming in the lake (several free beach areas along the shore)
-  - Or: rent a stand-up paddleboard or rowing boat (~€15-20/hour)
-  - Or: easy lakeside walk between Pertisau and Maurach (~45 min, flat path)
-- **16:30** Rest at hotel, enjoy the mountain views
-- **19:00** Dinner
-  - **Splurge**: *Hotel Post Restaurant* (Pertisau) — upscale Tirolean dining with local game and fish (~€25-40/pp)
-  - **Traditional**: *Wirtshaus am See* (Maurach) — casual lakeside dining, good Wiener Schnitzel (~€14-22/pp)
-  - Don't miss: **Kaiserschmarrn** (shredded sweet pancake with plum compote) — the quintessential Austrian dessert
+**Travel:** Paris Gare de l'Est → Luxembourg
+- Depart ~9:40 AM → Arrive 11:51 AM (2h 11m, direct TGV)
+- Book via sncf-connect.com
+- *⚠️ Luxembourg track modernization works ongoing until 2027 — check CFL.lu for disruptions closer to travel. Some services may route via Thionville/Metz.*
 
-**Accommodation**: Achensee (Night 2 of 2)
-**Meals**: Breakfast, lunch, dinner at Achensee
+**Afternoon (Casemates close early — prioritize!):**
+- Drop bags at hotel near Gare Centrale (~€90–120/night) — don't wait for check-in
+- Head straight to old town (15-min walk or free tram): **Casemates du Bock** (UNESCO site) — underground tunnels carved into rock, €10/pp (students €8), open daily 10:45 AM–2:45 PM (arrive by ~12:30 to explore comfortably; check lcto.lu for summer extended hours)
+- Walk the **Chemin de la Corniche** — 600m promenade along 17th-century ramparts, dubbed "Europe's most beautiful balcony," panoramic views over Alzette Valley and Grund (free, 30–45 min)
+- Take the **free public elevator** down to **Grund** — UNESCO-listed lower town along the Alzette river, cobbled lanes, Neumünster Abbey
+- Meet friend at University of Luxembourg (Kirchberg campus) — free tram from old town to Kirchberg (~15 min), flexible afternoon/early evening
+- *Note: All Luxembourg public transport is FREE — buses, trams, trains within the country. No tickets needed.*
 
-**Rain backup**: If weather is poor, take the Rofan cable car anyway (views can be dramatic in moody weather) or visit the Achensee Museum in Achenkirch, browse shops in Pertisau, or take the bus to Jenbach and visit the Zillertal valley.
+**Evening:**
+- Dinner with friend in Grund or Clausen:
+  - **Mousel's Cantine** (Clausen district, Montée de Clausen 46) — historic brewery restaurant since 1825, traditional Luxembourgish cuisine: Judd mat Gaardebounen, Kniddelen, hearty portions (€18–28/pp)
+  - **Am Tiirmschen** (behind Grand Ducal Palace, old town) — most famous Luxembourgish restaurant, rustic traditional décor, updated classics (€22–35/pp)
+  - Budget alternative: **Dodo** (Place d'Armes) — colorful comfort food with terrace, relaxed vibe (€12–18/pp)
+- Evening walk along the Pétrusse valley / Adolphe Bridge views — the valley is illuminated at night
 
 ---
 
-### Day 8 — Saturday, June 13: Achensee → Munich
-*From Austrian Alps to Bavarian capital*
+### Day 8 — Saturday June 13: Luxembourg → Frankfurt
 
-- **08:00** Breakfast, pack, check out
-- **09:00** Last lakeside walk or quick swim if weather permits
-- **10:00** Bus 8332 from Maurach/Pertisau to Jenbach (~25-33 min)
-- **10:30** Train from Jenbach to Munich Hbf
-  - Direct Jenbach → München Hbf: ~1h 15m (DB IC or ÖBB RailJet, several per day)
-  - Alternative via Innsbruck: ~25 min + ~1h 45m with transfer
-- **~11:45** Arrive Munich Hauptbahnhof
-- **12:00** Check in to hotel, drop bags
-- **12:30** Lunch at Viktualienmarkt
-  - Munich's famous daily food market — Bavarian sausages, pretzels, cheese, fresh fruit
-  - Grab a Weißwurst (white sausage, eaten before noon traditionally — but tourists get a pass!) and a Brezn (pretzel) (~€8-12)
-  - Or sit at the Biergarten in the middle of the market for a beer + snack
-- **15:00–17:30** Afternoon exploration
-  - **Marienplatz** — central square, watch the Glockenspiel (11:00, 12:00, and 17:00 in summer)
-  - **Frauenkirche** — twin-towered cathedral, free entry, climb the south tower for city views (€7.50)
-  - **Residenz München** — the royal palace, ornate rooms and treasury (~€9/person for Residenzmuseum, or €13 combined with Treasury)
-  - Or: window-shop on Kaufingerstraße / Maximilianstraße
-- **18:00** Evening beer garden — a Munich essential
-  - **Top pick**: *Augustiner-Keller* (Arnulfstraße 52) — locals' favorite, self-service under chestnut trees, 1-liter Maß ~€12
-  - **Central**: *Hofbräuhaus* (Platzl 9) — the most famous beer hall in the world, touristy but iconic; live oompah music (~€12-20/pp for beer + food)
-  - **Park setting**: *Chinesischer Turm* (Englischer Garten 3) — beer garden at the Chinese Tower, 7,000 seats under chestnut trees
-- **20:00** Dinner (or eat at the beer garden)
-  - **Bavarian**: *Wirtshaus in der Au* (Lilienstraße 51) — best Knödel (dumplings) in Munich, cozy neighborhood spot (~€14-25/pp)
-  - **Vietnamese**: *Pho Vu* (Fraunhoferstraße) — solid phở in the Glockenbach neighborhood (~€10-15/pp)
+**Morning:**
+- Breakfast at hotel or café on Place d'Armes
+- Quick walk: **Grand Ducal Palace** exterior (guards changing), **Place Guillaume II**, **Cathédrale Notre-Dame** (free entry, daily)
+- If time: peek into **MUDAM** (Grand Duke Jean Museum of Modern Art, Kirchberg) — modern art in I.M. Pei building (€8/pp, free entry Wednesdays, open 10–18 Sat)
 
-**Accommodation**: Hotel in Munich centre (Night 1 of 2)
-**Meals**: Lunch at Viktualienmarkt, dinner at beer garden/restaurant
+**Travel:** Luxembourg → Frankfurt Hbf
+- Depart ~11:00 AM → Arrive ~2:50 PM (3h 50m, 1 change — or take earlier train)
+- Book via bahn.de or nsinternational.com
+
+**Afternoon:**
+- Check in to hotel near Hauptbahnhof (~€80–110/night)
+- Walk to **Römerberg** — Frankfurt's reconstructed medieval old town square, half-timbered houses, Justice Fountain (free, always open)
+- **Kaiserdom** (Imperial Cathedral of St. Bartholomew) — free entry, open 9–18; tower climb €5 for city views (10–17)
+- **Kleinmarkthalle** (food market, 60+ stalls) — open Sat 8–16: grab Handkäse, pretzels, local sausages, fresh produce (snacks €3–8/pp)
+
+**Evening:**
+- Cross the **Eiserner Steg** (Iron Bridge, free) — iconic pedestrian bridge with "Mainhattan" skyline views, best at sunset
+- Dinner in **Sachsenhausen** — the apple wine (Apfelwein/Ebbelwei) district:
+  - **Zum Gemalten Haus** (Schweizer Str. 67) — classic tavern with painted walls, communal tables, Apfelwein from the Bembel jug; Handkäse mit Musik, Grüne Soße, Schnitzel (€15–22/pp)
+  - **Apfelwein Wagner** (Schweizer Str. 71) — another beloved institution next door, similar menu and prices (€14–20/pp)
+  - **Dauth-Schneider** (Neuer Wall 5-7, Klappergasse 39) — cozy tavern, traditional Hessian dishes, seasonal specials (€15–25/pp)
+  - **Fichtekränzi** — since 1849, known for ribs and house Ebbelwei
+- Stroll along the **Museumsufer** (museum embankment) — riverside promenade with views of lit-up skyline
 
 ---
 
-### Day 9 — Sunday, June 14: Munich — Full Day
-*Parks, culture, and Bavarian life*
+### Day 9 — Sunday June 14: Frankfurt → Breda (HOME)
 
-- **08:30** Breakfast at hotel or a local bakery
-- **09:30–12:00** Englischer Garten (English Garden)
-  - One of the world's largest urban parks (bigger than Central Park)
-  - Watch the surfers on the Eisbachwelle (river wave at the south end — free spectacle, year-round!)
-  - Walk or rent a bike through the park
-  - Stop at *Seehaus* beer garden (on the Kleinhesseloher See) for coffee
-- **12:00** Lunch
-  - **In the park**: *Seehaus* (~€12-20/pp) or grab a snack at a beer garden kiosk
-  - **Near Odeonsplatz**: *Café Luitpold* (Brienner Straße 11) — grand Viennese-style café, cakes and light lunch (~€12-22/pp)
-- **13:30–16:00** Afternoon activity — choose one:
-  - **BMW Welt & Museum** (Am Olympiapark 1) — BMW Welt is free; Museum ~€10/person. Stunning architecture, car history, futuristic exhibits. Take U3 to Olympiazentrum.
-  - **Alte Pinakothek** (Barer Straße 27) — world-class old masters (Dürer, Rubens, Rembrandt). Regular €7; Munich state museums historically offer €1 on Sundays — verify on pinakothek.de before visit. One of Europe's finest art museums.
-  - **Neue Pinakothek** (Barer Straße 29) — 19th-century art. ⚠️ Was closed for renovation as of 2025 — check pinakothek.de for reopening status before the trip.
-  - **Nymphenburg Palace** (Schloss Nymphenburg) — Baroque summer residence with vast gardens. Palace €8/person, gardens free. Tram 17 from city centre.
-  - **Deutsches Museum** (Museumsinsel 1) — world's largest science and technology museum. €15/person. Could easily spend a full day here.
-- **16:30** Walk along the Isar river — Munich's surprisingly scenic riverbank
-  - Locals swim and sunbathe along the Isar in summer
-  - Walk from Reichenbachbrücke south to Flaucher (popular swimming/BBQ spot)
-- **18:30** Final Munich dinner
-  - **Splurge**: *Tantris DNA* or *Brenner* (Maximilianstraße 15) — modern Bavarian fine dining in an elegant setting (~€30-50/pp)
-  - **Classic**: *Augustiner Stammhaus* (Neuhauser Straße 27) — the brewery's own restaurant, traditional Bavarian food, draft beer from wooden barrels (~€15-25/pp)
-  - **Budget**: *Steinheil 16* (Steinheilstraße 16) — neighborhood Wirtshaus near the university, generous portions (~€12-18/pp)
-  - Must-try: **Schweinebraten** (roast pork with crackling, potato dumplings, and dark beer gravy) — the definitive Bavarian dish
+**⚠️ Must arrive Breda before 8:00 PM**
 
-**Accommodation**: Munich (Night 2 of 2)
-**Meals**: Breakfast, lunch, dinner in Munich
+**Morning:**
+- Breakfast at hotel or bakery near Hbf
+- Kleinmarkthalle is **closed Sundays** — instead:
+  - Walk along the **Main river** → cross **Eiserner Steg** for morning skyline photos
+  - If taking the **12:00 departure**: **Main Tower** observation deck (200m, 360° panorama, €9–11/pp, open Sun 10–21) — opens at 10, gives you 1.5h to visit comfortably
+  - **Kaiserdom tower** (€5) is also open Sunday 10–17 for a closer viewpoint
+  - Zeil shopping street: most shops closed Sundays, but cafés are open for coffee
+
+**Travel:** Frankfurt Hbf → Breda
+- **Recommended:** Depart ~10:30 AM → Arrive ~2:30–3:00 PM (safe 5h buffer before 8 PM deadline)
+- Backup: Depart ~12:00 PM → Arrive ~4:00–4:30 PM (still 3.5h buffer, but less margin for delays)
+- Book via bahn.de or nsinternational.com
+
+**Arrive home before 8:00 PM ✓**
 
 ---
 
-### Day 10 — Monday, June 15: Munich → Breda (by flight)
-*Morning in Munich, fly home via Amsterdam*
+## Paris Quick Reference — Dining & Activities
 
-- **08:00** Breakfast, pack, check out
-- **09:00–11:00** Last-minute sightseeing or shopping
-  - Quick visit to any missed highlight, or browse the shops around Marienplatz
-  - Pick up Bavarian souvenirs: Lebkuchen (gingerbread), Weißwurst mustard, beer stein
-- **11:30** S-Bahn S1/S8 from München Hbf to Munich Airport (MUC) (~40-47 min, ~€13-16/pp)
-- **~13:00** Fly Munich (MUC) → Amsterdam Schiphol (AMS)
-  - Direct flight ~1h 25m (KLM, easyJet, or Lufthansa)
-  - Estimated one-way price: **€85–120 per person** (book early for best fares)
-  - Check Google Flights / Skyscanner for exact pricing closer to trip
-- **~14:30** Arrive Amsterdam Schiphol
-- **15:00** NS Intercity Direct or IC from Schiphol → Breda (direct trains available, ~53 min–1h)
-- **~16:00** Arrive Breda — home well before 17:00!
+### Top Vietnamese Restaurants (13th arr.)
+| Restaurant       | Address            | Known For                             | Price     |
+| ---------------- | ------------------ | ------------------------------------- | --------- |
+| Dong Tam         | 12bis Rue Caillaux | Phở, bánh cuốn, bún chả               | €12–14/pp |
+| Le Bambou        | 70 Rue Baudricourt | Spring rolls, bánh cuốn, papaya salad | €10–15/pp |
+| Comme au Vietnam | 195 Ave de Choisy  | Black Angus phở, bánh xèo             | €14–20/pp |
+
+### Best-Value French Restaurants
+| Restaurant        | Address                            | Known For                                 | Price     |
+| ----------------- | ---------------------------------- | ----------------------------------------- | --------- |
+| Bouillon Chartier | 7 Rue du Fbg Montmartre, 9th       | Historic canteen, steak-frites, escargots | €15–25/pp |
+| Bouillon Julien   | 10 Rue du Fbg Saint-Denis, 10th    | Art Nouveau, onion soup, profiteroles     | €20–30/pp |
+| L'As du Fallafel  | 34 Rue des Rosiers, 4th            | Loaded falafel, shawarma                  | €8–10/pp  |
+| Au P'tit Grec     | 21 Rue Montagne Ste-Geneviève, 5th | Savory & sweet crêpes                     | €10–15/pp |
+| Allard            | 41 Rue St-André des Arts, 6th      | Burgundian bistro, 2-course menu          | €37/pp    |
+
+### Top Markets
+| Market                    | Days           | Hours      | Best For                                   |
+| ------------------------- | -------------- | ---------- | ------------------------------------------ |
+| Marché Bastille           | Thu & Sun      | 7:00–14:00 | Oysters, charcuterie, produce              |
+| Marché d'Aligre           | Daily exc. Mon | 8:00–13:00 | Falafel, paella, spices                    |
+| Marché des Enfants Rouges | Tue–Sun        | 8:30–19:30 | Global street food (oldest covered market) |
+| Rue Mouffetard            | Daily          | Mornings   | Cheeses, olives, merguez                   |
+
+### Bakeries Worth a Detour
+- **Du Pain et des Idées** (34 Rue Yves Toudic, 10th) — acclaimed pain des amis, €4–6
+- **Pierre Hermé** (multiple locations) — inventive macarons & pastries, €5–10
+
+### Attractions Closed for Renovation
+- ~~Centre Pompidou~~ — closed until 2030
+- ~~Montparnasse Tower~~ — closed since Mar 2026
+
+### Hidden Gems (Free/Low-Cost)
+- **Promenade Plantée** — elevated railway walkway from Bastille, 3 miles, free
+- **Galerie Vivienne & Passage des Panoramas** — 19th-century covered passages, free
+- **Buttes-aux-Cailles** (13th arr.) — colorful streets, street art, near Vietnamese quarter
+- **Canal Saint-Martin** — evening picnics & apéro with locals
+- **Parc des Buttes-Chaumont** (19th arr.) — cliffs, waterfalls, sunset from Temple de la Sibylle
+
+---
+
+## Luxembourg City Quick Reference (Day 7)
+
+### Top Sights
+| Sight                 | Price                | Hours              | Notes                             |
+| --------------------- | -------------------- | ------------------ | --------------------------------- |
+| Casemates du Bock     | €10/pp (students €8) | Daily 10:45–14:45+ | UNESCO, underground tunnels       |
+| Chemin de la Corniche | Free                 | 24/7               | "Europe's most beautiful balcony" |
+| Grund (lower town)    | Free                 | 24/7               | UNESCO, free elevator access      |
+| Grand Ducal Palace    | Free (exterior)      | 24/7               | Interior tours only Jul–Aug       |
+| Cathédrale Notre-Dame | Free                 | Daily              | Gothic, crypt worth visiting      |
+| MUDAM                 | €8 (free Wed)        | 10–18 (closed Tue) | Modern art, I.M. Pei building     |
+
+### Luxembourg Restaurants
+| Restaurant       | Location                      | Known For                                     | Price     |
+| ---------------- | ----------------------------- | --------------------------------------------- | --------- |
+| Mousel's Cantine | Clausen, Montée de Clausen 46 | Traditional Luxembourgish since 1825, brewery | €18–28/pp |
+| Am Tiirmschen    | Behind Grand Ducal Palace     | Most famous local cuisine, rustic décor       | €22–35/pp |
+| Dodo             | Place d'Armes                 | Colorful comfort food, terrace                | €12–18/pp |
+| Nirvana Cafe     | Near centre                   | Vegan Indian buffet                           | €9.50     |
+
+### Luxembourg Tips
+- **All public transport is FREE** — buses, trams, trains within the country
+- Walk from Gare Centrale to old town ~15 min, or take free tram
+- Free elevator connects upper town to Grund
+- Compact old town — all sights walkable in half a day
+
+---
+
+## Frankfurt Quick Reference (Days 8–9)
+
+### Top Sights
+| Sight           | Price            | Hours                  | Sunday? | Notes                                 |
+| --------------- | ---------------- | ---------------------- | ------- | ------------------------------------- |
+| Römerberg       | Free             | 24/7                   | Yes     | Medieval square, half-timbered houses |
+| Kaiserdom       | Free (tower €5)  | 9–18 (tower 10–17)     | Yes     | Gothic cathedral                      |
+| Eiserner Steg   | Free             | 24/7                   | Yes     | Skyline views, best at sunset         |
+| Kleinmarkthalle | Free entry       | Mon–Fri 8–18, Sat 8–16 | **No**  | 60+ food stalls                       |
+| Main Tower      | €9–11            | 10–21                  | Yes     | 200m, 360° panorama                   |
+| Museumsufer     | Free (riverbank) | 24/7                   | Yes     | Museums €10–18 each                   |
+
+### Frankfurt Apfelwein Taverns (Sachsenhausen)
+| Tavern            | Address           | Known For                                        | Price     |
+| ----------------- | ----------------- | ------------------------------------------------ | --------- |
+| Zum Gemalten Haus | Schweizer Str. 67 | Painted walls, communal tables, classic Ebbelwei | €15–22/pp |
+| Apfelwein Wagner  | Schweizer Str. 71 | Beloved institution, traditional Hessian dishes  | €14–20/pp |
+| Dauth-Schneider   | Neuer Wall 5-7    | Cozy tavern, seasonal specials                   | €15–25/pp |
+| Fichtekränzi      | Sachsenhausen     | Since 1849, ribs and house Ebbelwei              | €15–22/pp |
+
+### What to Order in Frankfurt
+- **Handkäse mit Musik** — tangy sour milk cheese with raw onions, vinegar, caraway; served with rye bread
+- **Grüne Soße** — cold sauce of 7 herbs (parsley, chives, cress, sorrel, chervil, borage, burnet) with hard-boiled eggs or schnitzel
+- **Apfelwein/Ebbelwei** — Frankfurt's apple wine, served from a Bembel (ceramic jug) into ridged glasses
+- **Frankfurter Würstchen** — the original Frankfurt sausage, not to be confused with Wiener
+
+### Frankfurt Tips
+- Sachsenhausen taverns are 15-min walk from Römerberg across Eiserner Steg
+- Most sights open on Sundays except Kleinmarkthalle and shops
+- Compact centre — everything walkable from Hauptbahnhof (20 min to Römerberg)
 
 ---
 
 ## Budget Estimate (Per Person)
 
-| Category                                            | Estimated Cost (€) | Notes                                               |
-| --------------------------------------------------- | -----------------: | --------------------------------------------------- |
-| **Transport**                                       |                    |                                                     |
-| Breda → Maastricht                                  |                 27 | NS Intercity via Eindhoven (~2h, transfer)          |
-| Maastricht → Luxembourg                             |                 25 | Via Liège, SNCB (~3h, 1 change)                     |
-| Luxembourg → Strasbourg                             |                 25 | TGV INOUI direct (~1h 30m)                          |
-| Strasbourg → Zurich                                 |                 60 | Via Basel SBB (~2.5–3h, 1 change)                   |
-| Zurich → Jenbach                                    |                 40 | ÖBB RailJet via Arlberg (~3h 40m–4h)                |
-| Jenbach → Achensee (bus)                            |                  3 | VVT Bus 8332 (~25-33 min)                           |
-| Achensee → Munich                                   |                 30 | Bus to Jenbach + DB IC/ÖBB direct (~1h 15m)         |
-| Munich → Amsterdam (flight)                         |                103 | One-way ~€85-120/pp (KLM/easyJet/Lufthansa)         |
-| Munich S-Bahn to airport                            |                 15 | S1/S8 to MUC (~40-47 min)                           |
-| Schiphol → Breda (train)                            |                 18 | NS IC direct (~53 min–1h)                           |
-| Local transport (buses, trams)                      |                 25 | Zurich day pass CHF 14, Innsbruck/Munich local      |
-| **Subtotal Transport**                              |            **371** |                                                     |
-|                                                     |                    |                                                     |
-| **Accommodation** (per person, sharing double room) |                    |                                                     |
-| Luxembourg (1 night)                                |                 60 | Budget hotel ~€120/room                             |
-| Strasbourg (2 nights)                               |                100 | ~€100/room/night                                    |
-| Zurich (2 nights)                                   |                160 | ~€160/room/night (Switzerland is expensive)         |
-| Achensee (2 nights)                                 |                 90 | ~€90/room/night (Tirolean guesthouse/hotel)         |
-| Munich (2 nights)                                   |                100 | ~€100/room/night                                    |
-| **Subtotal Accommodation**                          |            **510** |                                                     |
-|                                                     |                    |                                                     |
-| **Food**                                            |                    |                                                     |
-| 10 days × ~€45/day                                  |                450 | Mix of restaurants, beer gardens, markets, bakeries |
-|                                                     |                    |                                                     |
-| **Activities**                                      |                    |                                                     |
-| Pilatus Golden Round Trip                           |                100 | ~CHF 100 (Plan B: ~€80; Plan C: ~€40)               |
-| Rofan Cable Car (Achensee)                          |                 33 | ~€30-36 round trip                                  |
-| Achensee boat cruise                                |                 18 | Round trip on the lake                              |
-| Batorama boat (Strasbourg)                          |                 15 |                                                     |
-| Munich museum (1-2)                                 |                 15 | Alte Pinakothek Sunday rate or BMW Museum           |
-| Other entries/tips                                  |                 25 |                                                     |
-| **Subtotal Activities**                             |            **206** |                                                     |
-|                                                     |                    |                                                     |
-| **TOTAL PER PERSON**                                |        **~€1,537** |                                                     |
-| **TOTAL FOR 2 PERSONS**                             |        **~€3,074** |                                                     |
+| Category               | Est. Cost (pp)      | Notes                                                                                                                     |
+| ---------------------- | ------------------- | ------------------------------------------------------------------------------------------------------------------------- |
+| **Accommodation**      | €450–560            | 6 nights Paris (€100–130/n) + 1 Luxembourg (€90–120) + 1 Frankfurt (€80–110)                                              |
+| **Transport (trains)** | €126–220            | 4 legs, advance booking recommended                                                                                       |
+| **Local transport**    | €35–50              | Paris Navigo weekly or daily metro + RER Versailles                                                                       |
+| **Food**               | €350–480            | ~€40–55/day avg (mix of markets, bistros, restaurants)                                                                    |
+| **Activities**         | €170–225            | Museums, Versailles, Eiffel Tower, Sainte-Chapelle, Seine cruise, Casemates (€10), Main Tower (€10), Kaiserdom tower (€5) |
+| **Misc**               | €40–60              | SIM/data, snacks, souvenirs, tips                                                                                         |
+| **TOTAL**              | **€1,171–1,595 pp** | Target: ~€1,300 pp with advance booking                                                                                   |
 
-### Money-Saving Tips
-- Book Munich→Amsterdam flight early — easyJet/KLM often cheapest at ~€85-120/pp one-way
-- Book ÖBB tickets (Zurich→Innsbruck/Jenbach) on oebb.at for advance discounts (Sparschiene from ~€29)
-- Consider a Swiss Half Fare card (CHF 120) only if adding Swiss travel beyond Pilatus
-- Book SNCF TER tickets in advance on sncf-connect.com for modest savings
-- June accommodation is generally 10-20% cheaper than July/August peak — book early for best rates
-- Eat lunch as the big meal (set menus are cheaper at lunch)
-- Luxembourg has FREE public transport — no tickets needed for buses, trams, or trains within the country
-- Munich beer gardens allow you to bring your own food — just buy the drinks!
-- Carry a reusable water bottle (refill at public fountains in all cities)
-- Austria & Germany are significantly cheaper than Switzerland and Paris — this route saves ~€150/person vs the Paris version
+**For 2 people: ~€2,340–3,190 total, target ~€2,600**
+
+### Paris Navigo Pass Note
+- Navigo weekly pass runs **Monday to Sunday fixed** (€30.75/pp, all zones)
+- Your Paris stay is Sat Jun 6 – Thu Jun 11 — the pass would cover Sun Jun 7 – Sat Jun 13
+- **Recommendation:** Buy Navigo Semaine on Sunday Jun 7 — covers all remaining Paris days + Versailles RER
+- Alternative: Use contactless bank card with daily cap (~€8.50/day)
 
 ---
 
-## Weather Backup Summary
+## Key Bookings (Do ASAP — June is peak season)
 
-Early-to-mid June is early summer in Central Europe with average highs of 20-25°C across all destinations — warm and comfortable with fewer crowds than peak July/August. Rain is possible anywhere. The Pilatus cogwheel railway is typically fully open by mid-June.
-
-| Activity                              | Weather Risk                                       | Backup                                                                             |
-| ------------------------------------- | -------------------------------------------------- | ---------------------------------------------------------------------------------- |
-| **Pilatus Golden Round Trip** (Day 5) | HIGH — summit fog, wind closures, thunderstorms    | Plan B: Lucerne cultural day; Plan C: Zurich indoor day (see Day 5 details)        |
-| **Batorama boat tour** (Day 3)        | LOW — covered boats run in rain                    | Swap with Cave des Hospices or Alsatian Museum if heavy rain                       |
-| **Achensee lake day** (Day 7)         | MEDIUM — swimming/hiking less fun in rain          | Rofan cable car (dramatic in clouds), Achensee Museum, or bus to Jenbach/Zillertal |
-| **Rofan Cable Car** (Day 7)           | LOW — operates in most conditions                  | Views may be limited in fog; cable car closes in high winds/thunderstorms          |
-| **Englischer Garten** (Day 9)         | LOW — mostly outdoor but parks are fine in drizzle | Move to a museum morning (Alte Pinakothek, Deutsches Museum)                       |
-| **Munich → Breda flight** (Day 10)    | LOW — flight cancellation/delay possible           | Book flexible fare or have DB train backup (7-8h via Cologne)                      |
-
-**Weather apps to install before the trip:**
-- **MeteoSwiss** — best for Swiss Alps (Pilatus decision)
-- **ZAMG / GeoSphere Austria** — official Austrian weather service (Achensee)
-- **DWD WarnWetter** — German weather service (Munich, Cologne)
-- **Buienradar** — excellent rain radar for Netherlands and nearby
+| What                   | When to Book            | Where                                    |
+| ---------------------- | ----------------------- | ---------------------------------------- |
+| Breda → Paris train    | Now (4+ months ahead)   | nsinternational.com / eurostar.com       |
+| Paris → Luxembourg TGV | Now                     | sncf-connect.com                         |
+| Luxembourg → Frankfurt | Now                     | bahn.de                                  |
+| Frankfurt → Breda      | Now                     | bahn.de / nsinternational.com            |
+| Paris hotel (6 nights) | Now                     | booking.com — Latin Quarter or 11th arr. |
+| Notre-Dame reservation | Now (free, timed entry) | notredamedeparis.fr                      |
+| Eiffel Tower tickets   | 60 days before (Apr 7)  | tour-eiffel.fr                           |
+| Louvre timed entry     | 2–4 weeks before        | louvre.fr                                |
+| Versailles timed entry | 2–4 weeks before        | chateauversailles.fr                     |
+| Sainte-Chapelle        | 2–4 weeks before        | sainte-chapelle.fr                       |
+| Luxembourg hotel       | 2–4 weeks before        | booking.com                              |
+| Frankfurt hotel        | 2–4 weeks before        | booking.com                              |
 
 ---
 
-## Packing Notes (Summer)
+## Weather & Rainy Day Backup Plans
 
-- Light layers (can be cool in the Alps — expect 5-15°C at altitude, 20-28°C in cities)
-- Comfortable walking shoes + sandals for swimming
-- Swimwear & quick-dry towel (for Achensee)
-- Rain jacket (summer showers are common)
-- Plug adapter: Type C/E/F for NL/FR/LU/DE/AT, Type J for Switzerland only
-- Sunscreen and sunglasses
-- Small daypack for mountain day trips
+### June Weather at a Glance
+
+| City       | Avg High | Avg Low | Rain Chance | Typical Pattern                              |
+| ---------- | -------- | ------- | ----------- | -------------------------------------------- |
+| Paris      | 22–24°C  | 13–14°C | 25–28%/day  | Light afternoon showers, 8–9 rain days/month |
+| Luxembourg | 21–22°C  | 11–13°C | ~31%/day    | Rainier than Paris, 12–15 rain days/month    |
+| Frankfurt  | ~22°C    | ~12°C   | ~30%/day    | Similar to Luxembourg, ~12 rain days/month   |
+
+**Daylight:** ~16 hours (sunrise ~5:50, sunset ~9:50). Rain is usually short-lived showers, not all-day events.
+
+### Indoor Swaps for Rainy Days
+
+| Day            | Main Outdoor Activity              | Rain Backup                                                                               |
+| -------------- | ---------------------------------- | ----------------------------------------------------------------------------------------- |
+| 1 (Paris)      | Rue Mouffetard, Seine walk         | Galerie Vivienne or Passage des Panoramas (covered passages)                              |
+| 2 (Paris)      | Champ de Mars, Tuileries           | Extend Musée d'Orsay; café lunch on Rue Cler instead of picnic                            |
+| 3 (Paris)      | Champs-Élysées walk                | Extend Louvre to 4–5h; Passage Jouffroy + Verdeau (glass-roofed)                          |
+| 4 (Versailles) | Gardens & Musical Fountains        | Palace interior 3–4h; or skip Versailles → Grand Palais + Musée Jacquemart-André (€16/pp) |
+| 5 (Paris)      | Montmartre, Buttes-aux-Cailles     | Sacré-Cœur interior; Musée de Montmartre (€14/pp); indoor Seine cruise                    |
+| 6 (Paris)      | Bastille market, Promenade Plantée | Marché des Enfants Rouges (covered); covered passages; Musée Carnavalet (free)            |
+| 7 (Luxembourg) | Chemin de la Corniche, Grund       | Casemates are underground; add MUDAM (€8, Fri open till 23:00) or National Museum (€7)    |
+| 8 (Frankfurt)  | Römerberg, Eiserner Steg           | Städel Museum (€16/pp); Kleinmarkthalle (covered, Sat); MyZeil mall                       |
+| 9 (Frankfurt)  | Main river walk                    | Main Tower is enclosed glass; Kaiserdom interior; Städel (if not visited Day 8)           |
+
+### Day-Swapping Strategy
+
+Paris days can be reordered to match the forecast (check 2–3 days ahead):
+- **Indoor-heavy** (best for rain): Day 3 (Louvre), Day 5 (Orangerie/Rodin)
+- **Outdoor-heavy** (need sun): Day 4 (Versailles gardens), Day 6 (Bastille market, Promenade Plantée)
+- Day 2 (Eiffel Tower) and Day 4 (Versailles — Tuesday Musical Fountains) are date-sensitive; other Paris days are flexible to swap
+
+### Forecast Apps
+- **Paris:** Météo-France (meteofrance.com)
+- **Luxembourg:** MeteoLux (meteolux.lu)
+- **Frankfurt:** DWD WarnWetter app
+
+*Detailed backup plans with addresses and prices: see references/weather-backup-plans.md*
 
 ---
 
-## Key Bookings to Make in Advance
-
-1. **Flight** Munich → Amsterdam Schiphol (book early on Google Flights/Skyscanner — KLM, easyJet, or Lufthansa, ~€85-120/pp one-way)
-2. **ÖBB** Zurich → Innsbruck/Jenbach (2-3 months ahead, oebb.at — Sparschiene deals)
-3. **Pilatus Golden Round Trip** tickets (can often buy day-of, but check pilatus.ch)
-4. **Hotels** throughout (earlier = better prices, especially Achensee in summer)
-5. **Achensee accommodation**: book a Tirolean Gasthof or small hotel in Pertisau or Maurach — fills up in summer
-6. **Rofan Cable Car**: no advance booking needed, buy on-site
-7. **Strasbourg Batorama**: bookable online for time slots (batorama.com)
+## Packing Notes
+- Comfortable walking shoes (lots of cobblestones in Paris, Luxembourg, Frankfurt)
+- Light layers — June mornings/evenings can be cool (13°C), afternoons warm (22–24°C)
+- **Compact umbrella + light rain jacket** — essential for June showers across all cities
+- Power adapter: Type C/E/F (same across NL/France/Luxembourg/Germany)
+- EU health insurance card (EHIC)
+- Copies of residence permits (for any border checks)
 
 ---
 
-*References: See /references/ folder for detailed train schedules, pricing sources, and restaurant/activity recommendations.*
+## Emergency Contacts
+- EU emergency: 112
+- Dutch embassy Paris: +33 1 40 62 33 00
+- Dutch embassy Luxembourg: +352 22 75 70
+- Dutch consulate Frankfurt: +49 69 97 09 190
 
-**⚠️ Verification note (April 2026)**: All restaurant and activity prices are based on May 2025 knowledge. Expect ~3-5% inflation. A confidence-tiered verification checklist with a pre-trip action plan is in `references/restaurant-verification-checklist.md`. Key items to verify before departure: Neue Pinakothek reopening, Gaisalm hut seasonal opening, Achenseebahn status, and all Tier 3 (smaller) restaurant addresses.
+---
+
+*Plan created April 2026. Train prices verified via web search April 5, 2026. Verify all prices and schedules before booking — June is peak season and prices may change.*

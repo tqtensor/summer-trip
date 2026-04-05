@@ -1,112 +1,74 @@
-# Weather Backup Plans — Reference Data
+# Weather & Rainy Day Backup Plans — June 2026
 
-## Mount Pilatus Weather Considerations
+## June Weather Summary
 
-### Operating Season & Conditions
-- **Cogwheel railway (Alpnachstad–Pilatus Kulm)**: Operates mid-May to mid-November (weather permitting)
-- **Aerial cableways (Pilatus Kulm–Fräkmüntegg–Kriens)**: Year-round, but can close in high winds or thunderstorms
-- **Lake boats (Lucerne–Alpnachstad)**: Seasonal, typically April–October
-- In severe weather, individual segments may close while others remain open
-- Partial Golden Round Trip possible: e.g., cable car up and down from Kriens side only
+| City            | Avg High °C | Avg Low °C | Rain Days | Monthly Rainfall | Daily Rain Chance |
+| --------------- | ----------- | ---------- | --------- | ---------------- | ----------------- |
+| Paris           | 22–24       | 13–14      | 8–9       | 50–65 mm         | 25–28%            |
+| Luxembourg City | 21–22       | 11–13      | 12–15     | 70–80 mm         | ~31%              |
+| Frankfurt       | ~22         | ~12        | ~12       | 70–90 mm         | ~30%              |
 
-### Weather Patterns — Lucerne/Pilatus in July
-- Average high: 24°C in valley, 8-12°C at summit (2,132m)
-- Average rainfall: 150-170mm over 12-14 days
-- Thunderstorms more common in afternoons — morning departures are strategically better
-- Valley fog can obscure views even when summit is above the cloud line (check webcams!)
-- Best visibility: after a cold front passes, early morning
+- Long days: ~16 hours of daylight, sunrise ~5:50 AM, sunset ~9:50 PM
+- Rain is usually light and short-lived (afternoon showers, not all-day downpours)
+- Mornings and evenings can be cool (13°C) — layers essential
+- Luxembourg is rainier than Paris on average
 
-### Refund/Rebooking Policy (General)
-- Pilatus Bahnen typically offers refunds or exchanges when operations are suspended due to weather
-- Individual tickets for cable car segments may be available as alternatives
-- Check pilatus.ch for real-time operating status and webcams
+Sources: Perplexity web search (historical climate averages), April 2026.
 
-## Backup Venue Details
+## Paris Indoor Alternatives by Day
 
-### Plan B: Lucerne Cultural Day
+### Day 1 (Sat Jun 6) — Arrival Day
+- **Outdoor:** Seine walk, Notre-Dame exterior, Rue Mouffetard, Pont des Arts
+- **Rain backup:** Notre-Dame & Sainte-Chapelle are indoor visits; skip Mouffetard → browse covered **Galerie Vivienne** or **Passage des Panoramas** instead; dinner at Au P'tit Grec is indoors
 
-#### Swiss Museum of Transport (Verkehrshaus)
-- Address: Lidostrasse 5, 6006 Luzern
-- Hours: Daily 10:00–17:00 (summer may extend to 18:00)
-- Price: CHF 36 adult / CHF 18 with Swiss Half Fare
-- Includes: Planetarium (CHF 18 extra), Swiss Chocolate Adventure (CHF 15 extra), IMAX
-- Allow 2-3 hours minimum
+### Day 2 (Sun Jun 7) — Eiffel Tower & Orsay
+- **Outdoor:** Champ de Mars, Tuileries Garden, Seine walk
+- **Rain backup:** Eiffel Tower 2nd floor has indoor exhibits; Musée d'Orsay is fully indoor; replace outdoor picnic with café lunch on Rue Cler (covered shops); skip Seine evening walk → extend Marais dinner
 
-#### Rosengart Collection
-- Address: Pilatusstrasse 10, 6003 Luzern
-- Hours: Daily 10:00–18:00 (April–October)
-- Price: CHF 20 adult
-- Highlights: 180+ works by Picasso, major Klee collection
-- Allow 1-1.5 hours
+### Day 3 (Mon Jun 8) — Louvre Day
+- **Outdoor:** Tuileries to Champs-Élysées walk, Arc de Triomphe rooftop
+- **Rain backup:** Louvre is fully indoor (extend to 4–5h); Arc de Triomphe interior museum is excellent; replace Champs-Élysées walk with **Passage Jouffroy** + **Passage Verdeau** (connected glass-roofed passages near Grands Boulevards)
 
-#### Glacier Garden (Gletschergarten)
-- Address: Denkmalstrasse 4, 6006 Luzern
-- Hours: Daily 10:00–18:00 (summer)
-- Price: CHF 18 adult
-- Includes: Ice-age potholes, geological museum, mirror maze, observation tower
+### Day 4 (Tue Jun 9) — Versailles
+- **Outdoor:** Versailles gardens, Musical Fountains, picnic
+- **Rain backup:** Palace interior allows 3–4h; eat at indoor café instead of garden picnic; Musical Fountains operate in rain. **Major rain alternative:** Skip Versailles → visit **Grand Palais** (reopened Jun 2025, rotating exhibitions) + **Musée Jacquemart-André** (~€16/pp, Italian Renaissance art)
 
-### Plan C: Zurich Indoor Day
+### Day 5 (Wed Jun 10) — Montmartre & Local Life
+- **Outdoor:** Montmartre walk, Sacré-Cœur steps, Buttes-aux-Cailles, Canal Saint-Martin
+- **Rain backup:** Sacré-Cœur interior is free; add **Musée de Montmartre** (€14/pp, covered); Orangerie is indoor; replace Canal Saint-Martin with indoor Seine cruise (Bateaux Mouches — covered section); **Musée Rodin** indoor galleries if garden too wet
 
-#### Kunsthaus Zürich
-- Address: Heimplatz 1, 8001 Zürich
-- Hours: Tue/Fri/Sat/Sun 10:00–18:00, Wed/Thu 10:00–20:00. **Closed Mondays** — but Day 5 is Wednesday, so open until 20:00
-- Price: CHF 23 adult (permanent collection); special exhibitions may cost extra
-- New Chipperfield extension: impressionist/post-impressionist collection
-- Allow 2-3 hours
+### Day 6 (Thu Jun 11) — Markets & Hidden Gems
+- **Outdoor:** Marché Bastille, Promenade Plantée, Père Lachaise
+- **Rain backup:** Swap Bastille market → **Marché des Enfants Rouges** (covered, open Thu); replace Promenade Plantée with covered passages (Panoramas + Jouffroy); Père Lachaise is atmospheric in rain (bring umbrella) or swap to **Musée Carnavalet** (free, Paris history, Le Marais)
 
-#### Landesmuseum (Swiss National Museum)
-- Address: Museumstrasse 2, 8001 Zürich (next to Hauptbahnhof)
-- Hours: Tue–Sun 10:00–17:00, Thu 10:00–19:00. **Closed Mondays** — Wednesday is fine
-- Price: CHF 10 adult
-- Covers Swiss history from prehistory to present
+## Luxembourg City Indoor Alternatives (Day 7, Fri Jun 12)
 
-#### FIFA Museum
-- Address: Seestrasse 27, 8002 Zürich
-- Hours: Tue–Sun 10:00–18:00. **Closed Mondays** — Wednesday is fine
-- Price: CHF 24 adult
-- Interactive: penalty kick simulators, World Cup history
+- **Casemates du Bock** — underground tunnels, rain-proof
+- **Chemin de la Corniche** — exposed; in heavy rain, skip and extend Casemates or covered old town
+- **MUDAM** — indoor modern art museum (€8, Fri open 10–23 with late-night events)
+- **National Museum of History and Art** (Marché-aux-Poissons) — €7/pp, indoor
+- **Neumünster Abbey** in Grund — free exhibitions, covered
+- All restaurants are indoor; skip Pétrusse evening walk if rain, extend dinner with friend
 
-#### Lindt Home of Chocolate
-- Address: Schokoladenplatz 1, 8802 Kilchberg
-- Access: S-Bahn S8 from Zürich HB to Kilchberg (~20 min)
-- Hours: Daily 10:00–18:00
-- Price: CHF 16 adult
-- Highlights: World's largest chocolate fountain (9m), chocolate-making tour, generous tastings
+## Frankfurt Indoor Alternatives (Days 8–9, Sat–Sun Jun 13–14)
 
-## Other Weather-Dependent Activities
+- **Kleinmarkthalle** — fully covered food market (Sat only)
+- **Städel Museum** — world-class art (Rembrandt, Vermeer, Monet), €16/pp, open Sat–Sun 10–18
+- **Historisches Museum Frankfurt** — city history, €12/pp, modern building
+- **MyZeil** — dramatic covered shopping mall near Zeil (free to walk through)
+- **Main Tower** — enclosed glass observation deck, works in any weather
+- **Sachsenhausen taverns** — all indoor dining, unaffected by rain
+- **Kaiserdom** interior — covered; tower climb exposed at top only
 
-### Strasbourg — Batorama Boat Tour
-- Covered boats available — operates in most weather
-- Duration: ~70 min
-- Rarely cancelled; heavy thunderstorms may cause brief delays
+## Day-Swapping Strategy
 
-### Achensee, Austria — Lake Activities
-- Swimming and boat trips weather-dependent; Achensee Schiffahrt ferries run rain or shine but less enjoyable
-- Backup: Notburga Museum in Eben am Achensee, or take the Rofan cable car (operates in most weather; summit views may be clouded)
-- Indoor option: Atoll Achensee water park (swimming, sauna, wellness)
+Paris days can be reordered to match weather:
+- **Indoor-heavy days** (move to rainy forecasts): Day 3 (Louvre), Day 5 (Orangerie/Rodin)
+- **Outdoor-heavy days** (move to sunny forecasts): Day 4 (Versailles gardens), Day 6 (Bastille market, Promenade Plantée)
+- Check forecast 2–3 days ahead and swap if needed — no bookings are date-locked except Eiffel Tower (Day 2)
 
-### Munich, Germany — Outdoor Plans
-- English Garden and beer gardens are weather-dependent
-- Backup: Alte Pinakothek, Deutsches Museum, BMW Welt (all indoors, excellent rainy-day options)
-- Viktualienmarkt has some covered sections but is best in dry weather
-
-### Cologne, Germany — Cathedral & Old Town
-- Cologne Cathedral is indoors; not weather-dependent
-- Museum Ludwig, Chocolate Museum, and Romano-Germanic Museum all provide indoor alternatives
-- Rhein river walks best in dry weather; Kölsch pub crawl is entirely indoors
-
-## July Weather Averages by City
-
-| City           | Avg High | Avg Low | Rain Days | Avg Rainfall |
-| -------------- | -------- | ------- | --------- | ------------ |
-| Maastricht     | 23°C     | 13°C    | 10        | 75mm         |
-| Luxembourg     | 24°C     | 14°C    | 10        | 70mm         |
-| Strasbourg     | 26°C     | 15°C    | 10        | 65mm         |
-| Zurich         | 25°C     | 15°C    | 12        | 130mm        |
-| Lucerne        | 24°C     | 14°C    | 14        | 155mm        |
-| Pilatus summit | 10°C     | 4°C     | 15        | 200mm+       |
-| Achensee       | 23°C     | 12°C    | 13        | 140mm        |
-| Munich         | 24°C     | 14°C    | 12        | 120mm        |
-| Cologne        | 24°C     | 14°C    | 10        | 75mm         |
-
-*Note: Data based on established climate knowledge (up to May 2025). Verify real-time conditions using MeteoSwiss, ZAMG (Austria), and DWD (Germany) apps/websites during the trip.*
+## General Tips
+- June rain in Western Europe is typically afternoon showers lasting 30–60 min
+- Always carry a compact umbrella and light rain jacket
+- Museum queues are shorter on rainy days — take advantage
+- Forecast apps: Météo-France (Paris), MeteoLux (Luxembourg), DWD WarnWetter (Frankfurt)
