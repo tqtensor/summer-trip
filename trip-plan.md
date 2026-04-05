@@ -6,7 +6,7 @@
 | ------------- | --------------------------------------------------------------------------- |
 | **Travelers** | 2 adults (Vietnamese, NL permanent residents — no visa needed for Schengen) |
 | **Duration**  | 10 nights / 11 days                                                         |
-| **Dates**     | Saturday July 18 – Tuesday July 28, 2026                                    |
+| **Dates**     | Saturday June 6 – Tuesday June 16, 2026                                     |
 | **Style**     | Train-based, mix of city culture, alpine scenery, and local cuisine         |
 | **Start/End** | Breda, Netherlands                                                          |
 
@@ -18,14 +18,14 @@ This route forms a logical clockwise loop through southeastern Netherlands, Luxe
 
 | #   | City            | Nights        | Dates                   | Purpose                                    |
 | --- | --------------- | ------------- | ----------------------- | ------------------------------------------ |
-| 1   | Maastricht      | 0 (day visit) | Sat Jul 18              | Coffee/lunch with friend, then continue    |
-| 2   | Luxembourg City | 1             | Sat Jul 18 – Sun Jul 19 | Visit friend at University of Luxembourg   |
-| 3   | Strasbourg      | 2             | Sun Jul 19 – Tue Jul 21 | French city #2, Alsatian culture & cuisine |
-| 4   | Zurich          | 2             | Tue Jul 21 – Thu Jul 23 | Visit friend + Alpine day trip             |
-| 5   | Paris           | 5             | Thu Jul 23 – Tue Jul 28 | Main destination: sights, food, culture    |
-| —   | Breda           | —             | Tue Jul 28              | Return home                                |
+| 1   | Maastricht      | 0 (day visit) | Sat Jun 6               | Coffee/lunch with friend, then continue    |
+| 2   | Luxembourg City | 1             | Sat Jun 6 – Sun Jun 7   | Visit friend at University of Luxembourg   |
+| 3   | Strasbourg      | 2             | Sun Jun 7 – Tue Jun 9   | French city #2, Alsatian culture & cuisine |
+| 4   | Zurich          | 2             | Tue Jun 9 – Thu Jun 11  | Visit friend + Alpine day trip             |
+| 5   | Paris           | 5             | Thu Jun 11 – Tue Jun 16 | Main destination: sights, food, culture    |
+| —   | Breda           | —             | Tue Jun 16              | Return home                                |
 
-**Total: 10 nights (Sat–Tue), matching the requested duration.**
+**Total: 10 nights (Sat Jun 6 – Tue Jun 16), matching the requested duration.**
 
 ### Why this route order?
 
@@ -50,7 +50,7 @@ All legs are under 4–5 hours by train. No backtracking.
 
 ## Daily Itinerary
 
-### Day 1 — Saturday, July 18: Breda → Maastricht → Luxembourg City
+### Day 1 — Saturday, June 6: Breda → Maastricht → Luxembourg City
 *Travel day with friend visit*
 
 - **08:30** Depart Breda by NS Intercity
@@ -74,7 +74,7 @@ All legs are under 4–5 hours by train. No backtracking.
 
 ---
 
-### Day 2 — Sunday, July 19: Luxembourg City → Strasbourg
+### Day 2 — Sunday, June 7: Luxembourg City → Strasbourg
 *Morning with friend, afternoon travel*
 
 - **09:00–12:00** Visit friend at University of Luxembourg (Kirchberg campus or Belval)
@@ -94,7 +94,7 @@ All legs are under 4–5 hours by train. No backtracking.
 
 ---
 
-### Day 3 — Monday, July 20: Strasbourg — Full Day
+### Day 3 — Monday, June 8: Strasbourg — Full Day
 *Explore Alsatian culture and cuisine*
 
 - **09:00** Breakfast at a local boulangerie
@@ -124,7 +124,7 @@ All legs are under 4–5 hours by train. No backtracking.
 
 ---
 
-### Day 4 — Tuesday, July 21: Strasbourg → Zurich
+### Day 4 — Tuesday, June 9: Strasbourg → Zurich
 *Travel day with scenic route*
 
 - **09:00** Breakfast, check out
@@ -150,7 +150,7 @@ All legs are under 4–5 hours by train. No backtracking.
 
 ---
 
-### Day 5 — Wednesday, July 22: Zurich — Alpine Day Trip
+### Day 5 — Wednesday, June 10: Zurich — Alpine Day Trip
 *Mountain excursion*
 
 #### Plan A: Mount Pilatus Golden Round Trip (fair weather)
@@ -189,8 +189,8 @@ Check weather the evening before (Day 4) using:
 | Heavy rain or thunderstorm warnings              | **Plan C** — Zurich indoor day                             |
 
 **Key Pilatus weather facts:**
-- The cogwheel railway and aerial cableways can close in high winds, thunderstorms, or heavy snow (rare in July but possible at 2,132m)
-- Even in July, summit temperatures can be 10-15°C colder than the valley — bring a warm layer regardless
+- The cogwheel railway and aerial cableways can close in high winds, thunderstorms, or heavy snow (rare in June but possible at 2,132m)
+- Even in June, summit temperatures can be 10-15°C colder than the valley — bring a warm layer regardless
 - Morning fog in the valley often clears by 10:00; if forecast shows clearing, delay departure by 1-2 hours rather than switching plans
 - Golden Round Trip tickets are typically refundable or exchangeable if operations are suspended due to weather — check at purchase
 
@@ -246,7 +246,7 @@ Check weather the evening before (Day 4) using:
 
 ---
 
-### Day 6 — Thursday, July 23: Zurich → Paris
+### Day 6 — Thursday, June 11: Zurich → Paris
 *Travel day*
 
 - **08:30** Breakfast, check out
@@ -265,17 +265,19 @@ Check weather the evening before (Day 4) using:
 **Accommodation**: Paris hotel/apartment (Night 1 of 5)
 **Meals**: Breakfast in Zurich, dinner in Paris
 
+*Eiffel Tower booking: book timed entry on tour-eiffel.fr ~60 days ahead — around mid-April 2026.*
+
 ---
 
-### Day 7 — Friday, July 24: Paris — Iconic Sights
+### Day 7 — Friday, June 12: Paris — Iconic Sights
 *Major landmarks day*
 
 - **08:30** Breakfast at café
-- **09:00** Eiffel Tower (book timed entry on tour-eiffel.fr 60 days ahead — €29.40/person for summit by lift)
+- **09:00** Eiffel Tower (book timed entry on tour-eiffel.fr ~60 days ahead, i.e. mid-April — €29.40/person for summit by lift)
   - Or walk stairs to 2nd floor (€11.80) — good exercise with shorter queues
 - **11:30** Walk along Seine to Musée d'Orsay
 - **12:00** Lunch near Saint-Germain-des-Prés
-- **13:30–16:00** Musée d'Orsay (€16/person, free first Sunday of month but Jul 24 is Friday)
+- **13:30–16:00** Musée d'Orsay (€16/person, free first Sunday of month but Jun 12 is Friday)
   - Impressionist masterpieces: Monet, Renoir, Van Gogh, Degas
 - **16:30** Walk across to Tuileries Garden
 - **17:30** Place de la Concorde → Champs-Élysées walk
@@ -286,7 +288,7 @@ Check weather the evening before (Day 4) using:
 
 ---
 
-### Day 8 — Saturday, July 25: Paris — Art & Montmartre
+### Day 8 — Saturday, June 13: Paris — Art & Montmartre
 *Culture and charming neighborhoods*
 
 - **08:00** Early start: Louvre Museum (book online, €22/person)
@@ -310,7 +312,7 @@ Check weather the evening before (Day 4) using:
 
 ---
 
-### Day 9 — Sunday, July 26: Paris — Versailles Day Trip
+### Day 9 — Sunday, June 14: Paris — Versailles Day Trip
 *Royal splendor outside the city*
 
 - **08:30** Train from central Paris to Versailles-Château-Rive-Gauche (RER C from Saint-Michel or Musée d'Orsay, ~40 min, ~€4.05 each way / ~€8.10 round trip — buy at RER station, verify at station whether contactless tap works for RER C to Versailles — if not, buy a paper ticket)
@@ -334,7 +336,7 @@ Check weather the evening before (Day 4) using:
 
 ---
 
-### Day 10 — Monday, July 27: Paris — Leisure Day
+### Day 10 — Monday, June 15: Paris — Leisure Day
 *Relaxed pace, personal picks*
 
 - **09:00** Sleep in, leisurely breakfast
@@ -361,7 +363,7 @@ Check weather the evening before (Day 4) using:
 
 ---
 
-### Day 11 — Tuesday, July 28: Paris → Breda
+### Day 11 — Tuesday, June 16: Paris → Breda
 *Return home*
 
 - **09:00** Breakfast, pack, check out
@@ -390,9 +392,9 @@ Check weather the evening before (Day 4) using:
 | **Accommodation** (per person, sharing double room) |                    |                                                                                   |
 | Luxembourg (1 night)                                |                 60 | Budget hotel ~€120/room                                                           |
 | Strasbourg (2 nights)                               |                100 | ~€100/room/night                                                                  |
-| Zurich (2 nights)                                   |                170 | ~€170/room/night (Switzerland is expensive; July peak)                            |
+| Zurich (2 nights)                                   |                160 | ~€160/room/night (Switzerland is expensive; June slightly below peak)             |
 | Paris (5 nights)                                    |                350 | ~€140/room/night                                                                  |
-| **Subtotal Accommodation**                          |            **680** |                                                                                   |
+| **Subtotal Accommodation**                          |            **670** |                                                                                   |
 |                                                     |                    |                                                                                   |
 | **Food**                                            |                    |                                                                                   |
 | 10 days × ~€50/day                                  |                500 | Mix of restaurants, bakeries, markets                                             |
@@ -408,14 +410,15 @@ Check weather the evening before (Day 4) using:
 | Other entries/tips                                  |                 30 |                                                                                   |
 | **Subtotal Activities**                             |            **250** |                                                                                   |
 |                                                     |                    |                                                                                   |
-| **TOTAL PER PERSON**                                |        **~€1,710** |                                                                                   |
-| **TOTAL FOR 2 PERSONS**                             |        **~€3,420** |                                                                                   |
+| **TOTAL PER PERSON**                                |        **~€1,700** |                                                                                   |
+| **TOTAL FOR 2 PERSONS**                             |        **~€3,400** |                                                                                   |
 
 ### Money-Saving Tips
 - Book Eurostar (Paris→Rotterdam) and TGV Lyria (Zurich→Paris) 3 months in advance for lowest fares (~€35-49 each)
 - Book SNCF TER tickets in advance on sncf-connect.com for modest savings
 - Consider a Swiss Half Fare card (CHF 120) only if adding Swiss travel beyond Pilatus
 - Use **contactless bank card** for Paris metro (daily cap ~€8.50) — no Navigo card or photo needed. Navigo weekly pass is poor value since the trip spans two calendar weeks (Mon–Sun fixed). See "Paris Local Transport Guide" section for full breakdown.
+- June accommodation is generally 10-20% cheaper than July peak — book early for best rates
 - Eat lunch as the big meal (set menus/formules are cheaper at lunch)
 - Luxembourg has FREE public transport — no tickets needed for buses, trams, or trains within the country
 - Carry a reusable water bottle (refill at public fountains in all cities)
@@ -424,7 +427,7 @@ Check weather the evening before (Day 4) using:
 
 ## Weather Backup Summary
 
-July is peak summer in Western/Central Europe with average highs of 24-28°C across all destinations. However, rain is possible anywhere — July averages 8-12 rainy days in Paris, 10-14 in Zurich/Lucerne, and 10-12 in Strasbourg.
+Early-to-mid June is early summer in Western/Central Europe with average highs of 20-25°C across all destinations — warm and comfortable with fewer crowds than peak July/August. Rain is possible anywhere — June averages 8-11 rainy days in Paris, 12-14 in Zurich/Lucerne, and 10-12 in Strasbourg. The Pilatus cogwheel railway is typically fully open by mid-June.
 
 | Activity                              | Weather Risk                                    | Backup                                                                                                                           |
 | ------------------------------------- | ----------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------- |
@@ -450,7 +453,7 @@ July is peak summer in Western/Central Europe with average highs of 24-28°C acr
 
 ### Recommended: Contactless Bank Card + Versailles RER Tickets
 
-Your Paris stay (Thu Jul 23 afternoon – Tue Jul 28 midday) spans two calendar weeks, which makes the **Navigo weekly pass poor value** — it runs Monday–Sunday only, so a pass bought for the week of Jul 20–26 would only cover 4 of your ~5.5 days.
+Your Paris stay (Thu Jun 11 afternoon – Tue Jun 16 midday) spans two calendar weeks, which makes the **Navigo weekly pass poor value** — it runs Monday–Sunday only, so a pass bought for the week of Jun 8–14 would only cover 4 of your ~5.5 days.
 
 **Best strategy**: Tap your **contactless bank card** (or Apple Pay / Google Pay) directly at metro turnstiles.
 
@@ -466,12 +469,12 @@ Your Paris stay (Thu Jul 23 afternoon – Tue Jul 28 midday) spans two calendar 
 
 | Day          | Date   | Key Routes                                   | Est. Cost       |
 | ------------ | ------ | -------------------------------------------- | --------------- |
-| Day 6 (Thu)  | Jul 23 | Gare de Lyon → hotel, evening walk           | €4.30           |
-| Day 7 (Fri)  | Jul 24 | Eiffel → Orsay → Tuileries → Champs-Élysées  | €8.50 (cap)     |
-| Day 8 (Sat)  | Jul 25 | Louvre → 13e (Vietnamese) → Montmartre       | €8.50 (cap)     |
-| Day 9 (Sun)  | Jul 26 | Versailles (RER C €8.10 RT) + Île de la Cité | €8.10 + €4.30   |
-| Day 10 (Mon) | Jul 27 | Neighborhoods → market → museum → Seine      | €8.50 (cap)     |
-| Day 11 (Tue) | Jul 28 | Hotel → Gare du Nord                         | €2.15           |
+| Day 6 (Thu)  | Jun 11 | Gare de Lyon → hotel, evening walk           | €4.30           |
+| Day 7 (Fri)  | Jun 12 | Eiffel → Orsay → Tuileries → Champs-Élysées  | €8.50 (cap)     |
+| Day 8 (Sat)  | Jun 13 | Louvre → 13e (Vietnamese) → Montmartre       | €8.50 (cap)     |
+| Day 9 (Sun)  | Jun 14 | Versailles (RER C €8.10 RT) + Île de la Cité | €8.10 + €4.30   |
+| Day 10 (Mon) | Jun 15 | Neighborhoods → market → museum → Seine      | €8.50 (cap)     |
+| Day 11 (Tue) | Jun 16 | Hotel → Gare du Nord                         | €2.15           |
 | **Total**    |        |                                              | **~€44/person** |
 
 #### Fallback: Navigo Easy Card
@@ -499,7 +502,7 @@ If your Dutch bank card doesn't work at turnstiles (check with your bank before 
 ---
 
 ## Packing Notes (Summer)
-- Light layers (can be cool in the Alps even in July)
+- Light layers (can be cool in the Alps in early June — expect 5-15°C at altitude)
 - Comfortable walking shoes
 - Rain jacket (summer showers are common)
 - Plug adapter (Type C/E/F for NL/FR/LU, Type J for Switzerland)
