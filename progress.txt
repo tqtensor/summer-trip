@@ -1,0 +1,58 @@
+# Trip Planning Progress
+
+## Completed Tasks
+- [x] Plan overall route, dates, nightly breakdown, daily itinerary, budget estimate, and full trip plan
+  - Created trip-plan.md with complete 11-day itinerary (Sat Jul 18 – Tue Jul 28, 2026)
+  - Route: Breda → Maastricht → Luxembourg → Strasbourg → Zurich → Paris → Breda
+  - Created references/train-connections.md with all train legs
+  - Self-reviewed against trip-review.md criteria; fixed Zurich hotel pricing
+  - Includes: daily schedule, accommodation plan, activities, budget (~€1,714/person)
+- [x] Research and verify train schedules/prices
+  - Expanded references/train-connections.md with detailed route options, durations, operators, and booking sites
+  - Fixed Thalys→Eurostar branding throughout trip-plan.md (merger completed 2023)
+  - Added Luxembourg free public transport note
+  - Added booking timeline (when to book each leg)
+  - Added rail pass comparison (Eurail vs Half Fare vs Navigo)
+  - Updated budget: transport reduced from €287 to €267/person with advance booking estimates
+  - Total budget updated to ~€1,694/person
+  - Note: Web search was blocked; used established fare knowledge. Flag for re-verification when booking opens
+- [x] Refine restaurant and activity recommendations with current web data
+  - Added 30+ named restaurants across all 5 cities with addresses, price ranges, and signature dishes
+  - Maastricht: Café Sjiek, Gadsby, Reitz, Bisschopsmolen (4 options for lunch stop)
+  - Luxembourg: Am Tiirmschen, Brasserie Guillaume, Mesa Verde (3 dinner options)
+  - Strasbourg: Au Pont Corbeau, Chez Yvonne, Le Clou, Maison Kammerzell, La Corde à Linge, Sao Mai, Pho Viet (7 options across 2 dinners)
+  - Zurich: Zeughauskeller, Hiltl, Sternen Grill (3 options + friend's choice)
+  - Paris: Chez Janou, Le Bouillon Chartier, Le Bistrot Paul Bert, Chez L'Ami Jean, Breizh Café, L'As du Fallafel, Phở 14, Phở Tai, Pho Bida, Le Petit Saigon, Marché des Enfants Rouges (11+ options)
+  - Added activity details: Strasbourg astronomical clock timing, Cave des Hospices, Grossmünster tower, Lucerne landmarks
+  - Created references/restaurants-and-activities.md with full reference data
+  - Self-review fixes: corrected trip end date (Jul 29→Jul 28), removed Christmas market reference in July, fixed Eiffel Tower pricing (€29.40), added Centre Pompidou renovation warning, fixed geographically illogical dinner suggestion
+  - Budget updated to ~€1,697/person
+  - Note: Web search was blocked; used established knowledge (up to May 2025). Restaurant availability should be verified closer to travel date.
+
+- [x] Add backup plans for weather-dependent activities (Pilatus day trip)
+  - Added 3-tier weather decision guide for Day 5: Plan A (Pilatus), Plan B (Lucerne cultural day), Plan C (Zurich indoor day)
+  - Plan B includes: Swiss Museum of Transport, Rosengart Collection, Glacier Garden, Old Town walk, 2 restaurant options
+  - Plan C includes: Kunsthaus Zürich, FIFA Museum/Landesmuseum/Lindt Home of Chocolate, Im Viadukt, Café Sprüngli
+  - Added rain backup notes for Strasbourg boat tour (Day 3), Versailles gardens (Day 9), Seine cruise (Day 10), Montmartre (Day 8), Eiffel Tower (Day 7)
+  - Added Weather Backup Summary section with risk table, general Paris rainy-day swaps, and recommended weather apps (MeteoSwiss, Météo-France, Buienradar)
+  - Created references/weather-backup-plans.md with venue details, opening hours, prices, and July climate averages for all cities
+  - Added budget note: backup plans are cheaper than Pilatus (Plan B ~€80/pp, Plan C ~€40/pp vs €100/pp)
+  - Self-reviewed: verified museum opening days match Wednesday (Day 5); no scheduling conflicts found
+  - Note: Web search was blocked; used established knowledge (up to May 2025). Verify museum hours and prices closer to travel date.
+
+- [x] Research Paris Navigo pass details and optimize local transport
+  - Analyzed Navigo weekly pass vs Navigo Easy vs contactless bank card for the Thu-Tue Paris stay
+  - Key finding: Navigo weekly pass is POOR value — it runs Mon-Sun fixed, and the stay spans two calendar weeks
+  - Recommended: Contactless bank card tap (daily cap ~€8.50) + separate Versailles RER tickets
+  - Estimated Paris local transport: ~€44/person (vs previous estimate of €31)
+  - Added full "Paris Local Transport Guide" section to trip-plan.md with day-by-day cost breakdown
+  - Added key metro routes for each itinerary day (Gare de Lyon arrival, Eiffel Tower, 13e Vietnamese district, Montmartre, Versailles, Gare du Nord departure)
+  - Created references/paris-local-transport.md with all transport options, prices, and comparison
+  - Updated budget: local transport €45→€58, total €1,697→€1,710/person
+  - Updated Day 9 Versailles entry with specific RER C details
+  - Added transport verification to Key Bookings checklist
+  - Self-reviewed: no high/medium issues; fixed overly definitive RER contactless claim
+  - Note: Web search was blocked; used established knowledge (up to May 2025). Verify prices on iledefrance-mobilites.fr before travel.
+
+## Remaining Tasks
+(none — all tasks complete)
