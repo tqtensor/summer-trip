@@ -104,17 +104,17 @@ The standard recommendation is 4 nights Paris. We chose 3-2-3 because:
 4. **Diminishing returns**: 3rd and 4th days in Paris often overlap; 3 focused days covers the essentials
 
 ### Schedule Overview
-| Date       | Day   | Location               | Activity                                                  |
-| ---------- | ----- | ---------------------- | --------------------------------------------------------- |
-| Sat Jun 6  | Day 1 | Travel → Paris         | Arrive ~12:30, afternoon exploring                        |
-| Sun Jun 7  | Day 2 | Paris                  | Full day sightseeing                                      |
-| Mon Jun 8  | Day 3 | Paris                  | Full day sightseeing                                      |
-| Tue Jun 9  | Day 4 | Paris → Luxembourg     | Morning in Paris, train ~midday, evening Luxembourg       |
-| Wed Jun 10 | Day 5 | Luxembourg City        | Full day exploring + friend visit                         |
-| Thu Jun 11 | Day 6 | Luxembourg → Frankfurt | Morning Luxembourg, train to Frankfurt, evening exploring |
-| Fri Jun 12 | Day 7 | Frankfurt              | Full day sightseeing                                      |
-| Sat Jun 13 | Day 8 | Frankfurt              | Full day sightseeing                                      |
-| Sun Jun 14 | Day 9 | Frankfurt → Breda      | Morning walk, depart ~12:00, arrive Breda ~17:00          |
+| Date       | Day   | Location               | Activity                                                           |
+| ---------- | ----- | ---------------------- | ------------------------------------------------------------------ |
+| Sat Jun 6  | Day 1 | Travel → Paris         | Arrive ~12:30, Eiffel Tower afternoon (walking, no metro)          |
+| Sun Jun 7  | Day 2 | Paris                  | **Guided tour** (Louvre + Montmartre + Seine cruise, hotel pickup) |
+| Mon Jun 8  | Day 3 | Paris                  | Self-guided (Le Marais, Arc, Vietnamese food — **Uber, no metro**) |
+| Tue Jun 9  | Day 4 | Paris → Luxembourg     | Morning in Paris, train ~midday, evening Luxembourg                |
+| Wed Jun 10 | Day 5 | Luxembourg City        | Full day exploring + friend visit                                  |
+| Thu Jun 11 | Day 6 | Luxembourg → Frankfurt | Morning Luxembourg, train to Frankfurt, evening exploring          |
+| Fri Jun 12 | Day 7 | Frankfurt              | Full day sightseeing                                               |
+| Sat Jun 13 | Day 8 | Frankfurt              | Full day sightseeing                                               |
+| Sun Jun 14 | Day 9 | Frankfurt → Breda      | Morning walk, depart ~12:00, arrive Breda ~17:00                   |
 
 *Reference: [night-allocation-research.md](references/night-allocation-research.md)*
 
@@ -123,9 +123,11 @@ The standard recommendation is 4 nights Paris. We chose 3-2-3 because:
 ## 4. Paris (3 Nights: Sat Jun 6 – Tue Jun 9)
 
 ### Getting Around Paris
-- **Paris Visite Pass**: ~€30 for 3-day zones 1-3 unlimited metro/bus — recommended
-- Single metro ticket: €2.10 per ride
-- Walking is the best way to experience most neighborhoods
+- **Day 1 (arrival):** Walking only — hotel is in 7th arr. near Eiffel Tower, all Day 1 activities are walkable
+- **Day 2 (tour day):** Hotel pickup & drop-off included in guided tour. Uber for evening outing (~€24 for 2 rides)
+- **Day 3 (self-guided):** **Uber for all cross-city moves** — safer than metro, ~€10-15 per ride, budget ~€50-60 total for 4-5 rides
+- **Why no metro:** First-time visitors, concerned about pickpocketing on Paris metro. Uber eliminates this risk entirely.
+- Walking is still the best way to explore within neighborhoods (Le Marais, Montmartre, etc.)
 
 ### Day 1 (Sat Jun 6): Arrival + Eiffel Tower & Seine
 *Arrive Paris Gare du Nord ~12:30*
@@ -142,38 +144,56 @@ The standard recommendation is 4 nights Paris. We chose 3-2-3 because:
 
 **Day 1 costs (2 pax):** Eiffel Tower ~€74, meals ~€80-100, metro ~€0 (walking day) = **~€154-174**
 
-### Day 2 (Sun Jun 7): Louvre, Tuileries & Montmartre
-*Full day sightseeing*
+### Day 2 (Sun Jun 7): Guided Tour — Louvre, Montmartre & Seine Cruise
+*Full day small-group guided tour (max 6 people) with hotel pickup*
 
-| Time        | Activity                     | Details                                                                                                                                                                                                                    |
-| ----------- | ---------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 08:30-09:00 | Breakfast                    | Fresh croissants & pain au chocolat from a boulangerie near hotel (~€5/pp)                                                                                                                                                 |
-| 09:00-12:30 | Louvre Museum                | Pre-booked timed entry. €22/pp. Enter via Carrousel du Louvre (Rue de Rivoli) for shortest queue. Highlights: Mona Lisa, Venus de Milo, Winged Victory of Samothrace. Allow 3 hours. **Closed Tuesdays — Sunday is fine.** |
-| 12:30-13:00 | Jardin des Tuileries         | Free walk through formal gardens from Louvre toward Place de la Concorde. Fountains, statues, views.                                                                                                                       |
-| 13:00-14:00 | Lunch                        | **Bouillon Racine** (Latin Quarter) — Art Nouveau brasserie, Prix Fixe €19.50/pp                                                                                                                                           |
-| 14:30-15:30 | Musee de l'Orangerie         | Monet's Water Lilies. €12.50-16.50/pp. ~45-60 min. Peaceful contrast to Louvre.                                                                                                                                            |
-| 16:00-18:30 | Montmartre & Sacre-Coeur     | Metro to Anvers/Abbesses. Climb to Sacre-Coeur (free entry, dome €6/pp for panoramic views). Wander Place du Tertre (artists), Maison Rose. **Watch bags carefully — pickpocket area.**                                    |
-| 19:00-20:30 | Dinner in Montmartre         | Local bistro in the neighborhood, ~€20-30/pp                                                                                                                                                                               |
-| 20:00-21:00 | Evening walk: Opera district | Stroll past Palais Garnier (Opera) and the grand Haussmann boulevards, lit up at dusk. Optional: visit Galeries Lafayette Rooftop (free, closes 8 PM — go earlier if possible on this or another day).                     |
+**Tour: "Paris Day Tour: Louvre, Montmartre & Seine Cruise" (Viator, max 6 people)**
+- **Rating:** 4.9/5 (824 reviews)
+- **Price:** ~€150-200/pp
+- **Includes:** Hotel pickup & drop-off, skip-the-line Louvre with live English guide, Montmartre & Sacré-Cœur guided walk, Île de la Cité walking tour, Seine river cruise
+- **Excludes:** Lunch, Eiffel Tower entry, gratuities
+- **Duration:** ~7-8 hours
+- **Booking:** Viator — book ASAP, 6-person cap means June Sundays sell out fast
+- **Why a tour:** Secured hotel pickup eliminates metro use on the day with the most spread-out sites. Guide handles navigation and keeps group safe in pickpocket-heavy areas (Montmartre, metro stations).
 
-**Day 2 costs (2 pax):** Louvre €44, Orangerie ~€30, meals ~€90-120, metro ~€12 = **~€176-206**
+| Time        | Activity                         | Details                                                                                                                              |
+| ----------- | -------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
+| 08:30-09:00 | Breakfast                        | Fresh croissants & pain au chocolat from a boulangerie near hotel (~€5/pp)                                                           |
+| ~09:00      | Hotel pickup                     | Tour guide collects from hotel in 7th arr. (confirm 75007 coverage at booking)                                                       |
+| 09:00-11:00 | Montmartre & Sacré-Cœur          | Guided walking tour: funicular ride, Sacré-Cœur, Place du Tertre (artists), Maison Rose. Guide present = safer in pickpocket area    |
+| 11:00-13:00 | Louvre Museum                    | Skip-the-line entry with live guide. Highlights: Mona Lisa, Venus de Milo, Winged Victory of Samothrace. ~1.5-2hr guided tour inside |
+| 13:00-14:00 | Lunch break                      | Free time near Louvre area. **Bouillon Racine** (Latin Quarter, ~10min walk) — Art Nouveau brasserie, Prix Fixe €19.50/pp            |
+| 14:00-15:30 | Île de la Cité & Notre-Dame area | Guided walk: La Conciergerie, Pont Neuf, Sainte-Chapelle exterior, Notre-Dame exterior                                               |
+| 15:30-16:30 | Seine river cruise               | 1-hour cruise included in tour (flexible ticket — can use same day or next morning)                                                  |
+| ~17:00      | Hotel drop-off                   | Return to hotel in 7th arr.                                                                                                          |
+| 17:00-18:30 | Free time / rest                 | Relax at hotel or stroll nearby Rue Cler (safe, local market street in 7th arr.)                                                     |
+| 19:00-20:30 | Dinner                           | **Bouillon Racine** (if not used for lunch) or local bistro near hotel, ~€20-30/pp                                                   |
+| 20:30-21:30 | Evening walk: Opera district     | Uber to Palais Garnier (~€12). Stroll past the Opera and Haussmann boulevards lit up at dusk. Uber back (~€12).                      |
+
+**Day 2 costs (2 pax):** Tour ~€300-400, meals ~€60-80, evening Uber ~€24 = **~€384-504**
 
 ### Day 3 (Mon Jun 8): Le Marais, Vietnamese Food & Arc de Triomphe
-*Full day — last day in Paris before departing Tue morning*
+*Full day — last day in Paris before departing Tue morning. Use Uber instead of metro for safe transport.*
 
-| Time        | Activity              | Details                                                                                                                                                                                                                                      |
-| ----------- | --------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 09:00-09:30 | Breakfast             | Boulangerie near hotel (~€5/pp)                                                                                                                                                                                                              |
-| 09:30-11:30 | Le Marais walk        | Place des Vosges (Paris's oldest planned square, free), Maison Victor Hugo, narrow medieval streets. Window shopping, galleries.                                                                                                             |
-| 11:30-12:30 | Lunch                 | **L'As du Falafel** (Le Marais) — legendary loaded falafel <€10/pp                                                                                                                                                                           |
-| 13:00-14:30 | Champs-Elysees        | Metro to Concorde, walk the 2km boulevard toward the Arc                                                                                                                                                                                     |
-| 14:30-15:30 | Arc de Triomphe       | Climb to rooftop. €13-16/pp. Panoramic views down 12 radiating avenues — many consider this the best viewpoint in Paris.                                                                                                                     |
-| 16:00-17:30 | Vietnamese food trip  | Metro to 13th arr. (Paris's Chinatown). Visit **Pho Tai** (13 Rue Philibert Lucot) — regarded as best Vietnamese in Paris. Steaming pho, crispy spring rolls, banh cuon. Expect a queue. Alternative: **Pho Bida Viet Nam** (Rue Nationale). |
-| 18:00-19:00 | Jardin du Luxembourg  | Metro to Luxembourg. Paris's prettiest park — flowerbeds, Fontaine de Medicis, ponds. Relax before dinner.                                                                                                                                   |
-| 19:30-21:00 | Farewell Paris dinner | **Le Bouillon Chartier** — iconic budget brasserie. Steak-frites, duck confit, escargot, table wine. ~€15-20/pp. A quintessential Paris experience.                                                                                          |
-| 21:00-22:00 | Evening Seine stroll  | Walk Pont des Arts or Ile Saint-Louis for last Paris sunset views                                                                                                                                                                            |
+**Transport strategy:** Uber for all cross-city moves (~€10-15 per ride). No metro needed. Budget ~€50-60 total for 2 pax (4-5 rides).
 
-**Day 3 costs (2 pax):** Arc de Triomphe ~€30, meals ~€60-80, metro ~€12 = **~€102-122**
+| Time        | Activity                     | Details                                                                                                                                                                                                                             |
+| ----------- | ---------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 09:00-09:30 | Breakfast                    | Boulangerie near hotel (~€5/pp)                                                                                                                                                                                                     |
+| 09:30       | Uber to Le Marais            | ~15 min, ~€12 from 7th arr.                                                                                                                                                                                                         |
+| 09:45-11:30 | Le Marais walk               | Place des Vosges (Paris's oldest planned square, free), Maison Victor Hugo, narrow medieval streets. Window shopping, galleries.                                                                                                    |
+| 11:30-12:30 | Lunch                        | **L'As du Falafel** (Le Marais) — legendary loaded falafel <€10/pp                                                                                                                                                                  |
+| 12:45       | Uber to Champs-Élysées       | ~15 min, ~€12 from Le Marais                                                                                                                                                                                                        |
+| 13:00-14:30 | Champs-Élysées               | Walk the 2km boulevard from Concorde toward the Arc                                                                                                                                                                                 |
+| 14:30-15:30 | Arc de Triomphe              | Climb to rooftop. €13-16/pp. Panoramic views down 12 radiating avenues — many consider this the best viewpoint in Paris.                                                                                                            |
+| 15:45       | Uber to 13th arr.            | ~20 min, ~€15 from Étoile                                                                                                                                                                                                           |
+| 16:00-17:30 | Vietnamese food trip         | Paris's Chinatown (13th arr.). Visit **Pho Tai** (13 Rue Philibert Lucot) — regarded as best Vietnamese in Paris. Steaming pho, crispy spring rolls, banh cuon. Expect a queue. Alternative: **Pho Bida Viet Nam** (Rue Nationale). |
+| 17:45       | Uber to Jardin du Luxembourg | ~10 min, ~€10 from 13th arr.                                                                                                                                                                                                        |
+| 18:00-19:00 | Jardin du Luxembourg         | Paris's prettiest park — flowerbeds, Fontaine de Medicis, ponds. Relax before dinner.                                                                                                                                               |
+| 19:30-21:00 | Farewell Paris dinner        | **Le Bouillon Chartier** (~10 min walk from Luxembourg) — iconic budget brasserie. Steak-frites, duck confit, escargot, table wine. ~€15-20/pp. A quintessential Paris experience.                                                  |
+| 21:00-22:00 | Evening Seine stroll         | Walk from Chartier to Pont des Arts or Île Saint-Louis (~20 min) for last Paris sunset views. Uber back to hotel (~€12).                                                                                                            |
+
+**Day 3 costs (2 pax):** Arc de Triomphe ~€30, meals ~€60-80, Uber rides ~€50-60 = **~€140-170**
 
 ### Paris Food Highlights
 
@@ -205,13 +225,16 @@ Paris has one of the best Vietnamese food scenes outside Vietnam, centered in th
 
 ### Paris Cost Estimate (2 persons, 3 days)
 
-| Category                                                       | Estimated Cost |
-| -------------------------------------------------------------- | -------------- |
-| Accommodation (3 nights, mid-range hotel 7th arr.)             | €400-550       |
-| Attractions (Eiffel, Louvre, Orangerie, Arc, Sacre-Coeur dome) | €200-220       |
-| Food (6 meals out + breakfasts)                                | €230-300       |
-| Local transport (Paris Visite 3-day or tickets)                | €60-80         |
-| **Paris Total (2 pax)**                                        | **€890-1,150** |
+| Category                                                             | Estimated Cost   |
+| -------------------------------------------------------------------- | ---------------- |
+| Accommodation (3 nights, mid-range hotel 7th arr.)                   | €400-550         |
+| Guided tour Day 2 (Louvre, Montmartre, Seine cruise — 2 pax)         | €300-400         |
+| Attractions booked separately (Eiffel Tower summit, Arc de Triomphe) | €100-120         |
+| Food (6 meals out + breakfasts)                                      | €200-260         |
+| Uber rides (Day 2 evening + Day 3 all day)                           | €75-85           |
+| **Paris Total (2 pax)**                                              | **€1,075-1,415** |
+
+*Note: The Day 2 guided tour replaces separate Louvre tickets (€44), Orangerie (€30), Sacré-Cœur dome (€12), Seine cruise (~€40), and metro pass (€60-80). Net cost increase vs. self-guided: ~€185-265 for 2 pax, in exchange for secured transport and guided experience.*
 
 *References: [paris-attractions-2026.md](references/paris-attractions-2026.md), [paris-food-2026.md](references/paris-food-2026.md)*
 
@@ -436,29 +459,35 @@ This section consolidates the entire 9-day trip into one unified view. For full 
 | 19:00-20:30 | Dinner at Le Recamier                                 | Paris 7th                 |
 | 20:30-22:00 | Seine sunset walk (Quai d'Orsay → Pont Alexandre III) | Paris 7th                 |
 
-### Day 2 — Sun Jun 7: Paris (Louvre, Tuileries & Montmartre)
-| Time        | Activity                                        | Location   |
-| ----------- | ----------------------------------------------- | ---------- |
-| 08:30-09:00 | Breakfast (boulangerie)                         | Paris 7th  |
-| 09:00-12:30 | Louvre Museum (pre-booked, enter via Carrousel) | Paris 1st  |
-| 12:30-13:00 | Jardin des Tuileries walk                       | Paris 1st  |
-| 13:00-14:00 | Lunch at Bouillon Racine                        | Paris 5th  |
-| 14:30-15:30 | Musée de l'Orangerie (Monet's Water Lilies)     | Paris 1st  |
-| 16:00-18:30 | Montmartre & Sacré-Cœur (dome climb for views)  | Paris 18th |
-| 19:00-20:30 | Dinner in Montmartre                            | Paris 18th |
-| 20:00-21:00 | Evening walk past Palais Garnier                | Paris 9th  |
+### Day 2 — Sun Jun 7: Paris (**Guided Tour** — Louvre, Montmartre & Seine Cruise)
+| Time        | Activity                                        | Location      |
+| ----------- | ----------------------------------------------- | ------------- |
+| 08:30-09:00 | Breakfast (boulangerie)                         | Paris 7th     |
+| ~09:00      | Hotel pickup (guided tour, max 6 people)        | Paris 7th     |
+| 09:00-11:00 | Montmartre & Sacré-Cœur (guided walk)           | Paris 18th    |
+| 11:00-13:00 | Louvre Museum (skip-the-line, live guide)       | Paris 1st     |
+| 13:00-14:00 | Lunch break (Bouillon Racine or near Louvre)    | Paris 1st/5th |
+| 14:00-15:30 | Île de la Cité & Notre-Dame area (guided walk)  | Paris 4th     |
+| 15:30-16:30 | Seine river cruise (included)                   | Paris         |
+| ~17:00      | Hotel drop-off                                  | Paris 7th     |
+| 19:00-20:30 | Dinner (local bistro near hotel)                | Paris 7th     |
+| 20:30-21:30 | Evening walk: Uber to Palais Garnier, Uber back | Paris 9th     |
 
-### Day 3 — Mon Jun 8: Paris (Le Marais, Vietnamese Food & Arc de Triomphe)
-| Time        | Activity                                               | Location      |
-| ----------- | ------------------------------------------------------ | ------------- |
-| 09:00-09:30 | Breakfast (boulangerie)                                | Paris 7th     |
-| 09:30-11:30 | Le Marais walk (Place des Vosges)                      | Paris 3rd/4th |
-| 11:30-12:30 | Lunch at L'As du Falafel                               | Paris 4th     |
-| 13:00-15:30 | Champs-Élysées walk → Arc de Triomphe rooftop          | Paris 8th     |
-| 16:00-17:30 | Vietnamese food in 13th arr. (Pho Tai)                 | Paris 13th    |
-| 18:00-19:00 | Jardin du Luxembourg                                   | Paris 6th     |
-| 19:30-21:00 | Farewell dinner at Le Bouillon Chartier                | Paris 10th    |
-| 21:00-22:00 | Evening Seine stroll (Pont des Arts / Île Saint-Louis) | Paris 1st/4th |
+### Day 3 — Mon Jun 8: Paris (Le Marais, Vietnamese Food & Arc de Triomphe — **Uber, no metro**)
+| Time        | Activity                                               | Location         |
+| ----------- | ------------------------------------------------------ | ---------------- |
+| 09:00-09:30 | Breakfast (boulangerie)                                | Paris 7th        |
+| 09:30       | Uber to Le Marais (~€12)                               | Paris 7th → 4th  |
+| 09:45-11:30 | Le Marais walk (Place des Vosges)                      | Paris 3rd/4th    |
+| 11:30-12:30 | Lunch at L'As du Falafel                               | Paris 4th        |
+| 12:45       | Uber to Champs-Élysées (~€12)                          | Paris 4th → 8th  |
+| 13:00-15:30 | Champs-Élysées walk → Arc de Triomphe rooftop          | Paris 8th        |
+| 15:45       | Uber to 13th arr. (~€15)                               | Paris 8th → 13th |
+| 16:00-17:30 | Vietnamese food in 13th arr. (Pho Tai)                 | Paris 13th       |
+| 17:45       | Uber to Jardin du Luxembourg (~€10)                    | Paris 13th → 6th |
+| 18:00-19:00 | Jardin du Luxembourg                                   | Paris 6th        |
+| 19:30-21:00 | Farewell dinner at Le Bouillon Chartier (~10 min walk) | Paris 10th       |
+| 21:00-22:00 | Evening Seine stroll, Uber back to hotel (~€12)        | Paris 1st/4th    |
 
 ### Day 4 — Tue Jun 9: Paris → Luxembourg City (Travel + Evening Exploring)
 | Time        | Activity                                                                                       | Location               |
@@ -693,14 +722,15 @@ On transfer days (Day 4: Paris → Luxembourg, Day 6: Luxembourg → Frankfurt),
 
 > **Today is April 6, 2026. Some booking windows are closing imminently!**
 
-| Priority         | Action                                    | Deadline                            | Status                           |
-| ---------------- | ----------------------------------------- | ----------------------------------- | -------------------------------- |
-| 🔴 **NOW**        | Book Eiffel Tower timed tickets           | Opens ~Apr 7 (60 days ahead)        | Book immediately when available  |
-| 🔴 **NOW**        | Book Eurostar Breda→Paris (via Rotterdam) | Best fares disappear 2+ months out  | Book this week                   |
-| 🟡 **This week**  | Book TGV Paris→Luxembourg                 | SNCF advance fares                  | Book by mid-April                |
-| 🟡 **This week**  | Book Frankfurt→Breda ICE return           | DB advance fares                    | Book by mid-April                |
-| 🟡 **This month** | Book hotels (all 3 cities)                | June is peak season                 | Book by end of April             |
-| 🟡 **This month** | Buy travel insurance                      | Before booking non-refundable items | Compare policies by end of April |
-| 🟢 **May**        | Book Louvre timed tickets                 | 2-4 weeks ahead (louvre.fr)         | Book ~mid-May                    |
+| Priority         | Action                                    | Deadline                                  | Status                                                                             |
+| ---------------- | ----------------------------------------- | ----------------------------------------- | ---------------------------------------------------------------------------------- |
+| 🔴 **NOW**        | Book Eiffel Tower timed tickets           | Opens ~Apr 7 (60 days ahead)              | Book immediately when available                                                    |
+| 🔴 **NOW**        | Book Eurostar Breda→Paris (via Rotterdam) | Best fares disappear 2+ months out        | Book this week                                                                     |
+| 🔴 **NOW**        | Book Paris guided tour (Viator, max 6)    | June Sundays sell out fast (6-person cap) | Book ASAP — search "Paris Day Tour Louvre Montmartre Seine Cruise max 6" on Viator |
+| 🟡 **This week**  | Book TGV Paris→Luxembourg                 | SNCF advance fares                        | Book by mid-April                                                                  |
+| 🟡 **This week**  | Book Frankfurt→Breda ICE return           | DB advance fares                          | Book by mid-April                                                                  |
+| 🟡 **This month** | Book hotels (all 3 cities)                | June is peak season                       | Book by end of April                                                               |
+| 🟡 **This month** | Buy travel insurance                      | Before booking non-refundable items       | Compare policies by end of April                                                   |
+| 🟢 **May**        | Book Arc de Triomphe rooftop tickets      | 2-4 weeks ahead                           | Book ~mid-May                                                                      |
 
 *Reference: [practical-info-2026.md](references/practical-info-2026.md)*
