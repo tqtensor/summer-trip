@@ -255,7 +255,7 @@ Paris has one of the best Vietnamese food scenes outside Vietnam, centered in th
 | 12:15-13:15 | Lunch                                                  | **Il Tocco Ristorante** (Italian, €, 4.3/5) — great pizza/pasta, budget-friendly. Or **Mr Mai Vietnam Food** (Vietnamese, €, 4.8/5) — excellent bo bun.         |
 | 13:30-14:30 | Visit University of Luxembourg                         | Free bus to Limpertsberg campus (Ave. de la Faïencerie), ~15 min from center. Bus every 10 min from Gare, stop at L.T. Michel Lucius. Visit friend, see campus. |
 | 14:30-15:30 | Walk with friend / campus area                         | Explore Limpertsberg neighborhood with friend                                                                                                                   |
-| 16:00-17:00 | MUDAM (Museum of Modern Art)                           | I.M. Pei-designed building in Kirchberg. Contemporary art. Take tram from center.                                                                               |
+| 16:00-17:00 | MUDAM (Museum of Modern Art)                           | I.M. Pei-designed building in Kirchberg. Contemporary art. Take tram from center. Walk-in usually fine, but check mudam.com for any timed-entry requirements.   |
 | 17:00-17:30 | Adolphe Bridge walk                                    | Walk across for Pétrusse Valley panorama and city skyline views. Free.                                                                                          |
 | 17:30-18:00 | Constitution Square                                    | Monument and city views from the upper town                                                                                                                     |
 | 18:30-19:00 | Kachkéis & Riesling                                    | Try Luxembourg's soft cheese spread (Kachkéis) with a glass of Moselle Riesling at a café                                                                       |
@@ -335,17 +335,17 @@ Luxembourg has a solid Vietnamese food scene:
 ### Day 7 (Fri Jun 12): Museums, Culture & Riverside
 *Full day sightseeing — the big museum & culture day*
 
-| Time        | Activity                           | Details                                                                                                                                                                          |
-| ----------- | ---------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 08:30-09:00 | Breakfast                          | Bakery near hotel or Kleinmarkthalle (~€5-8/pp)                                                                                                                                  |
-| 09:30-12:00 | Städel Museum                      | Europe's premier art collection — 700 years from medieval to contemporary. Botticelli, Rembrandt, Vermeer, Monet, Picasso. €16/pp (Tue-Fri). Allow 2-2.5 hours. Schaumainkai 63. |
-| 12:00-12:30 | Museum Embankment walk             | Stroll along Schaumainkai past the museum villas. Photo ops of skyline across the river.                                                                                         |
-| 12:30-13:30 | Lunch                              | **MainNizza** (Untermainkai 17) — Mediterranean with river terrace, great Iberico ham. ~€20-30/pp. Or budget: **Superkato** (Kornmarkt 3) for quick sushi ~€10/pp.               |
-| 14:00-15:30 | Senckenberg Natural History Museum | Dinosaur fossils, one of Europe's largest collections. €12/pp. Senckenberganlage 25. Allow 1.5-2 hours.                                                                          |
-| 16:00-17:00 | Palmengarten                       | 50-acre botanical gardens — tropical greenhouses, rose gardens, summer blooms. Perfect for June. ~€7/pp. Adjacent to Senckenberg.                                                |
-| 17:30-18:30 | Main Tower observation deck        | 200m-high 360° panorama of Frankfurt skyline. €9/pp. Go ~1 hour before sunset for best light. Open until 21:00 (Sun-Thu). Neue Mainzer Str. 52-58.                               |
-| 19:00-20:30 | Dinner                             | **Apfelwein Wagner** (Schweizer Str. 71) — traditional tavern, excellent Grüne Soße with schnitzel and boiled eggs. Pair with Apfelwein. ~€15-25/pp.                             |
-| 20:30-21:30 | Sunset at Eiserner Steg            | Return to the bridge for golden hour skyline views (~21:30 sunset in June). Walk along Mainkai.                                                                                  |
+| Time        | Activity                           | Details                                                                                                                                                                                                                                       |
+| ----------- | ---------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 08:30-09:00 | Breakfast                          | Bakery near hotel or Kleinmarkthalle (~€5-8/pp)                                                                                                                                                                                               |
+| 09:30-12:00 | Städel Museum                      | Europe's premier art collection — 700 years from medieval to contemporary. Botticelli, Rembrandt, Vermeer, Monet, Picasso. €16/pp (Tue-Fri). Allow 2-2.5 hours. Schaumainkai 63. Walk-in usually fine; check staedelmuseum.de closer to date. |
+| 12:00-12:30 | Museum Embankment walk             | Stroll along Schaumainkai past the museum villas. Photo ops of skyline across the river.                                                                                                                                                      |
+| 12:30-13:30 | Lunch                              | **MainNizza** (Untermainkai 17) — Mediterranean with river terrace, great Iberico ham. ~€20-30/pp. Or budget: **Superkato** (Kornmarkt 3) for quick sushi ~€10/pp.                                                                            |
+| 14:00-15:30 | Senckenberg Natural History Museum | Dinosaur fossils, one of Europe's largest collections. €12/pp. Senckenberganlage 25. Allow 1.5-2 hours.                                                                                                                                       |
+| 16:00-17:00 | Palmengarten                       | 50-acre botanical gardens — tropical greenhouses, rose gardens, summer blooms. Perfect for June. ~€7/pp. Adjacent to Senckenberg.                                                                                                             |
+| 17:30-18:30 | Main Tower observation deck        | 200m-high 360° panorama of Frankfurt skyline. €9/pp. Go ~1 hour before sunset for best light. Open until 21:00 (Sun-Thu). Neue Mainzer Str. 52-58.                                                                                            |
+| 19:00-20:30 | Dinner                             | **Apfelwein Wagner** (Schweizer Str. 71) — traditional tavern, excellent Grüne Soße with schnitzel and boiled eggs. Pair with Apfelwein. ~€15-25/pp.                                                                                          |
+| 20:30-21:30 | Sunset at Eiserner Steg            | Return to the bridge for golden hour skyline views (~21:30 sunset in June). Walk along Mainkai.                                                                                                                                               |
 
 **Day 7 costs (2 pax):** Städel €32, Senckenberg €24, Palmengarten ~€14, Main Tower €18, meals ~€70-100, hotel ~€100-160 = **~€258-348**
 
@@ -461,17 +461,18 @@ This section consolidates the entire 9-day trip into one unified view. For full 
 | 21:00-22:00 | Evening Seine stroll (Pont des Arts / Île Saint-Louis) | Paris 1st/4th |
 
 ### Day 4 — Tue Jun 9: Paris → Luxembourg City (Travel + Evening Exploring)
-| Time        | Activity                                                  | Location               |
-| ----------- | --------------------------------------------------------- | ---------------------- |
-| 09:00-10:30 | Pack, check out, head to Gare de l'Est                    | Paris                  |
-| 11:30       | Depart Paris Gare de l'Est (TGV INOUI direct)             | Paris → Luxembourg     |
-| ~14:15      | Arrive Luxembourg Gare                                    | Luxembourg             |
-| 14:30-15:30 | Check in hotel + Gromperekichelcher snack                 | Luxembourg Centre      |
-| 16:00-17:30 | Chemin de la Corniche ("Europe's Most Beautiful Balcony") | Luxembourg Old Town    |
-| 17:30-18:00 | Pfaffenthal Panoramic Elevator                            | Luxembourg Pfaffenthal |
-| 18:00-18:45 | Grund District stroll (lower town riverside)              | Luxembourg Grund       |
-| 19:00-20:30 | Dinner with friend (Fu Lu Shou Inn or local spot)         | Luxembourg Centre      |
-| 20:30-21:30 | Evening walk: Place Guillaume II & Place d'Armes          | Luxembourg Centre      |
+| Time        | Activity                                                                                       | Location               |
+| ----------- | ---------------------------------------------------------------------------------------------- | ---------------------- |
+| 09:00-10:00 | Pack, check out, store luggage at hotel or Gare de l'Est                                       | Paris                  |
+| 10:00-11:00 | Walk to Canal Saint-Martin (10 min from Gare de l'Est) — trendy canal, iron footbridges, cafés | Paris 10th             |
+| 11:30       | Depart Paris Gare de l'Est (TGV INOUI direct)                                                  | Paris → Luxembourg     |
+| ~14:15      | Arrive Luxembourg Gare                                                                         | Luxembourg             |
+| 14:30-15:30 | Check in hotel + Gromperekichelcher snack                                                      | Luxembourg Centre      |
+| 16:00-17:30 | Chemin de la Corniche ("Europe's Most Beautiful Balcony")                                      | Luxembourg Old Town    |
+| 17:30-18:00 | Pfaffenthal Panoramic Elevator                                                                 | Luxembourg Pfaffenthal |
+| 18:00-18:45 | Grund District stroll (lower town riverside)                                                   | Luxembourg Grund       |
+| 19:00-20:30 | Dinner with friend (Fu Lu Shou Inn or local spot)                                              | Luxembourg Centre      |
+| 20:30-21:30 | Evening walk: Place Guillaume II & Place d'Armes                                               | Luxembourg Centre      |
 
 ### Day 5 — Wed Jun 10: Luxembourg City (Full Day + University Visit)
 | Time        | Activity                                           | Location                |
@@ -556,7 +557,7 @@ This section consolidates the entire 9-day trip into one unified view. For full 
 | Eurostar (Breda→Paris via Rotterdam) | 3-6 months ahead (by Dec 2025-Mar 2026) | eurostar.com / nsinternational.com |
 | TGV Paris→Luxembourg                 | 2-3 months ahead                        | sncf-connect.com                   |
 | Eiffel Tower timed tickets           | 60 days ahead (~Apr 7, 2026)            | tour-eiffel.fr                     |
-| Louvre timed tickets                 | 2-4 weeks ahead                         | louvre.fr                          |
+| Louvre timed tickets                 | 2-4 weeks ahead (~mid-May)              | louvre.fr                          |
 | Frankfurt ICE return                 | 1-3 months ahead                        | bahn.de / nsinternational.com      |
 | Hotels (all 3 cities)                | 2-4 months ahead for best rates         | booking.com / hotels.com           |
 
@@ -636,6 +637,11 @@ All cities enjoy ~16 hours of daylight. Expect warm days and cool evenings. Rain
 - Phone charger + EU power adapter (Type C/F — same as NL, no adapter needed)
 - MacBook cable lock for cafés (optional but recommended)
 
+### Mobile Data / Roaming
+- **EU roaming**: Dutch mobile plans include free EU roaming (France, Luxembourg, Germany) under EU regulations — no extra cost for calls, texts, and data at your normal NL rate
+- **Check before departure**: Confirm your data bundle includes sufficient roaming data (some plans cap EU roaming at a fair-use limit, typically 10-20 GB)
+- **Alternative**: If your plan has a low roaming cap, buy an eSIM via Airalo or Holafly for extra data (~€10-15 for 5GB/30 days EU-wide)
+
 ### Emergency Numbers
 
 | Country    | All Emergencies | Police | Ambulance |
@@ -649,16 +655,16 @@ All cities enjoy ~16 hours of daylight. Expect warm days and cool evenings. Rain
 - Valid passport or Dutch residence permit (verblijfsvergunning)
 - EU travel within Schengen — no border checks expected
 - European Health Insurance Card (EHIC/zorgpas) for medical emergencies
-- Travel insurance recommended (covers trip cancellation, medical, theft)
+- **Travel insurance** — buy a policy covering trip cancellation, medical emergencies, and theft (especially important when carrying MacBook). Compare options on independer.nl or poliswijzer.nl. Add to booking action items.
 
 ## 10. Backup Plans & Contingencies
 
 ### Rainy Day Alternatives
-| City       | Indoor Options                                                                                      |
-| ---------- | --------------------------------------------------------------------------------------------------- |
-| Paris      | Louvre (already planned), Musée d'Orsay (backup), covered passages (Galerie Vivienne), café hopping |
-| Luxembourg | National Museum of History & Art (free), covered Casemates, Grand Duchy café culture                |
-| Frankfurt  | Städel (already planned), Museum of Modern Art (MMK), Kleinmarkthalle, MyZeil shopping center       |
+| City       | Indoor Options                                                                                                                                     |
+| ---------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Paris      | Louvre (already planned), Musée d'Orsay (backup), covered passages (Galerie Vivienne), café hopping                                                |
+| Luxembourg | Musée National d'Histoire et d'Art (free), Philharmonie Luxembourg (Kirchberg, striking architecture), covered Casemates, Grand Duchy café culture |
+| Frankfurt  | Städel (already planned), Museum of Modern Art (MMK), Kleinmarkthalle, MyZeil shopping center                                                      |
 
 ### Key Closure Days
 - **Louvre**: Closed **Tuesdays** — our visit is Sunday Jun 7, no conflict
@@ -666,6 +672,12 @@ All cities enjoy ~16 hours of daylight. Expect warm days and cool evenings. Rain
 - **Städel Museum**: Closed **Mondays** — our visit is Friday Jun 12, no conflict
 - **Goethe House**: Open daily — no conflict
 - **Casemates du Bock**: Open daily Mar-Oct — no conflict
+
+### Luggage Storage on Travel Days
+On transfer days (Day 4: Paris → Luxembourg, Day 6: Luxembourg → Frankfurt), you check out in the morning but the train departs later. Options:
+- **Ask hotel** to hold bags after checkout (most hotels do this for free)
+- **Station lockers**: Paris Gare de l'Est and Frankfurt Hbf have luggage lockers (~€5-10/day)
+- **Radical Storage / Bounce**: App-based luggage storage at shops near stations (~€5-8/bag/day). Available in Paris and Frankfurt. Book via app.
 
 ### Train Disruption Plan
 - If a train is cancelled, use **DB Navigator** (Germany), **SNCF Connect** (France), or **NS International** app to rebook
@@ -679,15 +691,16 @@ All cities enjoy ~16 hours of daylight. Expect warm days and cool evenings. Rain
 
 ## 11. URGENT: Booking Action Items
 
-> **Today is April 5, 2026. Some booking windows are closing imminently!**
+> **Today is April 6, 2026. Some booking windows are closing imminently!**
 
-| Priority         | Action                                    | Deadline                           | Status                          |
-| ---------------- | ----------------------------------------- | ---------------------------------- | ------------------------------- |
-| 🔴 **NOW**        | Book Eiffel Tower timed tickets           | Opens ~Apr 7 (60 days ahead)       | Book immediately when available |
-| 🔴 **NOW**        | Book Eurostar Breda→Paris (via Rotterdam) | Best fares disappear 2+ months out | Book this week                  |
-| 🟡 **This week**  | Book TGV Paris→Luxembourg                 | SNCF advance fares                 | Book by mid-April               |
-| 🟡 **This week**  | Book Frankfurt→Breda ICE return           | DB advance fares                   | Book by mid-April               |
-| 🟡 **This month** | Book hotels (all 3 cities)                | June is peak season                | Book by end of April            |
-| 🟢 **May**        | Book Louvre timed tickets                 | 2-4 weeks ahead                    | Book ~mid-May                   |
+| Priority         | Action                                    | Deadline                            | Status                           |
+| ---------------- | ----------------------------------------- | ----------------------------------- | -------------------------------- |
+| 🔴 **NOW**        | Book Eiffel Tower timed tickets           | Opens ~Apr 7 (60 days ahead)        | Book immediately when available  |
+| 🔴 **NOW**        | Book Eurostar Breda→Paris (via Rotterdam) | Best fares disappear 2+ months out  | Book this week                   |
+| 🟡 **This week**  | Book TGV Paris→Luxembourg                 | SNCF advance fares                  | Book by mid-April                |
+| 🟡 **This week**  | Book Frankfurt→Breda ICE return           | DB advance fares                    | Book by mid-April                |
+| 🟡 **This month** | Book hotels (all 3 cities)                | June is peak season                 | Book by end of April             |
+| 🟡 **This month** | Buy travel insurance                      | Before booking non-refundable items | Compare policies by end of April |
+| 🟢 **May**        | Book Louvre timed tickets                 | 2-4 weeks ahead (louvre.fr)         | Book ~mid-May                    |
 
 *Reference: [practical-info-2026.md](references/practical-info-2026.md)*
