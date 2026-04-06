@@ -1,0 +1,693 @@
+# Summer Europe Trip 2026
+
+## Overview
+- **Dates**: Saturday June 6 – Sunday June 14, 2026 (8 nights)
+- **Travelers**: 2 people (Vietnamese, Dutch permanent residents — no visa needed for EU travel)
+- **Route**: Breda → Paris → Luxembourg City → Frankfurt → Breda
+- **Style**: Train travel, beautiful views, local cuisine
+
+---
+
+## 1. Transport: Train Routes & Schedules
+
+### Leg 1: Breda → Paris (Saturday June 6)
+- **Route**: Breda → Rotterdam Centraal (IC, ~30min) → Paris Gare du Nord (Eurostar, ~2h40m)
+- **Total travel time**: ~3h00m – 3h30m
+- **Recommended departure**: ~09:00 from Breda → arrive Paris ~12:30
+- **Price estimate**: €50-80 per person (booked in advance)
+- **Booking**: NSInternational.com or Eurostar.com
+- **Notes**: No direct Eurostar from Breda; must connect via Rotterdam. Book 3-6 months ahead for best fares.
+
+### Leg 2: Paris → Luxembourg City
+- **Route**: Paris Gare de l'Est → Luxembourg (direct TGV INOUI)
+- **Travel time**: 2h11m – 2h13m
+- **Frequency**: 4-6 direct TGV per day
+- **Price estimate**: €15-35 per person (booked early)
+- **Booking**: SNCF Connect or Trainline
+- **Notes**: Very fast and comfortable direct service. Book early for €13-30 fares.
+
+### Leg 3: Luxembourg City → Frankfurt Hauptbahnhof
+- **Route**: Luxembourg → (transfer at Trier or Koblenz) → Frankfurt Hbf
+- **Travel time**: 3h41m – 4h42m
+- **Price estimate**: €25-40 per person
+- **Booking**: Deutsche Bahn (bahn.de)
+- **Notes**: Usually 1 transfer. 37-42 trains daily. ICE seat reservations compulsory.
+
+### Leg 4: Frankfurt → Breda (Sunday June 14)
+- **Route**: Frankfurt Hbf → Rotterdam Centraal (ICE, ~4h15m) → Breda (Sprinter, ~20min)
+- **Total travel time**: ~4h30m – 5h00m
+- **CRITICAL**: Must arrive Breda before 20:00
+- **Recommended departure**: ~12:00-13:00 from Frankfurt (arrives Breda ~17:00-18:00, safe buffer)
+- **Latest safe departure**: ~14:30 from Frankfurt
+- **Price estimate**: €30-55 per person (booked early)
+- **Booking**: NSInternational.com or DB Navigator
+
+### Transport Cost Summary (2 persons)
+| Leg                    | Per Person   | Total (2 pax) |
+| ---------------------- | ------------ | ------------- |
+| Breda → Paris          | €50-80       | €100-160      |
+| Paris → Luxembourg     | €15-35       | €30-70        |
+| Luxembourg → Frankfurt | €25-40       | €50-80        |
+| Frankfurt → Breda      | €30-55       | €60-110       |
+| **Total Transport**    | **€120-210** | **€240-420**  |
+
+---
+
+## 2. Paris Safety Assessment
+
+### The Reality
+Paris ranks 74th out of 468 cities globally for safety (Numbeo), but **tops global rankings for pickpocketing and tourist-targeted theft**. Violent crime against tourists is rare — the risk is petty theft, not physical danger.
+
+### MacBook/Laptop Verdict
+**Manageable with precautions, but requires vigilance.** Real incidents of laptops stolen from backpacks on the metro are documented. Recommendations:
+- Use an **anti-theft crossbody bag** with lockable zippers and slash-proof material (e.g., Pacsafe)
+- **Never leave laptop visible** — not on café tables, not in an open backpack
+- Avoid the metro late at night in risky areas (Gare du Nord, Barbès, Stalingrad) — use Uber instead
+- Keep laptop at the hotel when not needed; most sightseeing doesn't require it
+- Consider a **cable lock** for cafés/co-working spaces
+
+### Hotspot Areas to Avoid (with laptop)
+| Area                               | Risk Level    | Notes                                  |
+| ---------------------------------- | ------------- | -------------------------------------- |
+| Gare du Nord / Gare de l'Est       | High          | Arrival station — move through quickly |
+| Metro lines through 10th/18th/19th | Moderate-High | Pickpocket teams active                |
+| Montmartre steps / Sacré-Cœur      | Moderate      | Crowded, distraction scams             |
+| Les Halles                         | Moderate      | Bag snatching on weekends              |
+
+### Safest Neighborhoods (recommended for accommodation)
+- **7th arrondissement** — near Eiffel Tower, affluent, quiet
+- **6th arrondissement** — Saint-Germain-des-Prés, charming and safe
+- **4th arrondissement** — Le Marais, central and lively but generally safe
+
+### Bottom Line
+Paris safety concerns are **real but manageable**. They should not prevent visiting — Paris deserves significant time. However, we reduce from the typical 4 nights to 3 nights, partly to limit exposure and partly to give Frankfurt and Luxembourg their fair share.
+
+*Reference: [paris-safety-2025.md](references/paris-safety-2025.md)*
+
+---
+
+## 3. Night Allocation
+
+### Decision: Paris 3 / Luxembourg 2 / Frankfurt 3
+
+| City                | Nights | Dates                   | Reasoning                                                                                                                                                          |
+| ------------------- | ------ | ----------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| **Paris**           | 3      | Sat Jun 6 – Tue Jun 9   | Biggest destination; 2.5 full days covers Eiffel Tower, Louvre, Montmartre, Seine, Le Marais. Reduced from typical 4 to limit theft exposure and balance the trip. |
+| **Luxembourg City** | 2      | Tue Jun 9 – Thu Jun 11  | Compact city but user genuinely wants to explore + visit friend at university. 2 nights = 1 full day sightseeing + evening with friend + morning walk.             |
+| **Frankfurt**       | 3      | Thu Jun 11 – Sun Jun 14 | User explicitly wants Frankfurt as a real destination. Römerberg, Sachsenhausen apple wine, Museum Embankment, riverside. 2.5 full days (depart ~12:00 Sunday).    |
+
+### Why Not 4-2-2?
+The standard recommendation is 4 nights Paris. We chose 3-2-3 because:
+1. **Safety**: Less time in Paris = less theft exposure with MacBook
+2. **User preference**: Explicitly asked for Frankfurt to get fair weight, not be a stopover
+3. **Luxembourg interest**: User is genuinely interested, not just visiting a friend
+4. **Diminishing returns**: 3rd and 4th days in Paris often overlap; 3 focused days covers the essentials
+
+### Schedule Overview
+| Date       | Day   | Location               | Activity                                                  |
+| ---------- | ----- | ---------------------- | --------------------------------------------------------- |
+| Sat Jun 6  | Day 1 | Travel → Paris         | Arrive ~12:30, afternoon exploring                        |
+| Sun Jun 7  | Day 2 | Paris                  | Full day sightseeing                                      |
+| Mon Jun 8  | Day 3 | Paris                  | Full day sightseeing                                      |
+| Tue Jun 9  | Day 4 | Paris → Luxembourg     | Morning in Paris, train ~midday, evening Luxembourg       |
+| Wed Jun 10 | Day 5 | Luxembourg City        | Full day exploring + friend visit                         |
+| Thu Jun 11 | Day 6 | Luxembourg → Frankfurt | Morning Luxembourg, train to Frankfurt, evening exploring |
+| Fri Jun 12 | Day 7 | Frankfurt              | Full day sightseeing                                      |
+| Sat Jun 13 | Day 8 | Frankfurt              | Full day sightseeing                                      |
+| Sun Jun 14 | Day 9 | Frankfurt → Breda      | Morning walk, depart ~12:00, arrive Breda ~17:00          |
+
+*Reference: [night-allocation-research.md](references/night-allocation-research.md)*
+
+---
+
+## 4. Paris (3 Nights: Sat Jun 6 – Tue Jun 9)
+
+### Getting Around Paris
+- **Paris Visite Pass**: ~€30 for 3-day zones 1-3 unlimited metro/bus — recommended
+- Single metro ticket: €2.10 per ride
+- Walking is the best way to experience most neighborhoods
+
+### Day 1 (Sat Jun 6): Arrival + Eiffel Tower & Seine
+*Arrive Paris Gare du Nord ~12:30*
+
+| Time        | Activity          | Details                                                                                                                               |
+| ----------- | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| 12:30-13:30 | Arrive & check in | Hotel in 7th arr. (safe, near Eiffel Tower). Drop bags.                                                                               |
+| 13:30-14:30 | Lunch             | **Chez Gladines** (Basque cuisine, budget ~€12-15/pp) or grab crepes near Rue Cler                                                    |
+| 15:00-17:00 | Eiffel Tower      | Pre-booked timed tickets. Lift to summit €36.70/pp. Book at tour-eiffel.fr                                                            |
+| 17:00-17:30 | Champs de Mars    | Stroll the gardens below the tower, photos                                                                                            |
+| 17:30-18:30 | Walk to Trocadero | Cross Pont d'Iena for the iconic Eiffel Tower photo from Esplanade du Trocadero (free)                                                |
+| 19:00-20:30 | Dinner            | **Le Recamier** (7th arr.) — famous souffles, mid-range ~€25-35/pp                                                                    |
+| 20:30-22:00 | Seine sunset walk | Walk along Quai d'Orsay → Pont Alexandre III for sunset (~9:30 PM in June). Watch the Eiffel Tower sparkle at 11 PM if energy permits |
+
+**Day 1 costs (2 pax):** Eiffel Tower ~€74, meals ~€80-100, metro ~€0 (walking day) = **~€154-174**
+
+### Day 2 (Sun Jun 7): Louvre, Tuileries & Montmartre
+*Full day sightseeing*
+
+| Time        | Activity                     | Details                                                                                                                                                                                                                    |
+| ----------- | ---------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 08:30-09:00 | Breakfast                    | Fresh croissants & pain au chocolat from a boulangerie near hotel (~€5/pp)                                                                                                                                                 |
+| 09:00-12:30 | Louvre Museum                | Pre-booked timed entry. €22/pp. Enter via Carrousel du Louvre (Rue de Rivoli) for shortest queue. Highlights: Mona Lisa, Venus de Milo, Winged Victory of Samothrace. Allow 3 hours. **Closed Tuesdays — Sunday is fine.** |
+| 12:30-13:00 | Jardin des Tuileries         | Free walk through formal gardens from Louvre toward Place de la Concorde. Fountains, statues, views.                                                                                                                       |
+| 13:00-14:00 | Lunch                        | **Bouillon Racine** (Latin Quarter) — Art Nouveau brasserie, Prix Fixe €19.50/pp                                                                                                                                           |
+| 14:30-15:30 | Musee de l'Orangerie         | Monet's Water Lilies. €12.50-16.50/pp. ~45-60 min. Peaceful contrast to Louvre.                                                                                                                                            |
+| 16:00-18:30 | Montmartre & Sacre-Coeur     | Metro to Anvers/Abbesses. Climb to Sacre-Coeur (free entry, dome €6/pp for panoramic views). Wander Place du Tertre (artists), Maison Rose. **Watch bags carefully — pickpocket area.**                                    |
+| 19:00-20:30 | Dinner in Montmartre         | Local bistro in the neighborhood, ~€20-30/pp                                                                                                                                                                               |
+| 20:00-21:00 | Evening walk: Opera district | Stroll past Palais Garnier (Opera) and the grand Haussmann boulevards, lit up at dusk. Optional: visit Galeries Lafayette Rooftop (free, closes 8 PM — go earlier if possible on this or another day).                     |
+
+**Day 2 costs (2 pax):** Louvre €44, Orangerie ~€30, meals ~€90-120, metro ~€12 = **~€176-206**
+
+### Day 3 (Mon Jun 8): Le Marais, Vietnamese Food & Arc de Triomphe
+*Full day — last day in Paris before departing Tue morning*
+
+| Time        | Activity              | Details                                                                                                                                                                                                                                      |
+| ----------- | --------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 09:00-09:30 | Breakfast             | Boulangerie near hotel (~€5/pp)                                                                                                                                                                                                              |
+| 09:30-11:30 | Le Marais walk        | Place des Vosges (Paris's oldest planned square, free), Maison Victor Hugo, narrow medieval streets. Window shopping, galleries.                                                                                                             |
+| 11:30-12:30 | Lunch                 | **L'As du Falafel** (Le Marais) — legendary loaded falafel <€10/pp                                                                                                                                                                           |
+| 13:00-14:30 | Champs-Elysees        | Metro to Concorde, walk the 2km boulevard toward the Arc                                                                                                                                                                                     |
+| 14:30-15:30 | Arc de Triomphe       | Climb to rooftop. €13-16/pp. Panoramic views down 12 radiating avenues — many consider this the best viewpoint in Paris.                                                                                                                     |
+| 16:00-17:30 | Vietnamese food trip  | Metro to 13th arr. (Paris's Chinatown). Visit **Pho Tai** (13 Rue Philibert Lucot) — regarded as best Vietnamese in Paris. Steaming pho, crispy spring rolls, banh cuon. Expect a queue. Alternative: **Pho Bida Viet Nam** (Rue Nationale). |
+| 18:00-19:00 | Jardin du Luxembourg  | Metro to Luxembourg. Paris's prettiest park — flowerbeds, Fontaine de Medicis, ponds. Relax before dinner.                                                                                                                                   |
+| 19:30-21:00 | Farewell Paris dinner | **Le Bouillon Chartier** — iconic budget brasserie. Steak-frites, duck confit, escargot, table wine. ~€15-20/pp. A quintessential Paris experience.                                                                                          |
+| 21:00-22:00 | Evening Seine stroll  | Walk Pont des Arts or Ile Saint-Louis for last Paris sunset views                                                                                                                                                                            |
+
+**Day 3 costs (2 pax):** Arc de Triomphe ~€30, meals ~€60-80, metro ~€12 = **~€102-122**
+
+### Paris Food Highlights
+
+#### Must-Try Dishes
+- **Croissant & pain au chocolat** — from any good boulangerie (€1-2 each)
+- **Steak-frites** — at Le Bouillon Chartier
+- **Duck confit** — classic bistro fare
+- **Escargot** — snails in garlic butter
+- **Crepes** — savory galettes + sweet crepes from street stands
+- **Macarons** — from Laduree (Champs-Elysees) or Pierre Herme
+
+#### Vietnamese Food in Paris
+Paris has one of the best Vietnamese food scenes outside Vietnam, centered in the 13th arrondissement:
+- **Pho Tai** (13th arr.) — best pho in Paris, expect queues
+- **Pho Bida Viet Nam** (13th arr.) — Hanoi-style bun cha
+- **Bonjour Vietnam** (5th arr.) — €12 lunch menu
+- **Song Heng** (3rd arr.) — minimalist pho & bo bun
+
+### Paris Scenic Views (Summary)
+
+| Viewpoint                  | Cost   | Best Time         | Highlight                |
+| -------------------------- | ------ | ----------------- | ------------------------ |
+| Trocadero Esplanade        | Free   | Sunset            | Eiffel Tower face-on     |
+| Galeries Lafayette Rooftop | Free   | Late afternoon    | 360° panorama            |
+| Arc de Triomphe Rooftop    | €13-16 | Afternoon         | 12 avenues radiating out |
+| Sacre-Coeur Dome           | €6     | Morning           | All of Paris below       |
+| Pont Alexandre III         | Free   | Sunset (~9:30 PM) | Most romantic bridge     |
+| Square du Vert-Galant      | Free   | Anytime           | Secluded Seine tip       |
+
+### Paris Cost Estimate (2 persons, 3 days)
+
+| Category                                                       | Estimated Cost |
+| -------------------------------------------------------------- | -------------- |
+| Accommodation (3 nights, mid-range hotel 7th arr.)             | €400-550       |
+| Attractions (Eiffel, Louvre, Orangerie, Arc, Sacre-Coeur dome) | €200-220       |
+| Food (6 meals out + breakfasts)                                | €230-300       |
+| Local transport (Paris Visite 3-day or tickets)                | €60-80         |
+| **Paris Total (2 pax)**                                        | **€890-1,150** |
+
+*References: [paris-attractions-2026.md](references/paris-attractions-2026.md), [paris-food-2026.md](references/paris-food-2026.md)*
+
+## 5. Luxembourg City (2 Nights: Tue Jun 9 – Thu Jun 11)
+
+### Getting Around Luxembourg
+- **ALL public transport is FREE** — buses, trams, trains (2nd class), funiculars
+- No tickets needed, just hop on
+- Use Mobiliteit.lu app for route planning
+- Tram runs from Central Station (Gare) to Kirchberg
+- City is compact and very walkable (upper + lower town connected by elevator)
+
+### Day 4 (Tue Jun 9): Paris → Luxembourg + Evening Arrival
+*Train from Paris Gare de l'Est ~midday, arrive Luxembourg ~14:15*
+
+| Time        | Activity                       | Details                                                                                                                                                                                                                     |
+| ----------- | ------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 11:30       | Depart Paris Gare de l'Est     | TGV INOUI direct to Luxembourg (~2h13m)                                                                                                                                                                                     |
+| ~14:15      | Arrive Luxembourg Gare         | Free tram/bus or 15-min walk to city center                                                                                                                                                                                 |
+| 14:30-15:30 | Check in hotel                 | City Centre or Gare area (mid-range, ~€130-200/night)                                                                                                                                                                       |
+| 15:30-16:00 | Gromperekichelcher snack       | Potato pancakes from a street vendor at Place d'Armes                                                                                                                                                                       |
+| 16:00-17:30 | Chemin de la Corniche walk     | "Europe's Most Beautiful Balcony" — 600m rampart promenade with stunning views of Alzette Valley, Grund rooftops, and bridges. Free.                                                                                        |
+| 17:30-18:00 | Pfaffenthal Panoramic Elevator | Free glass elevator (71m) down to Pfaffenthal valley — panoramic views                                                                                                                                                      |
+| 18:00-18:45 | Grund District stroll          | Wander riverside cobblestone streets in the lower town                                                                                                                                                                      |
+| 19:00-20:30 | Dinner with friend             | Meet university friend. **Fu Lu Shou Inn** (Vietnamese/Asian, €€-€€€, 4.4/5) — pho, bo bun, spring rolls. Or local: try **Judd mat Gaardebounen** (national dish: smoked pork with broad beans) at a traditional restaurant |
+| 20:30-21:30 | Evening walk                   | Place Guillaume II & Place d'Armes lit up at night. Sunset ~21:30 in June.                                                                                                                                                  |
+
+**Day 4 costs (2 pax):** Train from Paris ~€30-70, meals ~€50-70, hotel ~€130-200 = **~€210-340**
+
+### Day 5 (Wed Jun 10): Full Day Luxembourg + University Visit
+*Full day exploring — the main Luxembourg sightseeing day*
+
+| Time        | Activity                                               | Details                                                                                                                                                         |
+| ----------- | ------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 08:30-09:15 | Breakfast                                              | Hotel or bakery near Place d'Armes (~€5-8/pp)                                                                                                                   |
+| 09:15-10:00 | Morning walk: Place Guillaume II & Constitution Square | Explore upper town squares before crowds arrive. Constitution Square viewpoint.                                                                                 |
+| 10:00-11:15 | Casemates du Bock                                      | 17th-century underground tunnels with Alzette Valley views. €8/pp. Opens 10 AM. Allow 60-75 min.                                                                |
+| 11:15-11:30 | Bock Promontory viewpoint                              | Fortress overlook of Grund and riverside — free, right next to casemates                                                                                        |
+| 11:30-12:00 | Notre-Dame Cathedral                                   | Gothic Revival church, Grand Ducal family crypt. Free entry, 15-30 min.                                                                                         |
+| 12:00-12:15 | Grand Ducal Palace                                     | Exterior & guard area (interior tours July-Aug only). Photos of the ornate Renaissance façade.                                                                  |
+| 12:15-13:15 | Lunch                                                  | **Il Tocco Ristorante** (Italian, €, 4.3/5) — great pizza/pasta, budget-friendly. Or **Mr Mai Vietnam Food** (Vietnamese, €, 4.8/5) — excellent bo bun.         |
+| 13:30-14:30 | Visit University of Luxembourg                         | Free bus to Limpertsberg campus (Ave. de la Faïencerie), ~15 min from center. Bus every 10 min from Gare, stop at L.T. Michel Lucius. Visit friend, see campus. |
+| 14:30-15:30 | Walk with friend / campus area                         | Explore Limpertsberg neighborhood with friend                                                                                                                   |
+| 16:00-17:00 | MUDAM (Museum of Modern Art)                           | I.M. Pei-designed building in Kirchberg. Contemporary art. Take tram from center.                                                                               |
+| 17:00-17:30 | Adolphe Bridge walk                                    | Walk across for Pétrusse Valley panorama and city skyline views. Free.                                                                                          |
+| 17:30-18:00 | Constitution Square                                    | Monument and city views from the upper town                                                                                                                     |
+| 18:30-19:00 | Kachkéis & Riesling                                    | Try Luxembourg's soft cheese spread (Kachkéis) with a glass of Moselle Riesling at a café                                                                       |
+| 19:00-20:30 | Farewell dinner                                        | **Schuman Restaurant** (European, €€-€€€) — steak tartare, shared plates, terrace. Or **Batucada** (Brazilian steakhouse, €€-€€€) for meat lovers.              |
+| 20:30-21:30 | Sunset from Corniche                                   | Return to Chemin de la Corniche for sunset views (~21:30 in June). Last Luxembourg evening.                                                                     |
+
+**Day 5 costs (2 pax):** Casemates €16, MUDAM ~€14, meals ~€70-100, hotel ~€130-200 = **~€230-330**
+
+### Luxembourg Food Highlights
+
+#### Must-Try Local Dishes
+- **Judd mat Gaardebounen** — smoked pork collar with broad beans, creamy sauce, potatoes (national dish)
+- **Bouneschlupp** — creamy green bean soup with bacon
+- **Kniddelen** — flour-egg dumplings with bacon or cream sauce
+- **Gromperekichelcher** — crispy potato pancakes (street food)
+- **Kachkéis** — soft cheese spread, perfect with bread and Riesling
+- **Quetschentaart** — plum tart (classic dessert)
+- **Rieslingspaschtéit** — pork pastry with Riesling wine sauce
+
+#### Vietnamese Food in Luxembourg
+Luxembourg has a solid Vietnamese food scene:
+- **Fu Lu Shou Inn** (4.4/5, 463 reviews) — pho, bo bun, Peking duck, spring rolls
+- **Peppermint Restaurant Asiatique** (4.5/5) — excellent Vietnamese, personalized menus
+- **Mr Mai Vietnam Food** (4.8/5) — budget bo bun, highly rated
+- **Thanh's** (4.3/5) — affordable and authentic
+
+### Luxembourg Scenic Views (Summary)
+
+| Viewpoint                      | Cost | Best Time | Highlight                                                  |
+| ------------------------------ | ---- | --------- | ---------------------------------------------------------- |
+| Chemin de la Corniche          | Free | Sunset    | "Europe's Most Beautiful Balcony" — Grund & Alzette Valley |
+| Pfaffenthal Panoramic Elevator | Free | Anytime   | 71m glass elevator, valley panorama                        |
+| Bock Promontory                | Free | Morning   | Fortress overlook of Grund riverside                       |
+| Adolphe Bridge                 | Free | Afternoon | Pétrusse Valley and city skyline                           |
+| Constitution Square            | Free | Anytime   | Upper town monument and city views                         |
+| Holy Ghost Citadel             | Free | Anytime   | Rose garden, wide fortress panorama                        |
+
+### Luxembourg Cost Estimate (2 persons, 2 nights)
+
+| Category                                              | Estimated Cost |
+| ----------------------------------------------------- | -------------- |
+| Accommodation (2 nights, mid-range hotel city center) | €260-400       |
+| Attractions (Casemates, MUDAM)                        | €30-45         |
+| Food (4 meals out + breakfasts + snacks)              | €130-180       |
+| Local transport                                       | €0 (free!)     |
+| **Luxembourg Total (2 pax)**                          | **€420-625**   |
+
+*References: [luxembourg-attractions-2026.md](references/luxembourg-attractions-2026.md), [luxembourg-food-2026.md](references/luxembourg-food-2026.md)*
+
+## 6. Frankfurt (3 Nights: Thu Jun 11 – Sun Jun 14)
+
+### Getting Around Frankfurt
+- **Frankfurt Card (2-day)**: €21 — unlimited RMV transport + discounts at museums, restaurants, shops
+- **RMV Day Ticket**: €7.75/day if not using Frankfurt Card
+- Single metro/tram ticket: ~€3.00
+- From Hauptbahnhof to city center: walk ~15 min, or U-Bahn 1 stop to Willy-Brandt-Platz
+- To Sachsenhausen: U1/U2/U3/U8 or walk across Eiserner Steg bridge (~20 min from Römerberg)
+- **MuseumsuferTicket**: €21 for 2-day access to all 39 museums (excellent value if visiting 2+ museums)
+
+### Day 6 (Thu Jun 11): Luxembourg → Frankfurt + Evening Exploring
+*Train from Luxembourg ~morning/midday, arrive Frankfurt Hbf ~afternoon*
+
+| Time        | Activity                            | Details                                                                                                                                                                                                                                    |
+| ----------- | ----------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| ~09:30      | Depart Luxembourg                   | Train to Frankfurt Hbf (~3h41m-4h, 1 transfer at Trier or Koblenz)                                                                                                                                                                         |
+| ~13:30      | Arrive Frankfurt Hbf                | Walk or tram to hotel. Recommend staying near Römerberg or Sachsenhausen.                                                                                                                                                                  |
+| 14:00-14:30 | Check in hotel                      | Mid-range hotel in Altstadt or Sachsenhausen (~€100-160/night)                                                                                                                                                                             |
+| 14:30-15:00 | Lunch                               | **Kleinmarkthalle** (Hasengasse 5-7) — indoor food market. Try Frankfurter Würstchen, local cheeses, fresh bread. Budget ~€8-12/pp.                                                                                                        |
+| 15:30-17:00 | Römerberg & Old Town                | Explore Frankfurt's historic center: Römer city hall (exterior), Justice Fountain, half-timbered Ostzeile houses, Paulskirche (cradle of German democracy, free).                                                                          |
+| 17:00-17:30 | Eiserner Steg bridge                | Walk across the 1869 iron footbridge — love locks, stunning skyline views. Free.                                                                                                                                                           |
+| 17:30-18:30 | Main Riverfront walk                | Stroll along the south bank (Museumsufer side) toward Sachsenhausen. River views, cafés, street performers.                                                                                                                                |
+| 19:00-21:00 | Apple wine evening in Sachsenhausen | First taste of Frankfurt's signature experience. **Zum Gemalten Haus** (Schweizer Str. 67) — iconic historic tavern. Order: Apfelwein in a Bembel (pitcher), **Handkäse mit Musik**, **Frankfurter Rippchen** with sauerkraut. ~€15-25/pp. |
+| 21:00-21:30 | Evening walk                        | Sachsenhausen cobblestone streets at dusk. Sunset ~21:30 in June.                                                                                                                                                                          |
+
+**Day 6 costs (2 pax):** Train from Luxembourg ~€50-80, meals ~€50-75, hotel ~€100-160 = **~€200-315**
+
+### Day 7 (Fri Jun 12): Museums, Culture & Riverside
+*Full day sightseeing — the big museum & culture day*
+
+| Time        | Activity                           | Details                                                                                                                                                                          |
+| ----------- | ---------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 08:30-09:00 | Breakfast                          | Bakery near hotel or Kleinmarkthalle (~€5-8/pp)                                                                                                                                  |
+| 09:30-12:00 | Städel Museum                      | Europe's premier art collection — 700 years from medieval to contemporary. Botticelli, Rembrandt, Vermeer, Monet, Picasso. €16/pp (Tue-Fri). Allow 2-2.5 hours. Schaumainkai 63. |
+| 12:00-12:30 | Museum Embankment walk             | Stroll along Schaumainkai past the museum villas. Photo ops of skyline across the river.                                                                                         |
+| 12:30-13:30 | Lunch                              | **MainNizza** (Untermainkai 17) — Mediterranean with river terrace, great Iberico ham. ~€20-30/pp. Or budget: **Superkato** (Kornmarkt 3) for quick sushi ~€10/pp.               |
+| 14:00-15:30 | Senckenberg Natural History Museum | Dinosaur fossils, one of Europe's largest collections. €12/pp. Senckenberganlage 25. Allow 1.5-2 hours.                                                                          |
+| 16:00-17:00 | Palmengarten                       | 50-acre botanical gardens — tropical greenhouses, rose gardens, summer blooms. Perfect for June. ~€7/pp. Adjacent to Senckenberg.                                                |
+| 17:30-18:30 | Main Tower observation deck        | 200m-high 360° panorama of Frankfurt skyline. €9/pp. Go ~1 hour before sunset for best light. Open until 21:00 (Sun-Thu). Neue Mainzer Str. 52-58.                               |
+| 19:00-20:30 | Dinner                             | **Apfelwein Wagner** (Schweizer Str. 71) — traditional tavern, excellent Grüne Soße with schnitzel and boiled eggs. Pair with Apfelwein. ~€15-25/pp.                             |
+| 20:30-21:30 | Sunset at Eiserner Steg            | Return to the bridge for golden hour skyline views (~21:30 sunset in June). Walk along Mainkai.                                                                                  |
+
+**Day 7 costs (2 pax):** Städel €32, Senckenberg €24, Palmengarten ~€14, Main Tower €18, meals ~€70-100, hotel ~€100-160 = **~€258-348**
+
+### Day 8 (Sat Jun 13): Sachsenhausen Deep Dive & Vietnamese Food
+*Full day — last full day before departure Sunday*
+
+| Time        | Activity                          | Details                                                                                                                                                                  |
+| ----------- | --------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| 09:00-09:30 | Breakfast                         | Bakery or hotel (~€5-8/pp)                                                                                                                                               |
+| 09:30-11:00 | Goethe House & Museum             | Birthplace of Johann Wolfgang von Goethe. 18th-century rooms, manuscripts, family portraits. Großer Hirschgraben 23-25. ~€10/pp. Allow 1-1.5 hours.                      |
+| 11:00-12:00 | Zeil shopping street & Hauptwache | Frankfurt's main shopping boulevard. Stroll through My Zeil (futuristic architecture), window shop. Hauptwache square — historic guardhouse turned café.                 |
+| 12:00-13:00 | Vietnamese lunch                  | **Góc Phố** (Schärfengäßchen 6) — Vietnamese street food, creative dishes, rated 4.3/5. Or **Vipho** for pho. ~€12-18/pp.                                                |
+| 13:30-15:00 | Sachsenhausen afternoon walk      | Explore the southern neighborhoods: Schweizer Platz area, antique shops, galleries, independent boutiques. Cross through Flößerbrücke for skyline reflections.           |
+| 15:00-16:00 | Deutschherrnbrücke viewpoint      | Walk to this less-touristy bridge east of center — panoramic Frankfurt skyline "like a theater backdrop." Free.                                                          |
+| 16:00-17:00 | Relax at Main riverside           | Grab a drink at a riverside café or beer garden. People-watch, enjoy June warmth.                                                                                        |
+| 17:30-18:30 | Farewell apple wine               | **Lorsbacher Thal** — upscale Sachsenhausen tavern with the largest Apfelwein selection. Try **Grüne Soße** if you missed it, and toast with Apfelwein. ~€20-30/pp.      |
+| 19:00-20:30 | Farewell dinner                   | **Fichtekränzi** (Wallstr. 5) — cozy Hessian tavern, authentic atmosphere. Order a full Hessian spread: Rippchen, Grüne Soße, Handkäse, all with apple wine. ~€18-25/pp. |
+| 20:30-21:30 | Last evening walk                 | Main riverfront → Eiserner Steg at sunset. Pack for tomorrow's departure.                                                                                                |
+
+**Day 8 costs (2 pax):** Goethe House ~€20, meals ~€80-120, drinks ~€20-30, hotel ~€100-160 = **~€220-330**
+
+### Day 9 (Sun Jun 14): Morning Walk & Departure
+*Must depart by ~12:00-13:00 to reach Breda before 20:00*
+
+| Time         | Activity             | Details                                                                         |
+| ------------ | -------------------- | ------------------------------------------------------------------------------- |
+| 08:30-09:00  | Breakfast            | Hotel or bakery (~€5-8/pp)                                                      |
+| 09:00-10:30  | Morning walk         | Römerberg one last time → stroll along Mainkai → quick stop at any missed spots |
+| 10:30-11:30  | Pack & check out     | Collect luggage, head to Frankfurt Hbf                                          |
+| ~12:00-13:00 | Depart Frankfurt Hbf | ICE to Rotterdam Centraal (~4h15m) → Sprinter to Breda (~20min)                 |
+| ~17:00-18:00 | **Arrive Breda**     | Safe buffer before 20:00 deadline                                               |
+
+**Day 9 costs (2 pax):** Train to Breda ~€60-110, breakfast ~€15 = **~€75-125**
+
+### Frankfurt Food Highlights
+
+#### Must-Try Local Dishes
+- **Grüne Soße** — Frankfurt's signature: 7-herb sauce (parsley, chives, cress, borage, sorrel, burnet, chervil) with boiled eggs and potatoes
+- **Apfelwein** — tart apple wine served in a Bembel (stoneware jug), poured into ridged glasses. Frankfurt's answer to beer
+- **Frankfurter Rippchen** — cured pork chops with sauerkraut and mashed potatoes
+- **Handkäse mit Musik** — pungent sour cheese with onion-vinegar marinade (the "Musik" is the onion's... aftereffects)
+- **Frankfurter Würstchen** — the original Frankfurt sausage, lightly smoked, served with bread and mustard
+- **Frankfurter Schnitzel** — breaded cutlet topped with Grüne Soße
+
+#### Vietnamese Food in Frankfurt
+Frankfurt has a solid Vietnamese scene:
+- **Góc Phố** (Schärfengäßchen 6) — 4.3/5, 308 reviews, creative street food
+- **Vipho** — 4.1/5, 304 reviews, pho specialist
+- **Ong Tao** — 4.3/5, 253 reviews, authentic Vietnamese
+- **Bun Bo** — 4.5/5, healthy Vietnamese dishes
+- **V'uisine** — 4.3/5, Vietnamese tapas-style
+
+### Frankfurt Scenic Views (Summary)
+
+| Viewpoint          | Cost | Best Time   | Highlight                               |
+| ------------------ | ---- | ----------- | --------------------------------------- |
+| Main Tower         | €9   | Sunset      | 360° skyline from 200m                  |
+| Eiserner Steg      | Free | Golden hour | Iconic iron bridge, love locks, skyline |
+| Main Riverfront    | Free | Anytime     | Peaceful promenade, cafés               |
+| Flößerbrücke       | Free | Evening     | Skyline reflections in river            |
+| Deutschherrnbrücke | Free | Daytime     | Panoramic skyline, less crowded         |
+
+### Frankfurt Cost Estimate (2 persons, 3 nights)
+
+| Category                                                                  | Estimated Cost |
+| ------------------------------------------------------------------------- | -------------- |
+| Accommodation (3 nights, mid-range hotel Altstadt/Sachsenhausen)          | €300-480       |
+| Attractions (Städel, Senckenberg, Palmengarten, Main Tower, Goethe House) | €130-150       |
+| Food (7 meals out + breakfasts + market snacks)                           | €230-340       |
+| Local transport (Frankfurt Card 2-day + day ticket)                       | €30-40         |
+| **Frankfurt Total (2 pax)**                                               | **€690-1,010** |
+
+*References: [frankfurt-attractions-2026.md](references/frankfurt-attractions-2026.md), [frankfurt-food-2026.md](references/frankfurt-food-2026.md)*
+
+## 7. Full Daily Itinerary (At a Glance)
+
+This section consolidates the entire 9-day trip into one unified view. For full details on each activity, see the city-specific sections above.
+
+### Day 1 — Sat Jun 6: Breda → Paris (Arrival + Eiffel Tower)
+| Time        | Activity                                              | Location                  |
+| ----------- | ----------------------------------------------------- | ------------------------- |
+| 09:00       | Depart Breda (IC → Eurostar via Rotterdam)            | Breda → Rotterdam → Paris |
+| 12:30       | Arrive Paris Gare du Nord                             | Paris                     |
+| 12:30-13:30 | Check in hotel (7th arr.)                             | Paris                     |
+| 13:30-14:30 | Lunch at Chez Gladines                                | Paris 13th/7th            |
+| 15:00-17:00 | Eiffel Tower (pre-booked timed tickets)               | Paris 7th                 |
+| 17:00-18:30 | Champs de Mars → Trocadero (iconic photo spot)        | Paris 7th/16th            |
+| 19:00-20:30 | Dinner at Le Recamier                                 | Paris 7th                 |
+| 20:30-22:00 | Seine sunset walk (Quai d'Orsay → Pont Alexandre III) | Paris 7th                 |
+
+### Day 2 — Sun Jun 7: Paris (Louvre, Tuileries & Montmartre)
+| Time        | Activity                                        | Location   |
+| ----------- | ----------------------------------------------- | ---------- |
+| 08:30-09:00 | Breakfast (boulangerie)                         | Paris 7th  |
+| 09:00-12:30 | Louvre Museum (pre-booked, enter via Carrousel) | Paris 1st  |
+| 12:30-13:00 | Jardin des Tuileries walk                       | Paris 1st  |
+| 13:00-14:00 | Lunch at Bouillon Racine                        | Paris 5th  |
+| 14:30-15:30 | Musée de l'Orangerie (Monet's Water Lilies)     | Paris 1st  |
+| 16:00-18:30 | Montmartre & Sacré-Cœur (dome climb for views)  | Paris 18th |
+| 19:00-20:30 | Dinner in Montmartre                            | Paris 18th |
+| 20:00-21:00 | Evening walk past Palais Garnier                | Paris 9th  |
+
+### Day 3 — Mon Jun 8: Paris (Le Marais, Vietnamese Food & Arc de Triomphe)
+| Time        | Activity                                               | Location      |
+| ----------- | ------------------------------------------------------ | ------------- |
+| 09:00-09:30 | Breakfast (boulangerie)                                | Paris 7th     |
+| 09:30-11:30 | Le Marais walk (Place des Vosges)                      | Paris 3rd/4th |
+| 11:30-12:30 | Lunch at L'As du Falafel                               | Paris 4th     |
+| 13:00-15:30 | Champs-Élysées walk → Arc de Triomphe rooftop          | Paris 8th     |
+| 16:00-17:30 | Vietnamese food in 13th arr. (Pho Tai)                 | Paris 13th    |
+| 18:00-19:00 | Jardin du Luxembourg                                   | Paris 6th     |
+| 19:30-21:00 | Farewell dinner at Le Bouillon Chartier                | Paris 10th    |
+| 21:00-22:00 | Evening Seine stroll (Pont des Arts / Île Saint-Louis) | Paris 1st/4th |
+
+### Day 4 — Tue Jun 9: Paris → Luxembourg City (Travel + Evening Exploring)
+| Time        | Activity                                                  | Location               |
+| ----------- | --------------------------------------------------------- | ---------------------- |
+| 09:00-10:30 | Pack, check out, head to Gare de l'Est                    | Paris                  |
+| 11:30       | Depart Paris Gare de l'Est (TGV INOUI direct)             | Paris → Luxembourg     |
+| ~14:15      | Arrive Luxembourg Gare                                    | Luxembourg             |
+| 14:30-15:30 | Check in hotel + Gromperekichelcher snack                 | Luxembourg Centre      |
+| 16:00-17:30 | Chemin de la Corniche ("Europe's Most Beautiful Balcony") | Luxembourg Old Town    |
+| 17:30-18:00 | Pfaffenthal Panoramic Elevator                            | Luxembourg Pfaffenthal |
+| 18:00-18:45 | Grund District stroll (lower town riverside)              | Luxembourg Grund       |
+| 19:00-20:30 | Dinner with friend (Fu Lu Shou Inn or local spot)         | Luxembourg Centre      |
+| 20:30-21:30 | Evening walk: Place Guillaume II & Place d'Armes          | Luxembourg Centre      |
+
+### Day 5 — Wed Jun 10: Luxembourg City (Full Day + University Visit)
+| Time        | Activity                                           | Location                |
+| ----------- | -------------------------------------------------- | ----------------------- |
+| 08:30-09:15 | Breakfast                                          | Luxembourg Centre       |
+| 09:15-10:00 | Place Guillaume II & Constitution Square           | Luxembourg Upper Town   |
+| 10:00-11:15 | Casemates du Bock (underground tunnels)            | Luxembourg Old Town     |
+| 11:15-12:00 | Notre-Dame Cathedral → Grand Ducal Palace exterior | Luxembourg Centre       |
+| 12:15-13:15 | Lunch (Il Tocco or Mr Mai Vietnam Food)            | Luxembourg Centre       |
+| 13:30-15:30 | University of Luxembourg visit + walk with friend  | Luxembourg Limpertsberg |
+| 16:00-17:00 | MUDAM (Museum of Modern Art)                       | Luxembourg Kirchberg    |
+| 17:00-18:00 | Adolphe Bridge → Constitution Square views         | Luxembourg Upper Town   |
+| 18:30-19:00 | Kachkéis & Moselle Riesling at a café              | Luxembourg Centre       |
+| 19:00-20:30 | Farewell dinner (Schuman or Batucada)              | Luxembourg Centre       |
+| 20:30-21:30 | Sunset from Chemin de la Corniche                  | Luxembourg Old Town     |
+
+### Day 6 — Thu Jun 11: Luxembourg → Frankfurt (Travel + Römerberg & Apple Wine)
+| Time        | Activity                                               | Location                |
+| ----------- | ------------------------------------------------------ | ----------------------- |
+| 08:00-09:00 | Breakfast, pack, check out                             | Luxembourg              |
+| ~09:30      | Depart Luxembourg (train, 1 transfer at Trier/Koblenz) | Luxembourg → Frankfurt  |
+| ~13:30      | Arrive Frankfurt Hbf                                   | Frankfurt               |
+| 14:00-14:30 | Check in hotel (Altstadt or Sachsenhausen)             | Frankfurt               |
+| 14:30-15:00 | Lunch at Kleinmarkthalle (indoor food market)          | Frankfurt Altstadt      |
+| 15:30-17:00 | Römerberg & Old Town (Römer, Paulskirche)              | Frankfurt Altstadt      |
+| 17:00-17:30 | Eiserner Steg bridge (skyline views)                   | Frankfurt Altstadt      |
+| 17:30-18:30 | Main Riverfront walk (south bank)                      | Frankfurt Sachsenhausen |
+| 19:00-21:00 | Apple wine evening at Zum Gemalten Haus                | Frankfurt Sachsenhausen |
+| 21:00-21:30 | Evening walk in Sachsenhausen                          | Frankfurt Sachsenhausen |
+
+### Day 7 — Fri Jun 12: Frankfurt (Museums, Culture & Riverside)
+| Time        | Activity                                       | Location                |
+| ----------- | ---------------------------------------------- | ----------------------- |
+| 08:30-09:00 | Breakfast                                      | Frankfurt               |
+| 09:30-12:00 | Städel Museum (Botticelli to Picasso)          | Frankfurt Sachsenhausen |
+| 12:00-12:30 | Museum Embankment walk                         | Frankfurt Sachsenhausen |
+| 12:30-13:30 | Lunch at MainNizza (river terrace)             | Frankfurt Altstadt      |
+| 14:00-15:30 | Senckenberg Natural History Museum             | Frankfurt Bockenheim    |
+| 16:00-17:00 | Palmengarten (botanical gardens)               | Frankfurt Bockenheim    |
+| 17:30-18:30 | Main Tower observation deck (200m, 360° views) | Frankfurt Innenstadt    |
+| 19:00-20:30 | Dinner at Apfelwein Wagner (Grüne Soße!)       | Frankfurt Sachsenhausen |
+| 20:30-21:30 | Sunset at Eiserner Steg                        | Frankfurt Altstadt      |
+
+### Day 8 — Sat Jun 13: Frankfurt (Sachsenhausen Deep Dive & Vietnamese Food)
+| Time        | Activity                                            | Location                |
+| ----------- | --------------------------------------------------- | ----------------------- |
+| 09:00-09:30 | Breakfast                                           | Frankfurt               |
+| 09:30-11:00 | Goethe House & Museum                               | Frankfurt Altstadt      |
+| 11:00-12:00 | Zeil shopping street & Hauptwache                   | Frankfurt Innenstadt    |
+| 12:00-13:00 | Vietnamese lunch at Góc Phố                         | Frankfurt Altstadt      |
+| 13:30-15:00 | Sachsenhausen afternoon walk (Schweizer Platz area) | Frankfurt Sachsenhausen |
+| 15:00-16:00 | Deutschherrnbrücke viewpoint                        | Frankfurt East          |
+| 16:00-17:00 | Relax at Main riverside café                        | Frankfurt Sachsenhausen |
+| 17:30-18:30 | Farewell apple wine at Lorsbacher Thal              | Frankfurt Sachsenhausen |
+| 19:00-20:30 | Farewell dinner at Fichtekränzi                     | Frankfurt Sachsenhausen |
+| 20:30-21:30 | Last evening walk: Eiserner Steg at sunset          | Frankfurt Altstadt      |
+
+### Day 9 — Sun Jun 14: Frankfurt → Breda (Morning Walk & Departure)
+| Time             | Activity                                             | Location           |
+| ---------------- | ---------------------------------------------------- | ------------------ |
+| 08:30-09:00      | Breakfast                                            | Frankfurt          |
+| 09:00-10:30      | Morning walk: Römerberg → Mainkai                    | Frankfurt Altstadt |
+| 10:30-11:30      | Pack, check out, head to Frankfurt Hbf               | Frankfurt          |
+| ~12:00-13:00     | Depart Frankfurt Hbf (ICE → Rotterdam → Sprinter)    | Frankfurt → Breda  |
+| **~17:00-18:00** | **Arrive Breda** (safe buffer before 20:00 deadline) | **Breda**          |
+
+### Trip Rhythm Summary
+
+| Phase          | Days                                   | Nights | Vibe                                          |
+| -------------- | -------------------------------------- | ------ | --------------------------------------------- |
+| **Paris**      | Days 1-3 (+ morning Day 4)             | 3      | Grand monuments, food, culture, energy        |
+| **Travel Day** | Day 4 afternoon                        | —      | TGV, easy transition                          |
+| **Luxembourg** | Days 4 evening - 5 (+ morning Day 6)   | 2      | Compact, scenic, friend visit, free transport |
+| **Travel Day** | Day 6 morning                          | —      | Train through Moselle Valley                  |
+| **Frankfurt**  | Days 6 afternoon - 8 (+ morning Day 9) | 3      | Apple wine, museums, riverside, local food    |
+| **Return**     | Day 9 afternoon                        | —      | ICE home, arrive with buffer                  |
+
+### Key Booking Deadlines
+
+| What                                 | When to Book                            | Where                              |
+| ------------------------------------ | --------------------------------------- | ---------------------------------- |
+| Eurostar (Breda→Paris via Rotterdam) | 3-6 months ahead (by Dec 2025-Mar 2026) | eurostar.com / nsinternational.com |
+| TGV Paris→Luxembourg                 | 2-3 months ahead                        | sncf-connect.com                   |
+| Eiffel Tower timed tickets           | 60 days ahead (~Apr 7, 2026)            | tour-eiffel.fr                     |
+| Louvre timed tickets                 | 2-4 weeks ahead                         | louvre.fr                          |
+| Frankfurt ICE return                 | 1-3 months ahead                        | bahn.de / nsinternational.com      |
+| Hotels (all 3 cities)                | 2-4 months ahead for best rates         | booking.com / hotels.com           |
+
+## 8. Total Cost Estimate
+
+### Cost by Category (2 persons)
+
+| Category                     | Low Estimate | High Estimate | Notes                                                       |
+| ---------------------------- | ------------ | ------------- | ----------------------------------------------------------- |
+| **Inter-city Transport**     | €240         | €420          | 4 train legs (see Section 1)                                |
+| **Accommodation (8 nights)** | €950         | €1,480        | Mid-range hotels, early booking                             |
+| — Paris (3 nights)           | €390         | €600          | 7th arr. / budget-mid, book early for June                  |
+| — Luxembourg (2 nights)      | €260         | €400          | City centre, 3-star                                         |
+| — Frankfurt (3 nights)       | €300         | €480          | Altstadt or Sachsenhausen                                   |
+| **Attractions & Museums**    | €360         | €415          | All ticketed sights across 3 cities                         |
+| — Paris                      | €200         | €220          | Eiffel Tower, Louvre, Orangerie, Arc, Sacre-Coeur dome      |
+| — Luxembourg                 | €30          | €45           | Casemates du Bock, MUDAM                                    |
+| — Frankfurt                  | €130         | €150          | Städel, Senckenberg, Palmengarten, Main Tower, Goethe House |
+| **Food & Drinks**            | €590         | €820          | All meals, breakfasts, snacks, drinks                       |
+| — Paris (3 days)             | €230         | €300          | 6 main meals + breakfasts                                   |
+| — Luxembourg (2 days)        | €130         | €180          | 4 main meals + breakfasts                                   |
+| — Frankfurt (3.5 days)       | €230         | €340          | 7 main meals + breakfasts + market snacks                   |
+| **Local Transport**          | €90          | €120          | Metro/bus/tram within cities                                |
+| — Paris                      | €60          | €80           | Paris Visite 3-day pass or tickets                          |
+| — Luxembourg                 | €0           | €0            | Free public transport!                                      |
+| — Frankfurt                  | €30          | €40           | Frankfurt Card 2-day + day ticket                           |
+| **Miscellaneous**            | €50          | €100          | Souvenirs, tips, SIM data, unexpected costs                 |
+
+### Grand Total
+
+| Scenario                                   | Total (2 persons) | Per Person |
+| ------------------------------------------ | ----------------- | ---------- |
+| **Budget** (early booking, cheaper meals)  | **€2,280**        | **€1,140** |
+| **Mid-range** (comfortable, some splurges) | **€2,750**        | **€1,375** |
+| **Upper** (mid-range hotels, full dining)  | **€3,355**        | **€1,678** |
+
+### Cost Per Day
+
+| Metric                  | Budget | Mid-range | Upper |
+| ----------------------- | ------ | --------- | ----- |
+| Per day (2 pax, 9 days) | €253   | €306      | €373  |
+| Per person per day      | €127   | €153      | €186  |
+
+### Money-Saving Tips
+1. **Book trains early** — Thalys/TGV and ICE offer advance fares 50-70% cheaper than walk-up prices
+2. **Book hotels 2-4 months ahead** — June is peak season in Paris; early booking can save €50-100/night
+3. **Use city passes** — Paris Visite (3-day), Frankfurt Card (2-day), MuseumsuferTicket save on individual tickets
+4. **Luxembourg transport is free** — All buses, trams, and trains within the country cost nothing
+5. **Eat lunch at markets** — Kleinmarkthalle (Frankfurt), boulangeries (Paris) offer quality food at lower prices
+6. **Bouillon restaurants in Paris** — Le Bouillon Chartier and Bouillon Racine serve full meals for €15-20/pp
+7. **Skip the Eiffel Tower summit lift** — Climbing stairs to 2nd floor is €11.80/pp vs €36.70 for summit lift
+
+### Payment Notes
+- All three countries use the Euro (€) — no currency exchange needed
+- Contactless card payments widely accepted everywhere
+- Keep some cash (€50-100) for small vendors, tips, and markets
+
+## 9. Practical Info
+
+### Weather (Early-Mid June)
+
+| City       | Avg High | Avg Low | Rain Days/Month | Sunset        |
+| ---------- | -------- | ------- | --------------- | ------------- |
+| Paris      | 21-23°C  | 14°C    | 9-11            | ~9:45-9:57 PM |
+| Luxembourg | 21-22°C  | 11-13°C | 11-15           | ~9:41-9:45 PM |
+| Frankfurt  | 21-23°C  | 11-13°C | 11-15           | ~9:30-9:45 PM |
+
+All cities enjoy ~16 hours of daylight. Expect warm days and cool evenings. Rain is possible any day — pack layers.
+
+### What to Pack
+- Layered clothing (warm days 21-23°C, cool evenings 11-14°C)
+- Light jacket or sweater for mornings/evenings
+- Compact umbrella or packable rain jacket
+- Comfortable walking shoes (expect 10,000-15,000 steps/day)
+- Anti-theft crossbody bag with lockable zippers (essential for Paris)
+- Sunscreen and sunglasses
+- Phone charger + EU power adapter (Type C/F — same as NL, no adapter needed)
+- MacBook cable lock for cafés (optional but recommended)
+
+### Emergency Numbers
+
+| Country    | All Emergencies | Police | Ambulance |
+| ---------- | --------------- | ------ | --------- |
+| All EU     | **112**         | 112    | 112       |
+| France     | 112             | 17     | 15 (SAMU) |
+| Germany    | 112             | 110    | 112       |
+| Luxembourg | 112             | 113    | 112       |
+
+### Travel Documents
+- Valid passport or Dutch residence permit (verblijfsvergunning)
+- EU travel within Schengen — no border checks expected
+- European Health Insurance Card (EHIC/zorgpas) for medical emergencies
+- Travel insurance recommended (covers trip cancellation, medical, theft)
+
+## 10. Backup Plans & Contingencies
+
+### Rainy Day Alternatives
+| City       | Indoor Options                                                                                      |
+| ---------- | --------------------------------------------------------------------------------------------------- |
+| Paris      | Louvre (already planned), Musée d'Orsay (backup), covered passages (Galerie Vivienne), café hopping |
+| Luxembourg | National Museum of History & Art (free), covered Casemates, Grand Duchy café culture                |
+| Frankfurt  | Städel (already planned), Museum of Modern Art (MMK), Kleinmarkthalle, MyZeil shopping center       |
+
+### Key Closure Days
+- **Louvre**: Closed **Tuesdays** — our visit is Sunday Jun 7, no conflict
+- **Musée de l'Orangerie**: Closed **Tuesdays** — planned Mon Jun 8 backup possible
+- **Städel Museum**: Closed **Mondays** — our visit is Friday Jun 12, no conflict
+- **Goethe House**: Open daily — no conflict
+- **Casemates du Bock**: Open daily Mar-Oct — no conflict
+
+### Train Disruption Plan
+- If a train is cancelled, use **DB Navigator** (Germany), **SNCF Connect** (France), or **NS International** app to rebook
+- All legs have multiple daily services — next train is usually within 1-2 hours
+- **Critical leg**: Frankfurt → Breda on Sunday Jun 14. Book the ~12:00 departure for a 2-hour buffer before the 20:00 deadline. If delayed, alternative route via Köln (ICE to Köln → IC to Breda, ~5h total)
+
+### If Eiffel Tower Tickets Sell Out
+- Visit Champs de Mars park for ground-level views (free)
+- Go to **Montparnasse Tower** observation deck instead (€20/pp, 56th floor, less crowded, includes Eiffel Tower in the view)
+- Evening: watch the Eiffel Tower sparkle from Trocadéro (every hour on the hour after dark)
+
+## 11. URGENT: Booking Action Items
+
+> **Today is April 5, 2026. Some booking windows are closing imminently!**
+
+| Priority         | Action                                    | Deadline                           | Status                          |
+| ---------------- | ----------------------------------------- | ---------------------------------- | ------------------------------- |
+| 🔴 **NOW**        | Book Eiffel Tower timed tickets           | Opens ~Apr 7 (60 days ahead)       | Book immediately when available |
+| 🔴 **NOW**        | Book Eurostar Breda→Paris (via Rotterdam) | Best fares disappear 2+ months out | Book this week                  |
+| 🟡 **This week**  | Book TGV Paris→Luxembourg                 | SNCF advance fares                 | Book by mid-April               |
+| 🟡 **This week**  | Book Frankfurt→Breda ICE return           | DB advance fares                   | Book by mid-April               |
+| 🟡 **This month** | Book hotels (all 3 cities)                | June is peak season                | Book by end of April            |
+| 🟢 **May**        | Book Louvre timed tickets                 | 2-4 weeks ahead                    | Book ~mid-May                   |
+
+*Reference: [practical-info-2026.md](references/practical-info-2026.md)*

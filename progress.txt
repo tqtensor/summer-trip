@@ -1,0 +1,75 @@
+# Trip Planning Progress
+
+## Completed Tasks
+- [x] Task 1: Research train routes & schedules for the loop (Breda → Paris → Luxembourg → Frankfurt → Breda)
+  - All 4 legs researched with times, prices, transfers
+  - References saved to /references/train-*.md
+  - Initial trip-plan.md created with transport section
+- [x] Task 2: Research Paris safety (theft/pickpocketing with laptop) and decide night allocation
+  - Paris safety assessment with real data (Numbeo ranking, hotspot areas, MacBook tips)
+  - Night allocation decided: Paris 3 / Luxembourg 2 / Frankfurt 3
+  - Justified reasoning: safety exposure, user preferences for balanced trip
+  - References saved to /references/paris-safety-2025.md, /references/night-allocation-research.md
+
+- [x] Task 3: Research Paris attractions, food & daily plan
+  - 3-day Paris itinerary with hour-by-hour schedules
+  - Specific restaurant names with prices (budget to mid-range)
+  - Vietnamese food section (Pho Tai, Pho Bida, Bonjour Vietnam, etc.)
+  - Scenic viewpoints table (Trocadero, Galeries Lafayette, Arc rooftop, etc.)
+  - Paris cost estimate: €890-1,150 for 2 persons
+  - References saved to /references/paris-attractions-2026.md, /references/paris-food-2026.md
+
+- [x] Task 4: Research Luxembourg City attractions, food & daily plan
+  - 2-day Luxembourg itinerary with hour-by-hour schedules
+  - Free public transport highlighted (all transport free since 2020)
+  - Specific restaurants: Fu Lu Shou Inn, Il Tocco, Mr Mai, Schuman, Batucada
+  - Vietnamese food section (4 restaurants)
+  - 7 local dishes to try (Judd mat Gaardebounen, Bouneschlupp, etc.)
+  - 6 scenic viewpoints (Chemin de la Corniche, Pfaffenthal Elevator, etc.)
+  - University of Luxembourg visit planned (Limpertsberg campus, bus directions)
+  - Luxembourg cost estimate: €420-625 for 2 persons
+  - References saved to /references/luxembourg-attractions-2026.md, /references/luxembourg-food-2026.md
+
+- [x] Task 5: Research Frankfurt attractions, food & daily plan
+  - 4-day Frankfurt itinerary (3 nights + departure morning) with hour-by-hour schedules
+  - Day 6: Arrival + Römerberg + first Sachsenhausen apple wine evening
+  - Day 7: Städel Museum, Senckenberg, Palmengarten, Main Tower observation deck
+  - Day 8: Goethe House, Zeil shopping, Vietnamese food, Sachsenhausen deep dive
+  - Day 9: Morning walk + departure to Breda (arrive ~17:00-18:00, safe buffer)
+  - Apple wine taverns: Zum Gemalten Haus, Apfelwein Wagner, Lorsbacher Thal, Fichtekränzi
+  - Vietnamese restaurants: Góc Phố (4.3/5), Vipho, Ong Tao, Bun Bo, V'uisine
+  - 5 scenic viewpoints: Main Tower (€9), Eiserner Steg, Flößerbrücke, Deutschherrnbrücke, Main Riverfront
+  - Local dishes: Grüne Soße, Apfelwein, Rippchen, Handkäse mit Musik, Frankfurter Würstchen
+  - Public transport: Frankfurt Card (2-day €21), RMV day ticket €7.75, MuseumsuferTicket €21
+  - Frankfurt cost estimate: €690-1,010 for 2 persons
+  - References saved to /references/frankfurt-attractions-2026.md, /references/frankfurt-food-2026.md
+
+- [x] Task 6: Build full daily itinerary with timing
+  - Consolidated all 9 days into unified Section 7 of trip-plan.md
+  - Each day has time-by-time schedule with activities and locations
+  - Trip Rhythm Summary table showing phase/vibe overview
+  - Key Booking Deadlines table with what/when/where
+  - All dates verified (Sat Jun 6 – Sun Jun 14, arrive Breda ~17:00-18:00)
+
+- [x] Task 7: Estimate total trip cost (transport, accommodation, food, activities)
+  - Comprehensive Section 8 added to trip-plan.md
+  - Cost breakdown by category: transport, accommodation, attractions, food, local transport, misc
+  - Per-city sub-breakdowns for all categories
+  - Grand total: €2,280-3,335 for 2 persons (€1,140-1,668 per person)
+  - Three scenarios: budget, mid-range, upper
+  - Cost per day calculated: €127-185 per person per day
+  - Money-saving tips (7 practical tips)
+  - Payment notes (Euro zone, contactless, cash tips)
+  - Accommodation research validated against current hotel prices
+  - References saved to /references/accommodation-costs-2026.md
+
+- [x] Task 8: Final review and polish of trip-plan.md
+  - Fixed cost math error: high estimate corrected from €3,335 to €3,355 (€1,678/pp)
+  - Added Section 9: Practical Info (weather for all 3 cities, packing list, emergency numbers, travel documents)
+  - Added Section 10: Backup Plans & Contingencies (rainy day alternatives, closure days, train disruptions, Eiffel Tower sold-out plan)
+  - Added Section 11: URGENT Booking Action Items (prioritized timeline with Eiffel Tower tickets opening ~Apr 7)
+  - Self-reviewed against all criteria in trip-review.md — all High, Medium, and Low priority items pass
+  - References saved to /references/practical-info-2026.md
+
+## Remaining Tasks
+None — all tasks complete!
