@@ -51,14 +51,16 @@ Note: Carte Avantage Adulte not worth it — discount doesn't apply to Tuesday o
   adults-only journeys. No promo codes used. Booked on sncf-connect.com (no booking fee).
 
 
-🔴 5. LUXEMBOURG → FRANKFURT (Thu Jun 11)
-------------------------------------------
-Book train Luxembourg → Frankfurt Hauptbahnhof for Thursday June 11, 2026, morning departure
-(~09:00-10:00). 2 adults. Usually 1 transfer at Trier or Koblenz. Travel time ~3h41m-4h42m.
-Price estimate: €25-40 per person. Book on Deutsche Bahn (bahn.de). ICE seat reservations
-compulsory. Search for Supersparpreis or Sparpreis fares. Compare with luxembourgticket.lu
-or trainline.eu for better prices. Need to arrive Frankfurt by early afternoon to match
-Day 6 itinerary (~13:30 arrival).
+✅ 5. LUXEMBOURG → FRANKFURT — BOOKED (Apr 12, 2026)
+----------------------------------------------------
+BOOKED: Luxembourg 09:15 → Frankfurt(Main)Hbf 13:00 (3h45m, 1 transfer at Saarbrücken Hbf).
+Bus 82122 (Luxembourg→Saarbrücken, 1h20m) + TGV 9551 (Saarbrücken→Frankfurt, 2h02m).
+2 adults × €19.99 = €39.98 total. Super Sparpreis Europa, 2nd class.
+Deutsche Bahn — Order number: 582684496693. Passenger: Quoc Thai Tang.
+Confirmation sent to victortang212@gmail.com.
+Conditions: No cancellations, no changes. Train-specific. Compulsory reservation on Bus 82122
+  included. Seat reservation on TGV 9551 not purchased (optional, €11 for 2 seats — skipped).
+Note: Load ticket in DB Navigator app or print PDF. Bring ID document on board.
 
 
 ✅ 6. FRANKFURT → VENLO (return leg, international portion) — BOOKED (Apr 12, 2026)

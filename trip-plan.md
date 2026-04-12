@@ -30,12 +30,18 @@
 - **Conditions**: Exchangeable & refundable without fees until Jun 2 (J-7). From Jun 3: €19 fee. From 30 min before departure: exchangeable once, non-refundable.
 - **Notes**: Tarif Standard Seconde. Confirmation sent to victortang212@gmail.com. Carte Avantage not applicable to this journey pattern.
 
-### Leg 3: Luxembourg City → Frankfurt Hauptbahnhof
-- **Route**: Luxembourg → (transfer at Trier or Koblenz) → Frankfurt Hbf
-- **Travel time**: 3h41m – 4h42m
-- **Price estimate**: €25-40 per person
-- **Booking**: Deutsche Bahn (bahn.de)
-- **Notes**: Usually 1 transfer. 37-42 trains daily. ICE seat reservations compulsory.
+### Leg 3: Luxembourg City → Frankfurt Hauptbahnhof ✅ BOOKED
+- **Route**: Luxembourg → Saarbrücken Hbf (Bus 82122) → Frankfurt(Main)Hbf (TGV 9551)
+- **Departure**: 09:15 from Luxembourg (Bus stop 101)
+- **Transfer**: Saarbrücken Hbf, 23 min connection (arrive 10:35, depart 10:58, Platform 5)
+- **Arrival**: 13:00 at Frankfurt(Main)Hbf (Platform 3)
+- **Travel time**: 3h 45m (1 transfer)
+- **Price**: €19.99 per person (€39.98 total for 2 adults) — Super Sparpreis Europa, 2nd class
+- **Booking**: Deutsche Bahn — Order number: **582684496693**
+- **Passengers**: Quoc Thai Tang + Thuy Dung Ngo
+- **Confirmation**: Sent to victortang212@gmail.com
+- **Conditions**: No cancellations, no changes. Train-specific. Compulsory reservation on Bus 82122 included.
+- **Notes**: Load ticket via DB Navigator app or print PDF. Bring ID document.
 
 ### Leg 4: Frankfurt → Breda via Venlo ✅ BOOKED
 - **Route**: Frankfurt (Main) Hbf → Venlo (booked) → Breda (NS card, free)
@@ -53,10 +59,10 @@
 | ---------------------- | --------------------- | ------------------------------------ |
 | Breda → Paris          | ~~€50-80~~ **€88.40** | ~~€100-160~~ **€176.80 BOOKED**      |
 | Paris → Luxembourg     | ~~€15-35~~ **€54.00** | ~~€30-70~~ **€108.00 BOOKED**        |
-| Luxembourg → Frankfurt | €25-40                | €50-80                               |
+| Luxembourg → Frankfurt | ~~€25-40~~ **€19.99** | ~~€50-80~~ **€39.98 BOOKED**         |
 | Frankfurt → Venlo      | ~~€30-55~~ **€53.99** | ~~€60-110~~ **€107.98 BOOKED**       |
 | Venlo → Breda          | **€0 (NS card)**      | **€0 (NS card)**                     |
-| **Total Transport**    | **€120-210**          | **€240-420** (€392.78 booked so far) |
+| **Total Transport**    | **€120-210**          | **€240-420** (€432.76 booked so far) |
 
 ---
 
@@ -369,12 +375,12 @@ Luxembourg has a solid Vietnamese food scene:
 - **MuseumsuferTicket**: €21 for 2-day access to all 39 museums (excellent value if visiting 2+ museums)
 
 ### Day 6 (Thu Jun 11): Luxembourg → Frankfurt + Evening Exploring
-*Train from Luxembourg ~morning/midday, arrive Frankfurt Hbf ~afternoon*
+*Bus+TGV from Luxembourg, arrive Frankfurt Hbf 13:00*
 
 | Time        | Activity                            | Details                                                                                                                                                                                                                                    |
 | ----------- | ----------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| ~09:30      | Depart Luxembourg                   | Train to Frankfurt Hbf (~3h41m-4h, 1 transfer at Trier or Koblenz)                                                                                                                                                                         |
-| ~13:30      | Arrive Frankfurt Hbf                | Walk or tram to hotel. Recommend staying near Römerberg or Sachsenhausen.                                                                                                                                                                  |
+| 09:15       | Depart Luxembourg (Bus stop 101)    | Bus 82122 to Saarbrücken Hbf (1h20m), then TGV 9551 to Frankfurt(Main)Hbf (2h02m). **BOOKED** — DB order 582684496693.                                                                                                                     |
+| 13:00       | Arrive Frankfurt(Main)Hbf           | Walk or tram to hotel. Recommend staying near Römerberg or Sachsenhausen.                                                                                                                                                                  |
 | 14:00-14:30 | Check in hotel                      | Mid-range hotel in Altstadt or Sachsenhausen (~€100-160/night)                                                                                                                                                                             |
 | 14:30-15:00 | Lunch                               | **Kleinmarkthalle** (Hasengasse 5-7) — indoor food market. Try Frankfurter Würstchen, local cheeses, fresh bread. Budget ~€8-12/pp.                                                                                                        |
 | 15:30-17:00 | Römerberg & Old Town                | Explore Frankfurt's historic center: Römer city hall (exterior), Justice Fountain, half-timbered Ostzeile houses, Paulskirche (cradle of German democracy, free).                                                                          |
@@ -553,18 +559,18 @@ This section consolidates the entire 9-day trip into one unified view. For full 
 | 20:30-21:30 | Sunset from Chemin de la Corniche                  | Luxembourg Old Town     |
 
 ### Day 6 — Thu Jun 11: Luxembourg → Frankfurt (Travel + Römerberg & Apple Wine)
-| Time        | Activity                                               | Location                |
-| ----------- | ------------------------------------------------------ | ----------------------- |
-| 08:00-09:00 | Breakfast, pack, check out                             | Luxembourg              |
-| ~09:30      | Depart Luxembourg (train, 1 transfer at Trier/Koblenz) | Luxembourg → Frankfurt  |
-| ~13:30      | Arrive Frankfurt Hbf                                   | Frankfurt               |
-| 14:00-14:30 | Check in hotel (Altstadt or Sachsenhausen)             | Frankfurt               |
-| 14:30-15:00 | Lunch at Kleinmarkthalle (indoor food market)          | Frankfurt Altstadt      |
-| 15:30-17:00 | Römerberg & Old Town (Römer, Paulskirche)              | Frankfurt Altstadt      |
-| 17:00-17:30 | Eiserner Steg bridge (skyline views)                   | Frankfurt Altstadt      |
-| 17:30-18:30 | Main Riverfront walk (south bank)                      | Frankfurt Sachsenhausen |
-| 19:00-21:00 | Apple wine evening at Zum Gemalten Haus                | Frankfurt Sachsenhausen |
-| 21:00-21:30 | Evening walk in Sachsenhausen                          | Frankfurt Sachsenhausen |
+| Time        | Activity                                             | Location                |
+| ----------- | ---------------------------------------------------- | ----------------------- |
+| 08:00-09:00 | Breakfast, pack, check out                           | Luxembourg              |
+| 09:15       | Depart Luxembourg (Bus 82122 → TGV 9551, 1 transfer) | Luxembourg → Frankfurt  |
+| 13:00       | Arrive Frankfurt(Main)Hbf                            | Frankfurt               |
+| 14:00-14:30 | Check in hotel (Altstadt or Sachsenhausen)           | Frankfurt               |
+| 14:30-15:00 | Lunch at Kleinmarkthalle (indoor food market)        | Frankfurt Altstadt      |
+| 15:30-17:00 | Römerberg & Old Town (Römer, Paulskirche)            | Frankfurt Altstadt      |
+| 17:00-17:30 | Eiserner Steg bridge (skyline views)                 | Frankfurt Altstadt      |
+| 17:30-18:30 | Main Riverfront walk (south bank)                    | Frankfurt Sachsenhausen |
+| 19:00-21:00 | Apple wine evening at Zum Gemalten Haus              | Frankfurt Sachsenhausen |
+| 21:00-21:30 | Evening walk in Sachsenhausen                        | Frankfurt Sachsenhausen |
 
 ### Day 7 — Fri Jun 12: Frankfurt (Museums, Culture & Riverside)
 | Time        | Activity                                        | Location                |
@@ -629,26 +635,26 @@ This section consolidates the entire 9-day trip into one unified view. For full 
 
 ### Cost by Category (2 persons)
 
-| Category                     | Low Estimate | High Estimate | Notes                                                                                                               |
-| ---------------------------- | ------------ | ------------- | ------------------------------------------------------------------------------------------------------------------- |
-| **Inter-city Transport**     | €240         | €420          | 4 train legs (€392.78 booked: Eurostar €176.80 + TGV €108 + Frankfurt→Venlo €107.98; Venlo→Breda free with NS card) |
-| **Accommodation (8 nights)** | €890         | €1,270        | Le Cercle Tour Eiffel (Paris) + mid-range (Lux, Frankfurt)                                                          |
-| — Paris (3 nights)           | €330         | €390          | Hôtel Le Cercle Tour Eiffel, ~€110-130/night                                                                        |
-| — Luxembourg (2 nights)      | €260         | €400          | City centre, 3-star                                                                                                 |
-| — Frankfurt (3 nights)       | €300         | €480          | Altstadt or Sachsenhausen                                                                                           |
-| **Attractions & Museums**    | €360         | €415          | All ticketed sights across 3 cities                                                                                 |
-| — Paris                      | €219         | €235          | Eiffel Tower (2nd fl + champagne), guided tour (Louvre+Montmartre), Arc                                             |
-| — Luxembourg                 | €30          | €45           | Casemates du Bock, MUDAM                                                                                            |
-| — Frankfurt                  | €130         | €150          | Städel, Senckenberg, Palmengarten, Main Tower, Goethe House                                                         |
-| **Food & Drinks**            | €590         | €820          | All meals, breakfasts, snacks, drinks                                                                               |
-| — Paris (3 days)             | €230         | €300          | 6 main meals + breakfasts                                                                                           |
-| — Luxembourg (2 days)        | €130         | €180          | 4 main meals + breakfasts                                                                                           |
-| — Frankfurt (3.5 days)       | €230         | €340          | 7 main meals + breakfasts + market snacks                                                                           |
-| **Local Transport**          | €90          | €120          | Metro/bus/tram within cities                                                                                        |
-| — Paris                      | €60          | €80           | Uber rides (no metro) — hotel walkable to Eiffel Tower                                                              |
-| — Luxembourg                 | €0           | €0            | Free public transport!                                                                                              |
-| — Frankfurt                  | €30          | €40           | Frankfurt Card 2-day + day ticket                                                                                   |
-| **Miscellaneous**            | €50          | €100          | Souvenirs, tips, SIM data, unexpected costs                                                                         |
+| Category                     | Low Estimate | High Estimate | Notes                                                                                                                                      |
+| ---------------------------- | ------------ | ------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| **Inter-city Transport**     | €240         | €420          | 4 train legs (€432.76 booked: Eurostar €176.80 + TGV €108 + Lux→Frankfurt €39.98 + Frankfurt→Venlo €107.98; Venlo→Breda free with NS card) |
+| **Accommodation (8 nights)** | €890         | €1,270        | Le Cercle Tour Eiffel (Paris) + mid-range (Lux, Frankfurt)                                                                                 |
+| — Paris (3 nights)           | €330         | €390          | Hôtel Le Cercle Tour Eiffel, ~€110-130/night                                                                                               |
+| — Luxembourg (2 nights)      | €260         | €400          | City centre, 3-star                                                                                                                        |
+| — Frankfurt (3 nights)       | €300         | €480          | Altstadt or Sachsenhausen                                                                                                                  |
+| **Attractions & Museums**    | €360         | €415          | All ticketed sights across 3 cities                                                                                                        |
+| — Paris                      | €219         | €235          | Eiffel Tower (2nd fl + champagne), guided tour (Louvre+Montmartre), Arc                                                                    |
+| — Luxembourg                 | €30          | €45           | Casemates du Bock, MUDAM                                                                                                                   |
+| — Frankfurt                  | €130         | €150          | Städel, Senckenberg, Palmengarten, Main Tower, Goethe House                                                                                |
+| **Food & Drinks**            | €590         | €820          | All meals, breakfasts, snacks, drinks                                                                                                      |
+| — Paris (3 days)             | €230         | €300          | 6 main meals + breakfasts                                                                                                                  |
+| — Luxembourg (2 days)        | €130         | €180          | 4 main meals + breakfasts                                                                                                                  |
+| — Frankfurt (3.5 days)       | €230         | €340          | 7 main meals + breakfasts + market snacks                                                                                                  |
+| **Local Transport**          | €90          | €120          | Metro/bus/tram within cities                                                                                                               |
+| — Paris                      | €60          | €80           | Uber rides (no metro) — hotel walkable to Eiffel Tower                                                                                     |
+| — Luxembourg                 | €0           | €0            | Free public transport!                                                                                                                     |
+| — Frankfurt                  | €30          | €40           | Frankfurt Card 2-day + day ticket                                                                                                          |
+| **Miscellaneous**            | €50          | €100          | Souvenirs, tips, SIM data, unexpected costs                                                                                                |
 
 ### Grand Total
 
@@ -768,7 +774,7 @@ Eiffel Tower 2nd floor + champagne tickets purchased (2 adults, €89 total). No
 | ✅ **DONE**       | Book Eurostar Breda→Paris (via Rotterdam) | Best fares disappear 2+ months out        | **BOOKED** — 08:42 Breda → 11:35 Paris, 2 adults, €176.80. NS Int'l DNR: GTRTJBC                             |
 | ✅ **DONE**       | Book Paris guided tour                    | ~~June Sundays sell out fast~~ **BOOKED** | **BOOKED** — TheTourGuy.com, Sun Jun 7, 8:45 AM, 2 adults, $363.56 (~€336). Order #1094999                   |
 | ✅ **DONE**       | Book TGV Paris→Luxembourg                 | ~~SNCF advance fares~~ **BOOKED**         | **BOOKED** — TGV INOUI 2815, 10:40→12:51, 2 adults, €108. SNCF Ref: UQKH22                                   |
-| 🔴 **NOW**        | Book Frankfurt→Breda ICE return           | DB advance fares                          | Book this weekend — mid-April deadline is now                                                                |
+| ✅ **DONE**       | Book Luxembourg→Frankfurt                 | ~~DB advance fares~~ **BOOKED**           | **BOOKED** — Bus+TGV, 09:15→13:00, 2 adults, €39.98. DB order 582684496693                                   |
 | 🟡 **This month** | Book hotels (all 3 cities)                | June is peak season                       | **Paris: Hôtel Le Cercle Tour Eiffel SELECTED** — book on booking.com. Lux + Frankfurt: book by end of April |
 | 🟡 **This month** | Buy travel insurance                      | Before booking non-refundable items       | Compare policies by end of April                                                                             |
 | 🟢 **May**        | Book Arc de Triomphe rooftop tickets      | 2-4 weeks ahead                           | Book ~mid-May                                                                                                |
