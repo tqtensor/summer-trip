@@ -1,0 +1,62 @@
+BOOKING QUERIES — April 12, 2026
+=================================
+Trip: Breda → Paris → Luxembourg → Frankfurt → Breda
+Dates: June 6–14, 2026 | 2 adults
+
+Run each query in Perplexity (perplexity.ai) to find current prices and direct booking links.
+
+
+✅ 1. EIFFEL TOWER TIMED TICKETS — BOOKED (Apr 12, 2026)
+---------------------------------------------------------
+BOOKED: 2nd floor + champagne (Brut Grand Réserve), elevator access, no time limit.
+2 adults × €44.50 = €89.00 total. Booked at ticket.toureiffel.paris/en.
+Note: Chose 2nd floor over summit — traveler prefers not to go to the top (height anxiety).
+
+
+✅ 2. EUROSTAR BREDA → PARIS (via Antwerp) — BOOKED (Apr 12, 2026)
+-------------------------------------------------------------------
+BOOKED: Breda 08:42 → Paris Gare du Nord 11:35 (EuroCity → Eurostar via Antwerp, 1 transfer).
+2 adults × €88.40 = €176.80 total. Mid-flex fare, 2nd class.
+NS International — DNR: GTRTJBC. Passengers: Quoc Thai Tang + Thuy Dung Ngo.
+Note: Load e-ticket into NS International app or print before departure.
+
+
+🔴 3. PARIS GUIDED TOUR (Viator, max 6 people)
+------------------------------------------------
+Best small-group guided day tour in Paris for Sunday June 7, 2026, 2 adults, with hotel pickup in the 7th arrondissement. Must include: skip-the-line Louvre entry with guide, Montmartre and Sacré-Cœur walking tour, and Seine river cruise. Maximum 6-8 people group size. Search Viator and GetYourGuide. What are the top-rated options, prices per person, and availability for June 2026 Sundays?
+
+
+🔴 4. TGV PARIS → LUXEMBOURG
+-----------------------------
+Cheapest TGV INOUI tickets from Paris Gare de l'Est to Luxembourg for Tuesday June 9, 2026, departing late morning around 11:00-12:00. 2 adults. Search on sncf-connect.com and trainline.com. What are the current advance fare prices? Any promo codes or discount cards (Carte Avantage) worth buying for a one-time trip?
+
+
+🔴 5. ICE FRANKFURT → BREDA (return leg)
+-----------------------------------------
+Cheapest ICE train tickets from Frankfurt Hauptbahnhof to Breda via Rotterdam Centraal for Sunday June 14, 2026, departing around 12:00-13:00. 2 adults. Must arrive Breda before 20:00. Search on bahn.de, nsinternational.com, and trainline.com. What are the current advance fare (Sparpreis/Supersparpreis) prices? Is a BahnCard 25 worth it for a single trip?
+
+
+🟡 6. HOTELS — PARIS (3 nights: Jun 6–9)
+-----------------------------------------
+Best mid-range hotels in Paris 7th arrondissement for 2 adults, 3 nights June 6-9 2026. Budget €130-180 per night. Must be near Eiffel Tower area, safe neighborhood, good reviews. Search booking.com and hotels.com. What are the top-rated options with free cancellation? Any deals for early booking?
+
+
+🟡 7. HOTELS — LUXEMBOURG CITY (2 nights: Jun 9–11)
+----------------------------------------------------
+Best mid-range hotels in Luxembourg City centre or Gare area for 2 adults, 2 nights June 9-11 2026. Budget €130-200 per night. Walking distance to old town. Search booking.com and hotels.com. What are the top-rated options with free cancellation?
+
+
+🟡 8. HOTELS — FRANKFURT (3 nights: Jun 11–14)
+-----------------------------------------------
+Best mid-range hotels in Frankfurt Altstadt or Sachsenhausen for 2 adults, 3 nights June 11-14 2026. Budget €100-160 per night. Walking distance to Römerberg and Main riverfront. Search booking.com and hotels.com. What are the top-rated options with free cancellation?
+
+
+🟡 9. TRAVEL INSURANCE
+-----------------------
+Best travel insurance for 2 Dutch residents traveling within EU (France, Luxembourg, Germany) for 9 days in June 2026. Must cover: trip cancellation, medical emergencies, theft/loss of electronics (MacBook worth ~€2000). Compare policies on independer.nl, poliswijzer.nl, or anwb.nl. What are the top options and prices?
+
+
+🟢 10. ARC DE TRIOMPHE (book in May)
+-------------------------------------
+[Not urgent — revisit mid-May]
+Book Arc de Triomphe rooftop tickets for Monday June 8, 2026, afternoon. 2 adults. Official site: paris-arc-de-triomphe.fr. Price ~€13-16 per person.

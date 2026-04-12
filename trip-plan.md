@@ -11,12 +11,13 @@
 ## 1. Transport: Train Routes & Schedules
 
 ### Leg 1: Breda → Paris (Saturday June 6)
-- **Route**: Breda → Rotterdam Centraal (IC, ~30min) → Paris Gare du Nord (Eurostar, ~2h40m)
-- **Total travel time**: ~3h00m – 3h30m
-- **Recommended departure**: ~09:00 from Breda → arrive Paris ~12:30
-- **Price estimate**: €50-80 per person (booked in advance)
-- **Booking**: NSInternational.com or Eurostar.com
-- **Notes**: No direct Eurostar from Breda; must connect via Rotterdam. Book 3-6 months ahead for best fares.
+- **Route**: Breda → Antwerp (EuroCity) → Paris Gare du Nord (Eurostar)
+- **Total travel time**: 2h 53m
+- **Booked departure**: 08:42 from Breda → arrive Paris Gare du Nord 11:35
+- **Price**: €88.40 per person (€176.80 total for 2 adults) — Mid-flex fare, 2nd class
+- **Booking**: NS International — DNR: **GTRTJBC**
+- **Passengers**: Quoc Thai Tang + Thuy Dung Ngo
+- **Notes**: EuroCity → Eurostar connection (1 transfer). Load e-ticket into NS International app or print before departure. Metro/RER in Paris not included.
 
 ### Leg 2: Paris → Luxembourg City
 - **Route**: Paris Gare de l'Est → Luxembourg (direct TGV INOUI)
@@ -43,13 +44,13 @@
 - **Booking**: NSInternational.com or DB Navigator
 
 ### Transport Cost Summary (2 persons)
-| Leg                    | Per Person   | Total (2 pax) |
-| ---------------------- | ------------ | ------------- |
-| Breda → Paris          | €50-80       | €100-160      |
-| Paris → Luxembourg     | €15-35       | €30-70        |
-| Luxembourg → Frankfurt | €25-40       | €50-80        |
-| Frankfurt → Breda      | €30-55       | €60-110       |
-| **Total Transport**    | **€120-210** | **€240-420**  |
+| Leg                    | Per Person            | Total (2 pax)                   |
+| ---------------------- | --------------------- | ------------------------------- |
+| Breda → Paris          | ~~€50-80~~ **€88.40** | ~~€100-160~~ **€176.80 BOOKED** |
+| Paris → Luxembourg     | €15-35                | €30-70                          |
+| Luxembourg → Frankfurt | €25-40                | €50-80                          |
+| Frankfurt → Breda      | €30-55                | €60-110                         |
+| **Total Transport**    | **€120-210**          | **€240-420**                    |
 
 ---
 
@@ -130,19 +131,21 @@ The standard recommendation is 4 nights Paris. We chose 3-2-3 because:
 - Walking is still the best way to explore within neighborhoods (Le Marais, Montmartre, etc.)
 
 ### Day 1 (Sat Jun 6): Arrival + Eiffel Tower & Seine
-*Arrive Paris Gare du Nord ~12:30*
+*Depart Breda 08:42, arrive Paris Gare du Nord 11:35 (NS International, DNR: GTRTJBC)*
 
-| Time        | Activity          | Details                                                                                                                                                                                        |
-| ----------- | ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 12:30-13:30 | Arrive & check in | Hotel in 7th arr. (safe, near Eiffel Tower). Drop bags. *Note: early room access not guaranteed at 12:30 — hotel may only store bags until standard check-in (14:00-15:00). Plan accordingly.* |
-| 13:30-14:30 | Lunch             | **Chez Gladines** (Basque cuisine, budget ~€12-15/pp) or grab crepes near Rue Cler                                                                                                             |
-| 15:00-17:00 | Eiffel Tower      | Pre-booked timed tickets. Lift to summit €36.70/pp. Book at tour-eiffel.fr                                                                                                                     |
-| 17:00-17:30 | Champs de Mars    | Stroll the gardens below the tower, photos                                                                                                                                                     |
-| 17:30-18:30 | Walk to Trocadero | Cross Pont d'Iena for the iconic Eiffel Tower photo from Esplanade du Trocadero (free)                                                                                                         |
-| 19:00-20:30 | Dinner            | **Le Recamier** (7th arr.) — famous souffles, mid-range ~€25-35/pp                                                                                                                             |
-| 20:30-22:00 | Seine sunset walk | Walk along Quai d'Orsay → Pont Alexandre III for sunset (~9:30 PM in June). Watch the Eiffel Tower sparkle at 11 PM if energy permits                                                          |
+| Time        | Activity          | Details                                                                                                                                                    |
+| ----------- | ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 08:42       | Depart Breda      | EuroCity → Eurostar via Antwerp (1 transfer). E-ticket in NS International app.                                                                            |
+| 11:35-12:15 | Arrive & Uber     | Arrive Paris Gare du Nord. Uber to hotel in 7th arr. (~25 min)                                                                                             |
+| 12:15-13:00 | Check in & settle | Hotel in 7th arr. (safe, near Eiffel Tower). Drop bags, freshen up.                                                                                        |
+| 13:00-14:00 | Lunch             | **Chez Gladines** (Basque cuisine, budget ~€12-15/pp) or grab crepes near Rue Cler                                                                         |
+| 15:00-17:00 | Eiffel Tower      | Pre-booked 2nd floor tickets with champagne (Brut Grand Réserve). €44.50/pp. No time limit. Elevator access, no summit. Booked via ticket.toureiffel.paris |
+| 17:00-17:30 | Champs de Mars    | Stroll the gardens below the tower, photos                                                                                                                 |
+| 17:30-18:30 | Walk to Trocadero | Cross Pont d'Iena for the iconic Eiffel Tower photo from Esplanade du Trocadero (free)                                                                     |
+| 19:00-20:30 | Dinner            | **Le Recamier** (7th arr.) — famous souffles, mid-range ~€25-35/pp                                                                                         |
+| 20:30-22:00 | Seine sunset walk | Walk along Quai d'Orsay → Pont Alexandre III for sunset (~9:30 PM in June). Watch the Eiffel Tower sparkle at 11 PM if energy permits                      |
 
-**Day 1 costs (2 pax):** Eiffel Tower ~€74, meals ~€80-100, metro ~€0 (walking day) = **~€154-174**
+**Day 1 costs (2 pax):** Eiffel Tower ~€89 (2nd floor + champagne), meals ~€80-100, metro ~€0 (walking day) = **~€169-189**
 
 ### Day 2 (Sun Jun 7): Guided Tour — Louvre, Montmartre & Seine Cruise
 *Full day small-group guided tour (max 6 people) with hotel pickup*
@@ -225,14 +228,14 @@ Paris has one of the best Vietnamese food scenes outside Vietnam, centered in th
 
 ### Paris Cost Estimate (2 persons, 3 days)
 
-| Category                                                             | Estimated Cost   |
-| -------------------------------------------------------------------- | ---------------- |
-| Accommodation (3 nights, mid-range hotel 7th arr.)                   | €400-550         |
-| Guided tour Day 2 (Louvre, Montmartre, Seine cruise — 2 pax)         | €300-400         |
-| Attractions booked separately (Eiffel Tower summit, Arc de Triomphe) | €100-120         |
-| Food (6 meals out + breakfasts)                                      | €200-260         |
-| Uber rides (Day 2 evening + Day 3 all day)                           | €75-85           |
-| **Paris Total (2 pax)**                                              | **€1,075-1,415** |
+| Category                                                                            | Estimated Cost   |
+| ----------------------------------------------------------------------------------- | ---------------- |
+| Accommodation (3 nights, mid-range hotel 7th arr.)                                  | €400-550         |
+| Guided tour Day 2 (Louvre, Montmartre, Seine cruise — 2 pax)                        | €300-400         |
+| Attractions booked separately (Eiffel Tower 2nd floor + champagne, Arc de Triomphe) | €119-135         |
+| Food (6 meals out + breakfasts)                                                     | €200-260         |
+| Uber rides (Day 2 evening + Day 3 all day)                                          | €75-85           |
+| **Paris Total (2 pax)**                                                             | **€1,094-1,430** |
 
 *Note: The Day 2 guided tour replaces separate Louvre tickets (€44), Orangerie (€30), Sacré-Cœur dome (€12), Seine cruise (~€40), and metro pass (€60-80). Net cost increase vs. self-guided: ~€185-265 for 2 pax, in exchange for secured transport and guided experience.*
 
@@ -450,16 +453,17 @@ Frankfurt has a solid Vietnamese scene:
 This section consolidates the entire 9-day trip into one unified view. For full details on each activity, see the city-specific sections above.
 
 ### Day 1 — Sat Jun 6: Breda → Paris (Arrival + Eiffel Tower)
-| Time        | Activity                                              | Location                  |
-| ----------- | ----------------------------------------------------- | ------------------------- |
-| 09:00       | Depart Breda (IC → Eurostar via Rotterdam)            | Breda → Rotterdam → Paris |
-| 12:30       | Arrive Paris Gare du Nord                             | Paris                     |
-| 12:30-13:30 | Check in hotel (7th arr.)                             | Paris                     |
-| 13:30-14:30 | Lunch at Chez Gladines                                | Paris 13th/7th            |
-| 15:00-17:00 | Eiffel Tower (pre-booked timed tickets)               | Paris 7th                 |
-| 17:00-18:30 | Champs de Mars → Trocadero (iconic photo spot)        | Paris 7th/16th            |
-| 19:00-20:30 | Dinner at Le Recamier                                 | Paris 7th                 |
-| 20:30-22:00 | Seine sunset walk (Quai d'Orsay → Pont Alexandre III) | Paris 7th                 |
+| Time        | Activity                                              | Location                |
+| ----------- | ----------------------------------------------------- | ----------------------- |
+| 08:42       | Depart Breda (EuroCity → Eurostar, DNR: GTRTJBC)      | Breda → Antwerp → Paris |
+| 11:35       | Arrive Paris Gare du Nord                             | Paris                   |
+| 11:35-12:15 | Uber to hotel (7th arr.)                              | Paris                   |
+| 12:15-13:00 | Check in hotel, settle in                             | Paris 7th               |
+| 13:00-14:00 | Lunch at Chez Gladines                                | Paris 7th               |
+| 15:00-17:00 | Eiffel Tower (pre-booked timed tickets)               | Paris 7th               |
+| 17:00-18:30 | Champs de Mars → Trocadero (iconic photo spot)        | Paris 7th/16th          |
+| 19:00-20:30 | Dinner at Le Recamier                                 | Paris 7th               |
+| 20:30-22:00 | Seine sunset walk (Quai d'Orsay → Pont Alexandre III) | Paris 7th               |
 
 ### Day 2 — Sun Jun 7: Paris (**Guided Tour** — Louvre, Montmartre & Seine Cruise)
 | Time        | Activity                                                     | Location      |
@@ -583,39 +587,39 @@ This section consolidates the entire 9-day trip into one unified view. For full 
 
 ### Key Booking Deadlines
 
-| What                                 | When to Book                            | Where                              |
-| ------------------------------------ | --------------------------------------- | ---------------------------------- |
-| Eurostar (Breda→Paris via Rotterdam) | 3-6 months ahead (by Dec 2025-Mar 2026) | eurostar.com / nsinternational.com |
-| TGV Paris→Luxembourg                 | 2-3 months ahead                        | sncf-connect.com                   |
-| Eiffel Tower timed tickets           | 60 days ahead (~Apr 7, 2026)            | tour-eiffel.fr                     |
-| Louvre timed tickets                 | 2-4 weeks ahead (~mid-May)              | louvre.fr                          |
-| Frankfurt ICE return                 | 1-3 months ahead                        | bahn.de / nsinternational.com      |
-| Hotels (all 3 cities)                | 2-4 months ahead for best rates         | booking.com / hotels.com           |
+| What                                     | When to Book                    | Where                          |
+| ---------------------------------------- | ------------------------------- | ------------------------------ |
+| ~~Eurostar (Breda→Paris via Rotterdam)~~ | ~~3-6 months ahead~~ **BOOKED** | NS International, DNR: GTRTJBC |
+| TGV Paris→Luxembourg                     | 2-3 months ahead                | sncf-connect.com               |
+| ~~Eiffel Tower timed tickets~~           | ~~60 days ahead~~ **BOOKED**    | ticket.toureiffel.paris        |
+| Louvre timed tickets                     | 2-4 weeks ahead (~mid-May)      | louvre.fr                      |
+| Frankfurt ICE return                     | 1-3 months ahead                | bahn.de / nsinternational.com  |
+| Hotels (all 3 cities)                    | 2-4 months ahead for best rates | booking.com / hotels.com       |
 
 ## 8. Total Cost Estimate
 
 ### Cost by Category (2 persons)
 
-| Category                     | Low Estimate | High Estimate | Notes                                                       |
-| ---------------------------- | ------------ | ------------- | ----------------------------------------------------------- |
-| **Inter-city Transport**     | €240         | €420          | 4 train legs (see Section 1)                                |
-| **Accommodation (8 nights)** | €950         | €1,480        | Mid-range hotels, early booking                             |
-| — Paris (3 nights)           | €390         | €600          | 7th arr. / budget-mid, book early for June                  |
-| — Luxembourg (2 nights)      | €260         | €400          | City centre, 3-star                                         |
-| — Frankfurt (3 nights)       | €300         | €480          | Altstadt or Sachsenhausen                                   |
-| **Attractions & Museums**    | €360         | €415          | All ticketed sights across 3 cities                         |
-| — Paris                      | €200         | €220          | Eiffel Tower, Louvre, Orangerie, Arc, Sacre-Coeur dome      |
-| — Luxembourg                 | €30          | €45           | Casemates du Bock, MUDAM                                    |
-| — Frankfurt                  | €130         | €150          | Städel, Senckenberg, Palmengarten, Main Tower, Goethe House |
-| **Food & Drinks**            | €590         | €820          | All meals, breakfasts, snacks, drinks                       |
-| — Paris (3 days)             | €230         | €300          | 6 main meals + breakfasts                                   |
-| — Luxembourg (2 days)        | €130         | €180          | 4 main meals + breakfasts                                   |
-| — Frankfurt (3.5 days)       | €230         | €340          | 7 main meals + breakfasts + market snacks                   |
-| **Local Transport**          | €90          | €120          | Metro/bus/tram within cities                                |
-| — Paris                      | €60          | €80           | Paris Visite 3-day pass or tickets                          |
-| — Luxembourg                 | €0           | €0            | Free public transport!                                      |
-| — Frankfurt                  | €30          | €40           | Frankfurt Card 2-day + day ticket                           |
-| **Miscellaneous**            | €50          | €100          | Souvenirs, tips, SIM data, unexpected costs                 |
+| Category                     | Low Estimate | High Estimate | Notes                                                                       |
+| ---------------------------- | ------------ | ------------- | --------------------------------------------------------------------------- |
+| **Inter-city Transport**     | €240         | €420          | 4 train legs (see Section 1)                                                |
+| **Accommodation (8 nights)** | €950         | €1,480        | Mid-range hotels, early booking                                             |
+| — Paris (3 nights)           | €390         | €600          | 7th arr. / budget-mid, book early for June                                  |
+| — Luxembourg (2 nights)      | €260         | €400          | City centre, 3-star                                                         |
+| — Frankfurt (3 nights)       | €300         | €480          | Altstadt or Sachsenhausen                                                   |
+| **Attractions & Museums**    | €360         | €415          | All ticketed sights across 3 cities                                         |
+| — Paris                      | €219         | €235          | Eiffel Tower (2nd fl + champagne), Louvre, Orangerie, Arc, Sacre-Coeur dome |
+| — Luxembourg                 | €30          | €45           | Casemates du Bock, MUDAM                                                    |
+| — Frankfurt                  | €130         | €150          | Städel, Senckenberg, Palmengarten, Main Tower, Goethe House                 |
+| **Food & Drinks**            | €590         | €820          | All meals, breakfasts, snacks, drinks                                       |
+| — Paris (3 days)             | €230         | €300          | 6 main meals + breakfasts                                                   |
+| — Luxembourg (2 days)        | €130         | €180          | 4 main meals + breakfasts                                                   |
+| — Frankfurt (3.5 days)       | €230         | €340          | 7 main meals + breakfasts + market snacks                                   |
+| **Local Transport**          | €90          | €120          | Metro/bus/tram within cities                                                |
+| — Paris                      | €60          | €80           | Paris Visite 3-day pass or tickets                                          |
+| — Luxembourg                 | €0           | €0            | Free public transport!                                                      |
+| — Frankfurt                  | €30          | €40           | Frankfurt Card 2-day + day ticket                                           |
+| **Miscellaneous**            | €50          | €100          | Souvenirs, tips, SIM data, unexpected costs                                 |
 
 ### Grand Total
 
@@ -639,11 +643,11 @@ This section consolidates the entire 9-day trip into one unified view. For full 
 4. **Luxembourg transport is free** — All buses, trams, and trains within the country cost nothing
 5. **Eat lunch at markets** — Kleinmarkthalle (Frankfurt), boulangeries (Paris) offer quality food at lower prices
 6. **Bouillon restaurants in Paris** — Le Bouillon Chartier and Bouillon Racine serve full meals for €15-20/pp
-7. **Skip the Eiffel Tower summit lift** — Climbing stairs to 2nd floor is €11.80/pp vs €36.70 for summit lift
+7. ~~Skip the Eiffel Tower summit lift~~ — **Already booked 2nd floor + champagne (€44.50/pp)**
 
 ### Easiest Savings Levers (if you want more cushion)
 If the budget feels tight, these are the lowest-pain trade-downs — you won't miss much:
-1. **Eiffel Tower 2nd floor instead of summit** — saves ~€50 for 2 pax, views are still excellent
+1. ~~Eiffel Tower 2nd floor instead of summit~~ — **Already booked 2nd floor + champagne**
 2. **Drop one Frankfurt museum** — skip Palmengarten (saves ~€14) or Senckenberg (saves ~€24) and spend the time at a riverside café instead
 3. **Swap 1-2 sit-down dinners for market/street meals** — Kleinmarkthalle or boulangerie meals save €20-30 per swap with no loss in quality
 4. **Skip MUDAM in Luxembourg** — saves ~€14 and frees up time for more friend/café time
@@ -722,24 +726,22 @@ On transfer days (Day 4: Paris → Luxembourg, Day 6: Luxembourg → Frankfurt),
 - All legs have multiple daily services — next train is usually within 1-2 hours
 - **Critical leg**: Frankfurt → Breda on Sunday Jun 14. Book the ~12:00 departure for a 2-hour buffer before the 20:00 deadline. If delayed, alternative route via Köln (ICE to Köln → IC to Breda, ~5h total)
 
-### If Eiffel Tower Tickets Sell Out
-- Visit Champs de Mars park for ground-level views (free)
-- Go to **Montparnasse Tower** observation deck instead (€20/pp, 56th floor, less crowded, includes Eiffel Tower in the view)
-- Evening: watch the Eiffel Tower sparkle from Trocadéro (every hour on the hour after dark)
+### ~~If Eiffel Tower Tickets Sell Out~~ — BOOKED
+Eiffel Tower 2nd floor + champagne tickets purchased (2 adults, €89 total). No time limit, elevator access. Backup no longer needed.
 
 ## 11. URGENT: Booking Action Items
 
 > **Today is April 12, 2026. Several booking windows are now critical — 55 days until departure!**
 
-| Priority         | Action                                    | Deadline                                  | Status                                                                               |
-| ---------------- | ----------------------------------------- | ----------------------------------------- | ------------------------------------------------------------------------------------ |
-| 🔴 **OVERDUE**    | Book Eiffel Tower timed tickets           | Opened ~Apr 7 (60 days ahead)             | Should already be available — book TODAY. If sold out, use Montparnasse Tower backup |
-| 🔴 **NOW**        | Book Eurostar Breda→Paris (via Rotterdam) | Best fares disappear 2+ months out        | Overdue — book this weekend                                                          |
-| 🔴 **NOW**        | Book Paris guided tour (Viator, max 6)    | June Sundays sell out fast (6-person cap) | Book ASAP — search "Paris Day Tour Louvre Montmartre Seine Cruise max 6" on Viator   |
-| 🔴 **NOW**        | Book TGV Paris→Luxembourg                 | SNCF advance fares                        | Book this weekend — mid-April deadline is now                                        |
-| 🔴 **NOW**        | Book Frankfurt→Breda ICE return           | DB advance fares                          | Book this weekend — mid-April deadline is now                                        |
-| 🟡 **This month** | Book hotels (all 3 cities)                | June is peak season                       | Book by end of April                                                                 |
-| 🟡 **This month** | Buy travel insurance                      | Before booking non-refundable items       | Compare policies by end of April                                                     |
-| 🟢 **May**        | Book Arc de Triomphe rooftop tickets      | 2-4 weeks ahead                           | Book ~mid-May                                                                        |
+| Priority         | Action                                    | Deadline                                  | Status                                                                             |
+| ---------------- | ----------------------------------------- | ----------------------------------------- | ---------------------------------------------------------------------------------- |
+| ✅ **DONE**       | Book Eiffel Tower timed tickets           | Opened ~Apr 7 (60 days ahead)             | **BOOKED** — 2nd floor + champagne, 2 adults, €89 total. ticket.toureiffel.paris   |
+| ✅ **DONE**       | Book Eurostar Breda→Paris (via Rotterdam) | Best fares disappear 2+ months out        | **BOOKED** — 08:42 Breda → 11:35 Paris, 2 adults, €176.80. NS Int'l DNR: GTRTJBC   |
+| 🔴 **NOW**        | Book Paris guided tour (Viator, max 6)    | June Sundays sell out fast (6-person cap) | Book ASAP — search "Paris Day Tour Louvre Montmartre Seine Cruise max 6" on Viator |
+| 🔴 **NOW**        | Book TGV Paris→Luxembourg                 | SNCF advance fares                        | Book this weekend — mid-April deadline is now                                      |
+| 🔴 **NOW**        | Book Frankfurt→Breda ICE return           | DB advance fares                          | Book this weekend — mid-April deadline is now                                      |
+| 🟡 **This month** | Book hotels (all 3 cities)                | June is peak season                       | Book by end of April                                                               |
+| 🟡 **This month** | Buy travel insurance                      | Before booking non-refundable items       | Compare policies by end of April                                                   |
+| 🟢 **May**        | Book Arc de Triomphe rooftop tickets      | 2-4 weeks ahead                           | Book ~mid-May                                                                      |
 
 *Reference: [practical-info-2026.md](references/practical-info-2026.md)*
