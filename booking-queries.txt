@@ -51,9 +51,18 @@ Note: Carte Avantage Adulte not worth it — discount doesn't apply to Tuesday o
   adults-only journeys. No promo codes used. Booked on sncf-connect.com (no booking fee).
 
 
-🔴 5. ICE FRANKFURT → BREDA (return leg)
------------------------------------------
-Cheapest ICE train tickets from Frankfurt Hauptbahnhof to Breda via Rotterdam Centraal for Sunday June 14, 2026, departing around 12:00-13:00. 2 adults. Must arrive Breda before 20:00. Search on bahn.de, nsinternational.com, and trainline.com. What are the current advance fare (Sparpreis/Supersparpreis) prices? Is a BahnCard 25 worth it for a single trip?
+✅ 5. FRANKFURT → VENLO (return leg, international portion) — BOOKED (Apr 12, 2026)
+------------------------------------------------------------------------------------
+BOOKED: Frankfurt (Main) Hbf 13:08 → Venlo 15:56 (2h48).
+2 adults × €53.99 = €107.98 total. 2nd class, Non-flex fare.
+NS International — DNR: GFFQWBK. Passengers: Quoc Thai Tang + Thuy Dung Ngo.
+Confirmation sent to victortang212@gmail.com.
+Note: Only booked Frankfurt→Venlo (international portion). Venlo→Breda covered by NS card
+  (free domestic travel). Estimated Venlo→Breda travel time: ~1h15-1h30 (IC via Eindhoven).
+  Total Frankfurt→Breda arrival: ~17:15-17:30, well before 20:00 deadline.
+  Saved ~€30-70 vs. booking Frankfurt→Breda through (€139.98-€178.38 for comparable options).
+  BahnCard 25 not purchased — not worth it for a single one-way trip.
+  Load e-ticket into NS International app or print before departure.
 
 
 🟡 6. HOTELS — PARIS (3 nights: Jun 6–9) — SELECTED: Hôtel Le Cercle Tour Eiffel
