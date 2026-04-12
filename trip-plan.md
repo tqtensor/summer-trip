@@ -19,13 +19,16 @@
 - **Passengers**: Quoc Thai Tang + Thuy Dung Ngo
 - **Notes**: EuroCity → Eurostar connection (1 transfer). Load e-ticket into NS International app or print before departure. Metro/RER in Paris not included.
 
-### Leg 2: Paris → Luxembourg City
-- **Route**: Paris Gare de l'Est → Luxembourg (direct TGV INOUI)
-- **Travel time**: 2h11m – 2h13m
-- **Frequency**: 4-6 direct TGV per day
-- **Price estimate**: €15-35 per person (booked early)
-- **Booking**: SNCF Connect or Trainline
-- **Notes**: Very fast and comfortable direct service. Book early for €13-30 fares.
+### Leg 2: Paris → Luxembourg City ✅ BOOKED
+- **Route**: Paris Gare de l'Est → Luxembourg (direct TGV INOUI 2815)
+- **Departure**: 10:40 → Arrival: 12:51 (2h11, direct)
+- **Date**: Tuesday June 9, 2026
+- **Price**: ~~€15-35/pp~~ **€54.00/pp** | 2 adults × €54.00 = **€108.00 total**
+- **Booking**: SNCF Connect — Ref: **UQKH22**, Name: TANG
+- **Seats**: Voiture 17, Places 774 & 775 (duo côte-à-côte)
+- **Passengers**: Quoc Thai Tang + Thuy Dung Ngo
+- **Conditions**: Exchangeable & refundable without fees until Jun 2 (J-7). From Jun 3: €19 fee. From 30 min before departure: exchangeable once, non-refundable.
+- **Notes**: Tarif Standard Seconde. Confirmation sent to victortang212@gmail.com. Carte Avantage not applicable to this journey pattern.
 
 ### Leg 3: Luxembourg City → Frankfurt Hauptbahnhof
 - **Route**: Luxembourg → (transfer at Trier or Koblenz) → Frankfurt Hbf
@@ -44,13 +47,13 @@
 - **Booking**: NSInternational.com or DB Navigator
 
 ### Transport Cost Summary (2 persons)
-| Leg                    | Per Person            | Total (2 pax)                   |
-| ---------------------- | --------------------- | ------------------------------- |
-| Breda → Paris          | ~~€50-80~~ **€88.40** | ~~€100-160~~ **€176.80 BOOKED** |
-| Paris → Luxembourg     | €15-35                | €30-70                          |
-| Luxembourg → Frankfurt | €25-40                | €50-80                          |
-| Frankfurt → Breda      | €30-55                | €60-110                         |
-| **Total Transport**    | **€120-210**          | **€240-420**                    |
+| Leg                    | Per Person            | Total (2 pax)                        |
+| ---------------------- | --------------------- | ------------------------------------ |
+| Breda → Paris          | ~~€50-80~~ **€88.40** | ~~€100-160~~ **€176.80 BOOKED**      |
+| Paris → Luxembourg     | ~~€15-35~~ **€54.00** | ~~€30-70~~ **€108.00 BOOKED**        |
+| Luxembourg → Frankfurt | €25-40                | €50-80                               |
+| Frankfurt → Breda      | €30-55                | €60-110                              |
+| **Total Transport**    | **€120-210**          | **€240-420** (€284.80 booked so far) |
 
 ---
 
@@ -110,7 +113,7 @@ The standard recommendation is 4 nights Paris. We chose 3-2-3 because:
 | Sat Jun 6  | Day 1 | Travel → Paris         | Arrive ~12:30, Eiffel Tower afternoon (walking, no metro)          |
 | Sun Jun 7  | Day 2 | Paris                  | **Guided tour** (Louvre + Montmartre + Notre-Dame, via metro)      |
 | Mon Jun 8  | Day 3 | Paris                  | Self-guided (Le Marais, Arc, Vietnamese food — **Uber, no metro**) |
-| Tue Jun 9  | Day 4 | Paris → Luxembourg     | Morning in Paris, train ~midday, evening Luxembourg                |
+| Tue Jun 9  | Day 4 | Paris → Luxembourg     | Morning in Paris, TGV 10:40→12:51, afternoon+evening Luxembourg    |
 | Wed Jun 10 | Day 5 | Luxembourg City        | Full day exploring + friend visit                                  |
 | Thu Jun 11 | Day 6 | Luxembourg → Frankfurt | Morning Luxembourg, train to Frankfurt, evening exploring          |
 | Fri Jun 12 | Day 7 | Frankfurt              | Full day sightseeing                                               |
@@ -270,20 +273,20 @@ Paris has one of the best Vietnamese food scenes outside Vietnam, centered in th
 - Tram runs from Central Station (Gare) to Kirchberg
 - City is compact and very walkable (upper + lower town connected by elevator)
 
-### Day 4 (Tue Jun 9): Paris → Luxembourg + Evening Arrival
-*Train from Paris Gare de l'Est ~midday, arrive Luxembourg ~14:15*
+### Day 4 (Tue Jun 9): Paris → Luxembourg + Afternoon Arrival
+*TGV INOUI 2815: Paris Gare de l'Est 10:40 → Luxembourg 12:51 (Ref: UQKH22)*
 
-| Time        | Activity                       | Details                                                                                                                                                                                                                     |
-| ----------- | ------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 11:30       | Depart Paris Gare de l'Est     | TGV INOUI direct to Luxembourg (~2h13m)                                                                                                                                                                                     |
-| ~14:15      | Arrive Luxembourg Gare         | Free tram/bus or 15-min walk to city center                                                                                                                                                                                 |
-| 14:30-15:30 | Check in hotel                 | City Centre or Gare area (mid-range, ~€130-200/night)                                                                                                                                                                       |
-| 15:30-16:00 | Gromperekichelcher snack       | Potato pancakes from a street vendor at Place d'Armes                                                                                                                                                                       |
-| 16:00-17:30 | Chemin de la Corniche walk     | "Europe's Most Beautiful Balcony" — 600m rampart promenade with stunning views of Alzette Valley, Grund rooftops, and bridges. Free.                                                                                        |
-| 17:30-18:00 | Pfaffenthal Panoramic Elevator | Free glass elevator (71m) down to Pfaffenthal valley — panoramic views                                                                                                                                                      |
-| 18:00-18:45 | Grund District stroll          | Wander riverside cobblestone streets in the lower town                                                                                                                                                                      |
-| 19:00-20:30 | Dinner with friend             | Meet university friend. **Fu Lu Shou Inn** (Vietnamese/Asian, €€-€€€, 4.4/5) — pho, bo bun, spring rolls. Or local: try **Judd mat Gaardebounen** (national dish: smoked pork with broad beans) at a traditional restaurant |
-| 20:30-21:30 | Evening walk                   | Place Guillaume II & Place d'Armes lit up at night. Sunset ~21:30 in June.                                                                                                                                                  |
+| Time        | Activity                                  | Details                                                                                                                                                                                                                     |
+| ----------- | ----------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 10:40       | Depart Paris Gare de l'Est                | TGV INOUI 2815 direct to Luxembourg (2h11). Voiture 17, Places 774-775.                                                                                                                                                     |
+| 12:51       | Arrive Luxembourg Gare                    | Free tram/bus or 15-min walk to city center                                                                                                                                                                                 |
+| 13:00-14:00 | Lunch near Gare or Place d'Armes          | Arrive early enough for a proper sit-down lunch                                                                                                                                                                             |
+| 14:00-15:00 | Check in hotel + Gromperekichelcher snack | City Centre or Gare area (mid-range, ~€130-200/night). Potato pancakes from a street vendor at Place d'Armes                                                                                                                |
+| 16:00-17:30 | Chemin de la Corniche walk                | "Europe's Most Beautiful Balcony" — 600m rampart promenade with stunning views of Alzette Valley, Grund rooftops, and bridges. Free.                                                                                        |
+| 17:30-18:00 | Pfaffenthal Panoramic Elevator            | Free glass elevator (71m) down to Pfaffenthal valley — panoramic views                                                                                                                                                      |
+| 18:00-18:45 | Grund District stroll                     | Wander riverside cobblestone streets in the lower town                                                                                                                                                                      |
+| 19:00-20:30 | Dinner with friend                        | Meet university friend. **Fu Lu Shou Inn** (Vietnamese/Asian, €€-€€€, 4.4/5) — pho, bo bun, spring rolls. Or local: try **Judd mat Gaardebounen** (national dish: smoked pork with broad beans) at a traditional restaurant |
+| 20:30-21:30 | Evening walk                              | Place Guillaume II & Place d'Armes lit up at night. Sunset ~21:30 in June.                                                                                                                                                  |
 
 **Day 4 costs (2 pax):** Train from Paris ~€30-70, meals ~€50-70, hotel ~€130-200 = **~€210-340**
 
@@ -516,18 +519,19 @@ This section consolidates the entire 9-day trip into one unified view. For full 
 | 21:00-22:00 | Evening Seine stroll, Uber back to hotel **OPTIONAL**       | Paris 1st/4th    |
 
 ### Day 4 — Tue Jun 9: Paris → Luxembourg City (Travel + Evening Exploring)
-| Time        | Activity                                                                                       | Location               |
-| ----------- | ---------------------------------------------------------------------------------------------- | ---------------------- |
-| 09:00-10:00 | Pack, check out, store luggage at hotel or Gare de l'Est                                       | Paris                  |
-| 10:00-11:00 | Walk to Canal Saint-Martin (10 min from Gare de l'Est) — trendy canal, iron footbridges, cafés | Paris 10th             |
-| 11:30       | Depart Paris Gare de l'Est (TGV INOUI direct)                                                  | Paris → Luxembourg     |
-| ~14:15      | Arrive Luxembourg Gare                                                                         | Luxembourg             |
-| 14:30-15:30 | Check in hotel + Gromperekichelcher snack                                                      | Luxembourg Centre      |
-| 16:00-17:30 | Chemin de la Corniche ("Europe's Most Beautiful Balcony")                                      | Luxembourg Old Town    |
-| 17:30-18:00 | Pfaffenthal Panoramic Elevator                                                                 | Luxembourg Pfaffenthal |
-| 18:00-18:45 | Grund District stroll (lower town riverside)                                                   | Luxembourg Grund       |
-| 19:00-20:30 | Dinner with friend (Fu Lu Shou Inn or local spot)                                              | Luxembourg Centre      |
-| 20:30-21:30 | Evening walk: Place Guillaume II & Place d'Armes                                               | Luxembourg Centre      |
+| Time        | Activity                                                            | Location               |
+| ----------- | ------------------------------------------------------------------- | ---------------------- |
+| 09:00-09:45 | Pack, check out, store luggage at hotel or Gare de l'Est            | Paris                  |
+| 09:45-10:20 | Walk to Gare de l'Est (or quick Canal Saint-Martin stroll en route) | Paris 10th             |
+| 10:40       | Depart Paris Gare de l'Est (TGV INOUI 2815 direct, Ref: UQKH22)     | Paris → Luxembourg     |
+| 12:51       | Arrive Luxembourg Gare                                              | Luxembourg             |
+| 13:00-14:00 | Lunch near Gare or Place d'Armes                                    | Luxembourg Centre      |
+| 14:00-15:00 | Check in hotel + Gromperekichelcher snack                           | Luxembourg Centre      |
+| 16:00-17:30 | Chemin de la Corniche ("Europe's Most Beautiful Balcony")           | Luxembourg Old Town    |
+| 17:30-18:00 | Pfaffenthal Panoramic Elevator                                      | Luxembourg Pfaffenthal |
+| 18:00-18:45 | Grund District stroll (lower town riverside)                        | Luxembourg Grund       |
+| 19:00-20:30 | Dinner with friend (Fu Lu Shou Inn or local spot)                   | Luxembourg Centre      |
+| 20:30-21:30 | Evening walk: Place Guillaume II & Place d'Armes                    | Luxembourg Centre      |
 
 ### Day 5 — Wed Jun 10: Luxembourg City (Full Day + University Visit)
 | Time        | Activity                                           | Location                |
@@ -610,7 +614,7 @@ This section consolidates the entire 9-day trip into one unified view. For full 
 | What                                     | When to Book                    | Where                          |
 | ---------------------------------------- | ------------------------------- | ------------------------------ |
 | ~~Eurostar (Breda→Paris via Rotterdam)~~ | ~~3-6 months ahead~~ **BOOKED** | NS International, DNR: GTRTJBC |
-| TGV Paris→Luxembourg                     | 2-3 months ahead                | sncf-connect.com               |
+| ~~TGV Paris→Luxembourg~~                 | ~~2-3 months ahead~~ **BOOKED** | SNCF Connect, Ref: UQKH22      |
 | ~~Eiffel Tower timed tickets~~           | ~~60 days ahead~~ **BOOKED**    | ticket.toureiffel.paris        |
 | Louvre timed tickets                     | 2-4 weeks ahead (~mid-May)      | louvre.fr                      |
 | Frankfurt ICE return                     | 1-3 months ahead                | bahn.de / nsinternational.com  |
@@ -622,7 +626,7 @@ This section consolidates the entire 9-day trip into one unified view. For full 
 
 | Category                     | Low Estimate | High Estimate | Notes                                                                   |
 | ---------------------------- | ------------ | ------------- | ----------------------------------------------------------------------- |
-| **Inter-city Transport**     | €240         | €420          | 4 train legs (see Section 1)                                            |
+| **Inter-city Transport**     | €240         | €420          | 4 train legs (€284.80 booked: Eurostar €176.80 + TGV €108)              |
 | **Accommodation (8 nights)** | €890         | €1,270        | Le Cercle Tour Eiffel (Paris) + mid-range (Lux, Frankfurt)              |
 | — Paris (3 nights)           | €330         | €390          | Hôtel Le Cercle Tour Eiffel, ~€110-130/night                            |
 | — Luxembourg (2 nights)      | €260         | €400          | City centre, 3-star                                                     |
@@ -757,8 +761,8 @@ Eiffel Tower 2nd floor + champagne tickets purchased (2 adults, €89 total). No
 | ---------------- | ----------------------------------------- | ----------------------------------------- | ------------------------------------------------------------------------------------------------------------ |
 | ✅ **DONE**       | Book Eiffel Tower timed tickets           | Opened ~Apr 7 (60 days ahead)             | **BOOKED** — 2nd floor + champagne, 2 adults, €89 total. ticket.toureiffel.paris                             |
 | ✅ **DONE**       | Book Eurostar Breda→Paris (via Rotterdam) | Best fares disappear 2+ months out        | **BOOKED** — 08:42 Breda → 11:35 Paris, 2 adults, €176.80. NS Int'l DNR: GTRTJBC                             |
-| 🔴 **NOW**        | Book Paris guided tour (Viator, max 6)    | June Sundays sell out fast (6-person cap) | Book ASAP — search "Paris Day Tour Louvre Montmartre Seine Cruise max 6" on Viator                           |
-| 🔴 **NOW**        | Book TGV Paris→Luxembourg                 | SNCF advance fares                        | Book this weekend — mid-April deadline is now                                                                |
+| ✅ **DONE**       | Book Paris guided tour                    | ~~June Sundays sell out fast~~ **BOOKED** | **BOOKED** — TheTourGuy.com, Sun Jun 7, 8:45 AM, 2 adults, $363.56 (~€336). Order #1094999                   |
+| ✅ **DONE**       | Book TGV Paris→Luxembourg                 | ~~SNCF advance fares~~ **BOOKED**         | **BOOKED** — TGV INOUI 2815, 10:40→12:51, 2 adults, €108. SNCF Ref: UQKH22                                   |
 | 🔴 **NOW**        | Book Frankfurt→Breda ICE return           | DB advance fares                          | Book this weekend — mid-April deadline is now                                                                |
 | 🟡 **This month** | Book hotels (all 3 cities)                | June is peak season                       | **Paris: Hôtel Le Cercle Tour Eiffel SELECTED** — book on booking.com. Lux + Frankfurt: book by end of April |
 | 🟡 **This month** | Buy travel insurance                      | Before booking non-refundable items       | Compare policies by end of April                                                                             |

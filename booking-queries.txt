@@ -38,9 +38,17 @@ Note: Chose standard over semi-private ($194/pp, max 6). Final price higher than
   $145/pp — actual checkout price was $181.78/pp for June 7 date.
 
 
-🔴 4. TGV PARIS → LUXEMBOURG
------------------------------
-Cheapest TGV INOUI tickets from Paris Gare de l'Est to Luxembourg for Tuesday June 9, 2026, departing late morning around 11:00-12:00. 2 adults. Search on sncf-connect.com and trainline.com. What are the current advance fare prices? Any promo codes or discount cards (Carte Avantage) worth buying for a one-time trip?
+✅ 4. TGV PARIS → LUXEMBOURG — BOOKED (Apr 12, 2026)
+-----------------------------------------------------
+BOOKED: TGV INOUI 2815, Paris Gare de l'Est 10:40 → Luxembourg 12:51 (2h11, direct).
+2 adults × €54.00 = €108.00 total. Tarif Standard Seconde.
+SNCF Connect — Ref: UQKH22. Name: TANG. Confirmation sent to victortang212@gmail.com.
+Passengers: Quoc Thai Tang + Thuy Dung Ngo. Seats: Voiture 17, Places 774 & 775.
+Conditions: Exchangeable (with fare adjustment) and refundable without fees until Jun 2 (J-7).
+  From Jun 3 until departure: €19 exchange/refund fee. From 30 min before departure:
+  exchangeable once only, non-refundable.
+Note: Carte Avantage Adulte not worth it — discount doesn't apply to Tuesday one-way
+  adults-only journeys. No promo codes used. Booked on sncf-connect.com (no booking fee).
 
 
 🔴 5. ICE FRANKFURT → BREDA (return leg)
