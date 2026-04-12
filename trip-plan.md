@@ -123,8 +123,18 @@ The standard recommendation is 4 nights Paris. We chose 3-2-3 because:
 
 ## 4. Paris (3 Nights: Sat Jun 6 – Tue Jun 9)
 
+### Hotel: Hôtel Le Cercle Tour Eiffel
+- **Address:** 117 Avenue de la Bourdonnais, 75007 Paris (7th arr., steps from Eiffel Tower)
+- **Stars:** 3★, boutique midscale
+- **Price:** ~€110-130/night → **~€330-390 total (3 nights)**
+- **Rating:** 8.6-9.0 on Booking.com ("Wonderful / Excellent")
+- **Walk to Eiffel Tower:** 8-10 min (Champ de Mars side)
+- **Facilities:** Air-conditioning, free Wi-Fi, continental breakfast, lounge-bar, 24h front desk. Some rooms have Eiffel-view balconies.
+- **Book on:** [Booking.com](https://www.booking.com/hotel/fr/ha-tel-eber-mars.html)
+- **Why this hotel:** In the 7th arr. with the shortest walk to Eiffel Tower of any hotel in our price range. Higher rated than ibis options. Guided tour pickup confirmed easy from 75007 address.
+
 ### Getting Around Paris
-- **Day 1 (arrival):** Walking only — hotel is in 7th arr. near Eiffel Tower, all Day 1 activities are walkable
+- **Day 1 (arrival):** Walking only — hotel is in 7th arr., 8-10 min walk to Eiffel Tower, all Day 1 activities are walkable
 - **Day 2 (tour day):** Hotel pickup & drop-off included in guided tour. Uber for evening outing (~€24 for 2 rides)
 - **Day 3 (self-guided):** **Uber for all cross-city moves** — safer than metro, ~€10-15 per ride, budget ~€50-60 total for 4-5 rides
 - **Why no metro:** First-time visitors, concerned about pickpocketing on Paris metro. Uber eliminates this risk entirely.
@@ -136,8 +146,8 @@ The standard recommendation is 4 nights Paris. We chose 3-2-3 because:
 | Time        | Activity          | Details                                                                                                                                                    |
 | ----------- | ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | 08:42       | Depart Breda      | EuroCity → Eurostar via Antwerp (1 transfer). E-ticket in NS International app.                                                                            |
-| 11:35-12:15 | Arrive & Uber     | Arrive Paris Gare du Nord. Uber to hotel in 7th arr. (~25 min)                                                                                             |
-| 12:15-13:00 | Check in & settle | Hotel in 7th arr. (safe, near Eiffel Tower). Drop bags, freshen up.                                                                                        |
+| 11:35-12:15 | Arrive & Uber     | Arrive Paris Gare du Nord. Uber to Hôtel Le Cercle Tour Eiffel (~25 min)                                                                                   |
+| 12:15-13:00 | Check in & settle | Hôtel Le Cercle Tour Eiffel (117 Ave de la Bourdonnais, 7th arr.). Drop bags, freshen up.                                                                  |
 | 13:00-14:00 | Lunch             | **Chez Gladines** (Basque cuisine, budget ~€12-15/pp) or grab crepes near Rue Cler                                                                         |
 | 15:00-17:00 | Eiffel Tower      | Pre-booked 2nd floor tickets with champagne (Brut Grand Réserve). €44.50/pp. No time limit. Elevator access, no summit. Booked via ticket.toureiffel.paris |
 | 17:00-17:30 | Champs de Mars    | Stroll the gardens below the tower, photos                                                                                                                 |
@@ -145,7 +155,7 @@ The standard recommendation is 4 nights Paris. We chose 3-2-3 because:
 | 19:00-20:30 | Dinner            | **Le Recamier** (7th arr.) — famous souffles, mid-range ~€25-35/pp                                                                                         |
 | 20:30-22:00 | Seine sunset walk | Walk along Quai d'Orsay → Pont Alexandre III for sunset (~9:30 PM in June). Watch the Eiffel Tower sparkle at 11 PM if energy permits                      |
 
-**Day 1 costs (2 pax):** Eiffel Tower ~€89 (2nd floor + champagne), meals ~€80-100, metro ~€0 (walking day) = **~€169-189**
+**Day 1 costs (2 pax):** Eiffel Tower ~€89 (2nd floor + champagne), meals ~€80-100, Uber from Gare du Nord ~€20, walking otherwise = **~€189-209**
 
 ### Day 2 (Sun Jun 7): Guided Tour — Louvre, Montmartre & Seine Cruise
 *Full day small-group guided tour (max 6 people) with hotel pickup*
@@ -157,19 +167,20 @@ The standard recommendation is 4 nights Paris. We chose 3-2-3 because:
 - **Excludes:** Lunch, Eiffel Tower entry, gratuities
 - **Duration:** ~7-8 hours
 - **Booking:** Viator — book ASAP, 6-person cap means June Sundays sell out fast
+- **Hotel pickup:** Confirm pickup at **Hôtel Le Cercle Tour Eiffel, 117 Avenue de la Bourdonnais, 75007** — centrally in the 7th arr., standard pickup area for all major tour operators.
 - **Why a tour:** Secured hotel pickup eliminates metro use on the day with the most spread-out sites. Guide handles navigation and keeps group safe in pickpocket-heavy areas (Montmartre, metro stations).
 
 | Time        | Activity                         | Details                                                                                                                                                                                              |
 | ----------- | -------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | 08:30-09:00 | Breakfast                        | Fresh croissants & pain au chocolat from a boulangerie near hotel (~€5/pp)                                                                                                                           |
-| ~09:00      | Hotel pickup                     | Tour guide collects from hotel in 7th arr. (confirm 75007 coverage at booking)                                                                                                                       |
+| ~09:00      | Hotel pickup                     | Tour guide collects from Hôtel Le Cercle Tour Eiffel (117 Ave de la Bourdonnais, 75007)                                                                                                              |
 | 09:00-11:00 | Montmartre & Sacré-Cœur          | Guided walking tour: funicular ride, Sacré-Cœur, Place du Tertre (artists), Maison Rose. Guide present = safer in pickpocket area                                                                    |
 | 11:00-13:00 | Louvre Museum                    | Skip-the-line entry with live guide. Highlights: Mona Lisa, Venus de Milo, Winged Victory of Samothrace. ~1.5-2hr guided tour inside                                                                 |
 | 13:00-14:00 | Lunch break                      | Free time near Louvre area. **Bouillon Racine** (Latin Quarter, ~10min walk) — Art Nouveau brasserie, Prix Fixe €19.50/pp                                                                            |
 | 14:00-15:30 | Île de la Cité & Notre-Dame area | Guided walk: La Conciergerie, Pont Neuf, Sainte-Chapelle exterior, Notre-Dame exterior                                                                                                               |
 | 15:30-16:30 | Seine river cruise               | 1-hour cruise included in tour (flexible ticket — can use same day or next morning)                                                                                                                  |
-| ~17:00      | Hotel drop-off                   | Return to hotel in 7th arr.                                                                                                                                                                          |
-| 17:00-18:30 | Free time / rest                 | Relax at hotel or stroll nearby Rue Cler (safe, local market street in 7th arr.)                                                                                                                     |
+| ~17:00      | Hotel drop-off                   | Return to Hôtel Le Cercle Tour Eiffel                                                                                                                                                                |
+| 17:00-18:30 | Free time / rest                 | Relax at hotel or stroll nearby Rue Cler (safe, local market street in 7th arr., 5 min walk)                                                                                                         |
 | 19:00-20:30 | Dinner                           | **Bouillon Racine** (if not used for lunch) or local bistro near hotel, ~€20-30/pp                                                                                                                   |
 | 20:30-21:30 | Evening walk: Opera district     | **OPTIONAL** — Uber to Palais Garnier (~€12). Stroll past the Opera and Haussmann boulevards lit up at dusk. Uber back (~€12). *Skip if tired after a full tour day — crash near the hotel instead.* |
 
@@ -230,12 +241,12 @@ Paris has one of the best Vietnamese food scenes outside Vietnam, centered in th
 
 | Category                                                                            | Estimated Cost   |
 | ----------------------------------------------------------------------------------- | ---------------- |
-| Accommodation (3 nights, mid-range hotel 7th arr.)                                  | €400-550         |
+| Accommodation (3 nights, Hôtel Le Cercle Tour Eiffel — ~€110-130/night)             | €330-390         |
 | Guided tour Day 2 (Louvre, Montmartre, Seine cruise — 2 pax)                        | €300-400         |
 | Attractions booked separately (Eiffel Tower 2nd floor + champagne, Arc de Triomphe) | €119-135         |
 | Food (6 meals out + breakfasts)                                                     | €200-260         |
 | Uber rides (Day 2 evening + Day 3 all day)                                          | €75-85           |
-| **Paris Total (2 pax)**                                                             | **€1,094-1,430** |
+| **Paris Total (2 pax)**                                                             | **€1,024-1,270** |
 
 *Note: The Day 2 guided tour replaces separate Louvre tickets (€44), Orangerie (€30), Sacré-Cœur dome (€12), Seine cruise (~€40), and metro pass (€60-80). Net cost increase vs. self-guided: ~€185-265 for 2 pax, in exchange for secured transport and guided experience.*
 
@@ -457,8 +468,8 @@ This section consolidates the entire 9-day trip into one unified view. For full 
 | ----------- | ----------------------------------------------------- | ----------------------- |
 | 08:42       | Depart Breda (EuroCity → Eurostar, DNR: GTRTJBC)      | Breda → Antwerp → Paris |
 | 11:35       | Arrive Paris Gare du Nord                             | Paris                   |
-| 11:35-12:15 | Uber to hotel (7th arr.)                              | Paris                   |
-| 12:15-13:00 | Check in hotel, settle in                             | Paris 7th               |
+| 11:35-12:15 | Uber to Hôtel Le Cercle Tour Eiffel                   | Paris                   |
+| 12:15-13:00 | Check in Le Cercle Tour Eiffel, settle in             | Paris 7th               |
 | 13:00-14:00 | Lunch at Chez Gladines                                | Paris 7th               |
 | 15:00-17:00 | Eiffel Tower (pre-booked timed tickets)               | Paris 7th               |
 | 17:00-18:30 | Champs de Mars → Trocadero (iconic photo spot)        | Paris 7th/16th          |
@@ -603,8 +614,8 @@ This section consolidates the entire 9-day trip into one unified view. For full 
 | Category                     | Low Estimate | High Estimate | Notes                                                                       |
 | ---------------------------- | ------------ | ------------- | --------------------------------------------------------------------------- |
 | **Inter-city Transport**     | €240         | €420          | 4 train legs (see Section 1)                                                |
-| **Accommodation (8 nights)** | €950         | €1,480        | Mid-range hotels, early booking                                             |
-| — Paris (3 nights)           | €390         | €600          | 7th arr. / budget-mid, book early for June                                  |
+| **Accommodation (8 nights)** | €890         | €1,270        | Le Cercle Tour Eiffel (Paris) + mid-range (Lux, Frankfurt)                  |
+| — Paris (3 nights)           | €330         | €390          | Hôtel Le Cercle Tour Eiffel, ~€110-130/night                                |
 | — Luxembourg (2 nights)      | €260         | €400          | City centre, 3-star                                                         |
 | — Frankfurt (3 nights)       | €300         | €480          | Altstadt or Sachsenhausen                                                   |
 | **Attractions & Museums**    | €360         | €415          | All ticketed sights across 3 cities                                         |
@@ -616,7 +627,7 @@ This section consolidates the entire 9-day trip into one unified view. For full 
 | — Luxembourg (2 days)        | €130         | €180          | 4 main meals + breakfasts                                                   |
 | — Frankfurt (3.5 days)       | €230         | €340          | 7 main meals + breakfasts + market snacks                                   |
 | **Local Transport**          | €90          | €120          | Metro/bus/tram within cities                                                |
-| — Paris                      | €60          | €80           | Paris Visite 3-day pass or tickets                                          |
+| — Paris                      | €60          | €80           | Uber rides (no metro) — hotel walkable to Eiffel Tower                      |
 | — Luxembourg                 | €0           | €0            | Free public transport!                                                      |
 | — Frankfurt                  | €30          | €40           | Frankfurt Card 2-day + day ticket                                           |
 | **Miscellaneous**            | €50          | €100          | Souvenirs, tips, SIM data, unexpected costs                                 |
@@ -625,16 +636,16 @@ This section consolidates the entire 9-day trip into one unified view. For full 
 
 | Scenario                                   | Total (2 persons) | Per Person |
 | ------------------------------------------ | ----------------- | ---------- |
-| **Budget** (early booking, cheaper meals)  | **€2,280**        | **€1,140** |
-| **Mid-range** (comfortable, some splurges) | **€2,750**        | **€1,375** |
-| **Upper** (mid-range hotels, full dining)  | **€3,355**        | **€1,678** |
+| **Budget** (early booking, cheaper meals)  | **€2,220**        | **€1,110** |
+| **Mid-range** (comfortable, some splurges) | **€2,610**        | **€1,305** |
+| **Upper** (mid-range hotels, full dining)  | **€3,145**        | **€1,573** |
 
 ### Cost Per Day
 
 | Metric                  | Budget | Mid-range | Upper |
 | ----------------------- | ------ | --------- | ----- |
-| Per day (2 pax, 9 days) | €253   | €306      | €373  |
-| Per person per day      | €127   | €153      | €186  |
+| Per day (2 pax, 9 days) | €247   | €290      | €350  |
+| Per person per day      | €123   | €145      | €175  |
 
 ### Money-Saving Tips
 1. **Book trains early** — Thalys/TGV and ICE offer advance fares 50-70% cheaper than walk-up prices
@@ -733,15 +744,15 @@ Eiffel Tower 2nd floor + champagne tickets purchased (2 adults, €89 total). No
 
 > **Today is April 12, 2026. Several booking windows are now critical — 55 days until departure!**
 
-| Priority         | Action                                    | Deadline                                  | Status                                                                             |
-| ---------------- | ----------------------------------------- | ----------------------------------------- | ---------------------------------------------------------------------------------- |
-| ✅ **DONE**       | Book Eiffel Tower timed tickets           | Opened ~Apr 7 (60 days ahead)             | **BOOKED** — 2nd floor + champagne, 2 adults, €89 total. ticket.toureiffel.paris   |
-| ✅ **DONE**       | Book Eurostar Breda→Paris (via Rotterdam) | Best fares disappear 2+ months out        | **BOOKED** — 08:42 Breda → 11:35 Paris, 2 adults, €176.80. NS Int'l DNR: GTRTJBC   |
-| 🔴 **NOW**        | Book Paris guided tour (Viator, max 6)    | June Sundays sell out fast (6-person cap) | Book ASAP — search "Paris Day Tour Louvre Montmartre Seine Cruise max 6" on Viator |
-| 🔴 **NOW**        | Book TGV Paris→Luxembourg                 | SNCF advance fares                        | Book this weekend — mid-April deadline is now                                      |
-| 🔴 **NOW**        | Book Frankfurt→Breda ICE return           | DB advance fares                          | Book this weekend — mid-April deadline is now                                      |
-| 🟡 **This month** | Book hotels (all 3 cities)                | June is peak season                       | Book by end of April                                                               |
-| 🟡 **This month** | Buy travel insurance                      | Before booking non-refundable items       | Compare policies by end of April                                                   |
-| 🟢 **May**        | Book Arc de Triomphe rooftop tickets      | 2-4 weeks ahead                           | Book ~mid-May                                                                      |
+| Priority         | Action                                    | Deadline                                  | Status                                                                                                       |
+| ---------------- | ----------------------------------------- | ----------------------------------------- | ------------------------------------------------------------------------------------------------------------ |
+| ✅ **DONE**       | Book Eiffel Tower timed tickets           | Opened ~Apr 7 (60 days ahead)             | **BOOKED** — 2nd floor + champagne, 2 adults, €89 total. ticket.toureiffel.paris                             |
+| ✅ **DONE**       | Book Eurostar Breda→Paris (via Rotterdam) | Best fares disappear 2+ months out        | **BOOKED** — 08:42 Breda → 11:35 Paris, 2 adults, €176.80. NS Int'l DNR: GTRTJBC                             |
+| 🔴 **NOW**        | Book Paris guided tour (Viator, max 6)    | June Sundays sell out fast (6-person cap) | Book ASAP — search "Paris Day Tour Louvre Montmartre Seine Cruise max 6" on Viator                           |
+| 🔴 **NOW**        | Book TGV Paris→Luxembourg                 | SNCF advance fares                        | Book this weekend — mid-April deadline is now                                                                |
+| 🔴 **NOW**        | Book Frankfurt→Breda ICE return           | DB advance fares                          | Book this weekend — mid-April deadline is now                                                                |
+| 🟡 **This month** | Book hotels (all 3 cities)                | June is peak season                       | **Paris: Hôtel Le Cercle Tour Eiffel SELECTED** — book on booking.com. Lux + Frankfurt: book by end of April |
+| 🟡 **This month** | Buy travel insurance                      | Before booking non-refundable items       | Compare policies by end of April                                                                             |
+| 🟢 **May**        | Book Arc de Triomphe rooftop tickets      | 2-4 weeks ahead                           | Book ~mid-May                                                                                                |
 
 *Reference: [practical-info-2026.md](references/practical-info-2026.md)*
