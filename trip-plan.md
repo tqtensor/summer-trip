@@ -108,7 +108,7 @@ The standard recommendation is 4 nights Paris. We chose 3-2-3 because:
 | Date       | Day   | Location               | Activity                                                           |
 | ---------- | ----- | ---------------------- | ------------------------------------------------------------------ |
 | Sat Jun 6  | Day 1 | Travel → Paris         | Arrive ~12:30, Eiffel Tower afternoon (walking, no metro)          |
-| Sun Jun 7  | Day 2 | Paris                  | **Guided tour** (Louvre + Montmartre + Seine cruise, hotel pickup) |
+| Sun Jun 7  | Day 2 | Paris                  | **Guided tour** (Louvre + Montmartre + Notre-Dame, via metro)      |
 | Mon Jun 8  | Day 3 | Paris                  | Self-guided (Le Marais, Arc, Vietnamese food — **Uber, no metro**) |
 | Tue Jun 9  | Day 4 | Paris → Luxembourg     | Morning in Paris, train ~midday, evening Luxembourg                |
 | Wed Jun 10 | Day 5 | Luxembourg City        | Full day exploring + friend visit                                  |
@@ -135,9 +135,9 @@ The standard recommendation is 4 nights Paris. We chose 3-2-3 because:
 
 ### Getting Around Paris
 - **Day 1 (arrival):** Walking only — hotel is in 7th arr., 8-10 min walk to Eiffel Tower, all Day 1 activities are walkable
-- **Day 2 (tour day):** Hotel pickup & drop-off included in guided tour. Uber for evening outing (~€24 for 2 rides)
+- **Day 2 (tour day):** Metro with guide (tickets included in tour). Meet at Abbesses Metro Station, tour ends at Louvre. Uber for evening outing (~€24 for 2 rides)
 - **Day 3 (self-guided):** **Uber for all cross-city moves** — safer than metro, ~€10-15 per ride, budget ~€50-60 total for 4-5 rides
-- **Why no metro:** First-time visitors, concerned about pickpocketing on Paris metro. Uber eliminates this risk entirely.
+- **Metro note:** Metro OK when with a guide (Day 2). On self-guided days, prefer Uber for peace of mind (first-time visitors, pickpocketing concerns). Keep bags zipped and phones in front pockets on metro.
 - Walking is still the best way to explore within neighborhoods (Le Marais, Montmartre, etc.)
 
 ### Day 1 (Sat Jun 6): Arrival + Eiffel Tower & Seine
@@ -157,34 +157,43 @@ The standard recommendation is 4 nights Paris. We chose 3-2-3 because:
 
 **Day 1 costs (2 pax):** Eiffel Tower ~€89 (2nd floor + champagne), meals ~€80-100, Uber from Gare du Nord ~€20, walking otherwise = **~€189-209**
 
-### Day 2 (Sun Jun 7): Guided Tour — Louvre, Montmartre & Seine Cruise
-*Full day small-group guided tour (max 6 people) with hotel pickup*
+### Day 2 (Sun Jun 7): Guided Tour — Louvre, Montmartre & Notre-Dame
+*Full day guided tour via metro with English-speaking guide*
 
-**Tour: "Paris Day Tour: Louvre, Montmartre & Seine Cruise" (Viator, max 6 people)**
-- **Rating:** 4.9/5 (824 reviews)
-- **Price:** ~€150-200/pp
-- **Includes:** Hotel pickup & drop-off, skip-the-line Louvre with live English guide, Montmartre & Sacré-Cœur guided walk, Île de la Cité walking tour, Seine river cruise
-- **Excludes:** Lunch, Eiffel Tower entry, gratuities
-- **Duration:** ~7-8 hours
-- **Booking:** Viator — book ASAP, 6-person cap means June Sundays sell out fast
-- **Hotel pickup:** Confirm pickup at **Hôtel Le Cercle Tour Eiffel, 117 Avenue de la Bourdonnais, 75007** — centrally in the 7th arr., standard pickup area for all major tour operators.
-- **Why a tour:** Secured hotel pickup eliminates metro use on the day with the most spread-out sites. Guide handles navigation and keeps group safe in pickpocket-heavy areas (Montmartre, metro stations).
+**Tour: "Paris in a Day: Louvre Entry + Guided Montmartre & City Walks" (TheTourGuy.com)**
+- **Rating:** 5.0/5 (462 reviews)
+- **Price:** ~~$145/pp~~ **$181.78/pp (~€168/pp) → $363.56 (~€336) for 2 adults — BOOKED**
+- **Order confirmation:** #1094999
+- **Group size:** Max 18 guests
+- **Duration:** 6.5 hours
+- **Includes:** Expert English-speaking guide, metro tickets, skip-the-line Louvre entry + guided tour, Montmartre walking tour, Sacré-Cœur exterior, Île de la Cité walk, Notre-Dame exterior
+- **Excludes:** Lunch (free time near Louvre, own expense), Seine cruise, gratuities
+- **Start time:** 8:45 AM
+- **Free cancellation:** Until June 6, 2026
+- **Meeting point:** Abbesses, 22 Rue des Abbesses, 75018 Paris
+- **Tour ends:** Inside the Louvre Museum
+- **Getting there from hotel:** Hôtel Le Cercle Tour Eiffel → walk to La Motte-Picquet–Grenelle (8 min) → Line 12 direct to Abbesses (~25 min). Or Uber (~€18, 20 min).
+- **Booking:** thetourguy.com — **BOOKED** (confirmation sent to victortang212@gmail.com)
+- **Note:** Chose standard group ($145/pp) over semi-private max 6 ($194/pp) — same itinerary, same operator, same rating. Larger group = more relaxed, less pressure to engage.
 
-| Time        | Activity                         | Details                                                                                                                                                                                              |
-| ----------- | -------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 08:30-09:00 | Breakfast                        | Fresh croissants & pain au chocolat from a boulangerie near hotel (~€5/pp)                                                                                                                           |
-| ~09:00      | Hotel pickup                     | Tour guide collects from Hôtel Le Cercle Tour Eiffel (117 Ave de la Bourdonnais, 75007)                                                                                                              |
-| 09:00-11:00 | Montmartre & Sacré-Cœur          | Guided walking tour: funicular ride, Sacré-Cœur, Place du Tertre (artists), Maison Rose. Guide present = safer in pickpocket area                                                                    |
-| 11:00-13:00 | Louvre Museum                    | Skip-the-line entry with live guide. Highlights: Mona Lisa, Venus de Milo, Winged Victory of Samothrace. ~1.5-2hr guided tour inside                                                                 |
-| 13:00-14:00 | Lunch break                      | Free time near Louvre area. **Bouillon Racine** (Latin Quarter, ~10min walk) — Art Nouveau brasserie, Prix Fixe €19.50/pp                                                                            |
-| 14:00-15:30 | Île de la Cité & Notre-Dame area | Guided walk: La Conciergerie, Pont Neuf, Sainte-Chapelle exterior, Notre-Dame exterior                                                                                                               |
-| 15:30-16:30 | Seine river cruise               | 1-hour cruise included in tour (flexible ticket — can use same day or next morning)                                                                                                                  |
-| ~17:00      | Hotel drop-off                   | Return to Hôtel Le Cercle Tour Eiffel                                                                                                                                                                |
-| 17:00-18:30 | Free time / rest                 | Relax at hotel or stroll nearby Rue Cler (safe, local market street in 7th arr., 5 min walk)                                                                                                         |
-| 19:00-20:30 | Dinner                           | **Bouillon Racine** (if not used for lunch) or local bistro near hotel, ~€20-30/pp                                                                                                                   |
-| 20:30-21:30 | Evening walk: Opera district     | **OPTIONAL** — Uber to Palais Garnier (~€12). Stroll past the Opera and Haussmann boulevards lit up at dusk. Uber back (~€12). *Skip if tired after a full tour day — crash near the hotel instead.* |
+| Time        | Activity                     | Details                                                                                                                                                                                              |
+| ----------- | ---------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 08:00-08:30 | Breakfast                    | Fresh croissants & pain au chocolat from a boulangerie near hotel (~€5/pp)                                                                                                                           |
+| 08:00-08:30 | Travel to meeting point      | Metro Line 12 from La Motte-Picquet–Grenelle to Abbesses (~25 min). Or Uber (~€18).                                                                                                                  |
+| 08:45       | Tour starts at Abbesses      | Meet guide at Abbesses Metro Station in Montmartre                                                                                                                                                   |
+| 09:00-10:30 | Montmartre & Sacré-Cœur      | Guided walking tour: Wall of Love, Moulin de la Galette, cobbled streets, Sacré-Cœur exterior with panoramic views                                                                                   |
+| 10:30-11:00 | Metro to Île de la Cité      | Ride metro with guide — small group keeps transfers stress-free                                                                                                                                      |
+| 11:00-12:00 | Île de la Cité & Notre-Dame  | Circle Notre-Dame from outside: flying buttresses, carved portals, restoration story. Guide walks through cathedral history                                                                          |
+| 12:00-12:30 | Metro to Louvre area         | Short metro ride with guide                                                                                                                                                                          |
+| 12:30-13:30 | Lunch break (own expense)    | Free time near Louvre. **Bouillon Racine** (Latin Quarter, ~10min walk) — Art Nouveau brasserie, Prix Fixe €19.50/pp                                                                                 |
+| 13:30-15:30 | Louvre Museum                | Skip-the-line entry with live guide. Highlights: Mona Lisa, Venus de Milo, Winged Victory. Tour ends inside — stay longer on your own if you want                                                    |
+| ~15:30      | Tour ends inside the Louvre  | Free to keep exploring or exit                                                                                                                                                                       |
+| 15:30-16:30 | Optional: Seine cruise       | Walk to Pont Neuf (~10 min from Louvre) → Vedettes du Pont Neuf or Bateaux Mouches, ~€16/pp for 1hr cruise. *Not included in tour — book separately or walk up.*                                     |
+| 16:30-18:00 | Free time / rest             | Uber back to hotel (~€12). Relax or stroll nearby Rue Cler (market street in 7th arr., 5 min walk)                                                                                                   |
+| 19:00-20:30 | Dinner                       | **Bouillon Racine** (if not used for lunch) or local bistro near hotel, ~€20-30/pp                                                                                                                   |
+| 20:30-21:30 | Evening walk: Opera district | **OPTIONAL** — Uber to Palais Garnier (~€12). Stroll past the Opera and Haussmann boulevards lit up at dusk. Uber back (~€12). *Skip if tired after a full tour day — crash near the hotel instead.* |
 
-**Day 2 costs (2 pax):** Tour ~€300-400, meals ~€60-80, evening Uber ~€24 = **~€384-504**
+**Day 2 costs (2 pax):** Tour ~€336, optional Seine cruise ~€32, meals ~€60-80, Uber ~€36-54 = **~€428-502**
 
 ### Day 3 (Mon Jun 8): Le Marais, Vietnamese Food & Arc de Triomphe
 *Full day — last day in Paris before departing Tue morning. Use Uber instead of metro for safe transport.*
@@ -242,11 +251,11 @@ Paris has one of the best Vietnamese food scenes outside Vietnam, centered in th
 | Category                                                                            | Estimated Cost   |
 | ----------------------------------------------------------------------------------- | ---------------- |
 | Accommodation (3 nights, Hôtel Le Cercle Tour Eiffel — ~€110-130/night)             | €330-390         |
-| Guided tour Day 2 (Louvre, Montmartre, Seine cruise — 2 pax)                        | €300-400         |
+| Guided tour Day 2 (Louvre, Montmartre, Seine cruise — 2 pax)                        | €336-400         |
 | Attractions booked separately (Eiffel Tower 2nd floor + champagne, Arc de Triomphe) | €119-135         |
 | Food (6 meals out + breakfasts)                                                     | €200-260         |
 | Uber rides (Day 2 evening + Day 3 all day)                                          | €75-85           |
-| **Paris Total (2 pax)**                                                             | **€1,024-1,270** |
+| **Paris Total (2 pax)**                                                             | **€1,060-1,310** |
 
 *Note: The Day 2 guided tour replaces separate Louvre tickets (€44), Orangerie (€30), Sacré-Cœur dome (€12), Seine cruise (~€40), and metro pass (€60-80). Net cost increase vs. self-guided: ~€185-265 for 2 pax, in exchange for secured transport and guided experience.*
 
@@ -611,26 +620,26 @@ This section consolidates the entire 9-day trip into one unified view. For full 
 
 ### Cost by Category (2 persons)
 
-| Category                     | Low Estimate | High Estimate | Notes                                                                       |
-| ---------------------------- | ------------ | ------------- | --------------------------------------------------------------------------- |
-| **Inter-city Transport**     | €240         | €420          | 4 train legs (see Section 1)                                                |
-| **Accommodation (8 nights)** | €890         | €1,270        | Le Cercle Tour Eiffel (Paris) + mid-range (Lux, Frankfurt)                  |
-| — Paris (3 nights)           | €330         | €390          | Hôtel Le Cercle Tour Eiffel, ~€110-130/night                                |
-| — Luxembourg (2 nights)      | €260         | €400          | City centre, 3-star                                                         |
-| — Frankfurt (3 nights)       | €300         | €480          | Altstadt or Sachsenhausen                                                   |
-| **Attractions & Museums**    | €360         | €415          | All ticketed sights across 3 cities                                         |
-| — Paris                      | €219         | €235          | Eiffel Tower (2nd fl + champagne), Louvre, Orangerie, Arc, Sacre-Coeur dome |
-| — Luxembourg                 | €30          | €45           | Casemates du Bock, MUDAM                                                    |
-| — Frankfurt                  | €130         | €150          | Städel, Senckenberg, Palmengarten, Main Tower, Goethe House                 |
-| **Food & Drinks**            | €590         | €820          | All meals, breakfasts, snacks, drinks                                       |
-| — Paris (3 days)             | €230         | €300          | 6 main meals + breakfasts                                                   |
-| — Luxembourg (2 days)        | €130         | €180          | 4 main meals + breakfasts                                                   |
-| — Frankfurt (3.5 days)       | €230         | €340          | 7 main meals + breakfasts + market snacks                                   |
-| **Local Transport**          | €90          | €120          | Metro/bus/tram within cities                                                |
-| — Paris                      | €60          | €80           | Uber rides (no metro) — hotel walkable to Eiffel Tower                      |
-| — Luxembourg                 | €0           | €0            | Free public transport!                                                      |
-| — Frankfurt                  | €30          | €40           | Frankfurt Card 2-day + day ticket                                           |
-| **Miscellaneous**            | €50          | €100          | Souvenirs, tips, SIM data, unexpected costs                                 |
+| Category                     | Low Estimate | High Estimate | Notes                                                                   |
+| ---------------------------- | ------------ | ------------- | ----------------------------------------------------------------------- |
+| **Inter-city Transport**     | €240         | €420          | 4 train legs (see Section 1)                                            |
+| **Accommodation (8 nights)** | €890         | €1,270        | Le Cercle Tour Eiffel (Paris) + mid-range (Lux, Frankfurt)              |
+| — Paris (3 nights)           | €330         | €390          | Hôtel Le Cercle Tour Eiffel, ~€110-130/night                            |
+| — Luxembourg (2 nights)      | €260         | €400          | City centre, 3-star                                                     |
+| — Frankfurt (3 nights)       | €300         | €480          | Altstadt or Sachsenhausen                                               |
+| **Attractions & Museums**    | €360         | €415          | All ticketed sights across 3 cities                                     |
+| — Paris                      | €219         | €235          | Eiffel Tower (2nd fl + champagne), guided tour (Louvre+Montmartre), Arc |
+| — Luxembourg                 | €30          | €45           | Casemates du Bock, MUDAM                                                |
+| — Frankfurt                  | €130         | €150          | Städel, Senckenberg, Palmengarten, Main Tower, Goethe House             |
+| **Food & Drinks**            | €590         | €820          | All meals, breakfasts, snacks, drinks                                   |
+| — Paris (3 days)             | €230         | €300          | 6 main meals + breakfasts                                               |
+| — Luxembourg (2 days)        | €130         | €180          | 4 main meals + breakfasts                                               |
+| — Frankfurt (3.5 days)       | €230         | €340          | 7 main meals + breakfasts + market snacks                               |
+| **Local Transport**          | €90          | €120          | Metro/bus/tram within cities                                            |
+| — Paris                      | €60          | €80           | Uber rides (no metro) — hotel walkable to Eiffel Tower                  |
+| — Luxembourg                 | €0           | €0            | Free public transport!                                                  |
+| — Frankfurt                  | €30          | €40           | Frankfurt Card 2-day + day ticket                                       |
+| **Miscellaneous**            | €50          | €100          | Souvenirs, tips, SIM data, unexpected costs                             |
 
 ### Grand Total
 
