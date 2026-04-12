@@ -51,7 +51,17 @@ Note: Carte Avantage Adulte not worth it — discount doesn't apply to Tuesday o
   adults-only journeys. No promo codes used. Booked on sncf-connect.com (no booking fee).
 
 
-✅ 5. FRANKFURT → VENLO (return leg, international portion) — BOOKED (Apr 12, 2026)
+🔴 5. LUXEMBOURG → FRANKFURT (Thu Jun 11)
+------------------------------------------
+Book train Luxembourg → Frankfurt Hauptbahnhof for Thursday June 11, 2026, morning departure
+(~09:00-10:00). 2 adults. Usually 1 transfer at Trier or Koblenz. Travel time ~3h41m-4h42m.
+Price estimate: €25-40 per person. Book on Deutsche Bahn (bahn.de). ICE seat reservations
+compulsory. Search for Supersparpreis or Sparpreis fares. Compare with luxembourgticket.lu
+or trainline.eu for better prices. Need to arrive Frankfurt by early afternoon to match
+Day 6 itinerary (~13:30 arrival).
+
+
+✅ 6. FRANKFURT → VENLO (return leg, international portion) — BOOKED (Apr 12, 2026)
 ------------------------------------------------------------------------------------
 BOOKED: Frankfurt (Main) Hbf 13:08 → Venlo 15:56 (2h48).
 2 adults × €53.99 = €107.98 total. 2nd class, Non-flex fare.
@@ -65,7 +75,7 @@ Note: Only booked Frankfurt→Venlo (international portion). Venlo→Breda cover
   Load e-ticket into NS International app or print before departure.
 
 
-🟡 6. HOTELS — PARIS (3 nights: Jun 6–9) — SELECTED: Hôtel Le Cercle Tour Eiffel
+🟡 7. HOTELS — PARIS (3 nights: Jun 6–9) — SELECTED: Hôtel Le Cercle Tour Eiffel
 ---------------------------------------------------------------------------------
 SELECTED: Hôtel Le Cercle Tour Eiffel
 Address: 117 Avenue de la Bourdonnais, 75007 Paris (7th arr.)
@@ -77,22 +87,22 @@ Book on: booking.com (https://www.booking.com/hotel/fr/ha-tel-eber-mars.html)
 Note: Chose over ibis Cambronne (€95-110/night, 10-15 min walk) for shorter walk and higher rating. Also considered ibis Place d'Italie 13ème (friend's recommendation) but 13th arr. too far from itinerary.
 
 
-🟡 7. HOTELS — LUXEMBOURG CITY (2 nights: Jun 9–11)
+🟡 8. HOTELS — LUXEMBOURG CITY (2 nights: Jun 9–11)
 ----------------------------------------------------
 Best mid-range hotels in Luxembourg City centre or Gare area for 2 adults, 2 nights June 9-11 2026. Budget €130-200 per night. Walking distance to old town. Search booking.com and hotels.com. What are the top-rated options with free cancellation?
 
 
-🟡 8. HOTELS — FRANKFURT (3 nights: Jun 11–14)
+🟡 9. HOTELS — FRANKFURT (3 nights: Jun 11–14)
 -----------------------------------------------
 Best mid-range hotels in Frankfurt Altstadt or Sachsenhausen for 2 adults, 3 nights June 11-14 2026. Budget €100-160 per night. Walking distance to Römerberg and Main riverfront. Search booking.com and hotels.com. What are the top-rated options with free cancellation?
 
 
-🟡 9. TRAVEL INSURANCE
+🟡 10. TRAVEL INSURANCE
 -----------------------
 Best travel insurance for 2 Dutch residents traveling within EU (France, Luxembourg, Germany) for 9 days in June 2026. Must cover: trip cancellation, medical emergencies, theft/loss of electronics (MacBook worth ~€2000). Compare policies on independer.nl, poliswijzer.nl, or anwb.nl. What are the top options and prices?
 
 
-🟢 10. ARC DE TRIOMPHE (book in May)
+🟢 11. ARC DE TRIOMPHE (book in May)
 -------------------------------------
 [Not urgent — revisit mid-May]
 Book Arc de Triomphe rooftop tickets for Monday June 8, 2026, afternoon. 2 adults. Official site: paris-arc-de-triomphe.fr. Price ~€13-16 per person.
