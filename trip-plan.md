@@ -769,6 +769,7 @@ Eiffel Tower 2nd floor + champagne tickets purchased (2 adults, €89 total). No
 
 | Priority         | Action                                    | Deadline                                  | Status                                                                                                       |
 | ---------------- | ----------------------------------------- | ----------------------------------------- | ------------------------------------------------------------------------------------------------------------ |
+| ✅ **DONE**       | Holiday request (Jun 6–14) approved at work | Before booking non-refundable items     | **APPROVED** — confirmed 2026-04-29                                                                          |
 | ✅ **DONE**       | Book Eiffel Tower timed tickets           | Opened ~Apr 7 (60 days ahead)             | **BOOKED** — 2nd floor + champagne, 2 adults, €89 total. ticket.toureiffel.paris                             |
 | ✅ **DONE**       | Book Eurostar Breda→Paris (via Rotterdam) | Best fares disappear 2+ months out        | **BOOKED** — 08:42 Breda → 11:35 Paris, 2 adults, €176.80. NS Int'l DNR: GTRTJBC                             |
 | ✅ **DONE**       | Book Paris guided tour                    | ~~June Sundays sell out fast~~ **BOOKED** | **BOOKED** — TheTourGuy.com, Sun Jun 7, 8:45 AM, 2 adults, $363.56 (~€336). Order #1094999                   |
