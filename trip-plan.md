@@ -135,20 +135,28 @@ The standard recommendation is 4 nights Paris. We chose 3-2-3 because:
 
 ## 4. Paris (3 Nights: Sat Jun 6 – Tue Jun 9)
 
-### Hotel: Hôtel Le Cercle Tour Eiffel
-- **Address:** 117 Avenue de la Bourdonnais, 75007 Paris (7th arr., steps from Eiffel Tower)
-- **Stars:** 3★, boutique midscale
-- **Price:** ~€110-130/night → **~€330-390 total (3 nights)**
-- **Rating:** 8.6-9.0 on Booking.com ("Wonderful / Excellent")
-- **Walk to Eiffel Tower:** 8-10 min (Champ de Mars side)
-- **Facilities:** Air-conditioning, free Wi-Fi, continental breakfast, lounge-bar, 24h front desk. Some rooms have Eiffel-view balconies.
-- **Book on:** [Booking.com](https://www.booking.com/hotel/fr/ha-tel-eber-mars.html)
-- **Why this hotel:** In the 7th arr. with the shortest walk to Eiffel Tower of any hotel in our price range. Higher rated than ibis options. Guided tour pickup confirmed easy from 75007 address.
+### Hotel: Hotel le Relais Saint Charles - Eiffel Tower Paris ✅ BOOKED
+- **Address:** 72 Bd de Grenelle, 75015 Paris (15th arr., Vaugirard)
+- **Phone:** +33-1-40580057 | Email: relaissaintcharles@escapade-paris.com
+- **Price:** **€640.58 total (3 nights, 2 adults)** — €589.88 prepaid via PayPal + €50.70 city tax at hotel
+- **Cancellation:** ⚠️ **NON-REFUNDABLE** — no modifications, no refund. Full charge if no-show.
+- **Trip.com Booking No.:** **1658111551817085** | PIN: **4760** (confidential)
+- **Guest:** Quoc Thai Tang
+- **Room:** Classic Double Room — **Courtyard View** (avoids Bd de Grenelle Line 6 elevated metro noise)
+- **Damage deposit:** €150 at check-in via credit card (refund 2-4 weeks if not paid in cash)
+- **Walk to Eiffel Tower:** ~10-12 min (~1 km); Champ de Mars ~700m
+- **Closest metro:** La Motte-Picquet-Grenelle (Lines 6/8/10, ~250m), Dupleix (Line 6, ~300m)
+- **Check-in:** Jun 6, 2026 from **14:30**. Contact property in advance with arrival time.
+- **Check-out:** Jun 9, 2026 before **12:00**.
+- **Bonus included:** 5G eSIM, 5GB / 5 days / 41 EU countries (Voucher: `LPA:1$rsp.esimcase.com$UM1L4-QATLW-05N3E-1E7FU`). Install on Quoc's phone before departure.
+- **Booking platform:** Trip.com (paid via PayPal)
+- **Why this hotel:** Closer to Eiffel than original ibis Cambronne pick (~10 min walk vs 15 min). Same Courtyard room was €805 on Booking.com vs €641 on Trip.com — saved €164 by booking on Trip.com + free 5GB eSIM. Accepted non-refundable rate since trains/leave/Eiffel are committed; cancellation risk is low.
+- **Note:** Originally booked ibis Cambronne (€663, Booking.com conf. 5359649449, free cancel) on May 5 — cancelled same day after realizing PayPal was not used as payment. Re-booked here via Trip.com which accepts PayPal.
 
 ### Getting Around Paris
-- **Day 1 (arrival):** Walking only — hotel is in 7th arr., 8-10 min walk to Eiffel Tower, all Day 1 activities are walkable
-- **Day 2 (tour day):** Metro with guide (tickets included in tour). Meet at Abbesses Metro Station, tour ends at Louvre. Uber for evening outing (~€24 for 2 rides)
-- **Day 3 (self-guided):** **Uber for all cross-city moves** — safer than metro, ~€10-15 per ride, budget ~€50-60 total for 4-5 rides
+- **Day 1 (arrival):** Walking — hotel is on Bd de Grenelle (15th arr.), ~10-12 min walk to Eiffel Tower / ~8 min to Champ de Mars. All Day 1 activities are walkable from there.
+- **Day 2 (tour day):** Metro with guide (tickets included in tour). Walk to La Motte-Picquet-Grenelle (Lines 6/8/10, ~250m); take Line 8 → transfer at Strasbourg-Saint-Denis to Line 4 → transfer at Marcadet-Poissonniers to Line 12 to Abbesses (~30-35 min, 2 transfers). Or Uber to Abbesses (~€20, 20-25 min) — recommended to avoid morning metro stress. Uber for evening outing (~€24-30 for 2 rides).
+- **Day 3 (self-guided):** **Uber for all cross-city moves** — safer than metro, ~€12-18 per ride from 15th arr., budget ~€60-75 total for 4-5 rides
 - **Metro note:** Metro OK when with a guide (Day 2). On self-guided days, prefer Uber for peace of mind (first-time visitors, pickpocketing concerns). Keep bags zipped and phones in front pockets on metro.
 - Walking is still the best way to explore within neighborhoods (Le Marais, Montmartre, etc.)
 
@@ -158,9 +166,10 @@ The standard recommendation is 4 nights Paris. We chose 3-2-3 because:
 | Time        | Activity          | Details                                                                                                                                                    |
 | ----------- | ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | 08:42       | Depart Breda      | EuroCity → Eurostar via Antwerp (1 transfer). E-ticket in NS International app.                                                                            |
-| 11:35-12:15 | Arrive & Uber     | Arrive Paris Gare du Nord. Uber to Hôtel Le Cercle Tour Eiffel (~25 min)                                                                                   |
-| 12:15-13:00 | Check in & settle | Hôtel Le Cercle Tour Eiffel (117 Ave de la Bourdonnais, 7th arr.). Drop bags, freshen up.                                                                  |
-| 13:00-14:00 | Lunch             | **Chez Gladines** (Basque cuisine, budget ~€12-15/pp) or grab crepes near Rue Cler                                                                         |
+| 11:35-12:30 | Arrive & Uber     | Arrive Paris Gare du Nord. Uber to Hotel le Relais Saint Charles, 72 Bd de Grenelle (~25-30 min, ~€20-25). Confirm Trip.com booking 1658111551817085.      |
+| 12:30-14:30 | Lunch + drop bags | Drop luggage at hotel reception. Lunch nearby: **Café Piou**, **La Place**, or stroll Rue du Commerce / Rue Cler (~5 min walk).                            |
+| 14:30-14:50 | Check in & settle | Check-in opens 14:30. Pay €150 damage deposit by credit card. Settle into Courtyard View room, freshen up.                                                 |
+| 14:50-15:00 | Walk to Eiffel    | ~10-12 min walk from hotel to Eiffel Tower (~1 km)                                                                                                         |
 | 15:00-17:00 | Eiffel Tower      | Pre-booked 2nd floor tickets with champagne (Brut Grand Réserve). €44.50/pp. No time limit. Elevator access, no summit. Booked via ticket.toureiffel.paris |
 | 17:00-17:30 | Champs de Mars    | Stroll the gardens below the tower, photos                                                                                                                 |
 | 17:30-18:30 | Walk to Trocadero | Cross Pont d'Iena for the iconic Eiffel Tower photo from Esplanade du Trocadero (free)                                                                     |
@@ -184,14 +193,14 @@ The standard recommendation is 4 nights Paris. We chose 3-2-3 because:
 - **Free cancellation:** Until June 6, 2026
 - **Meeting point:** Abbesses, 22 Rue des Abbesses, 75018 Paris
 - **Tour ends:** Inside the Louvre Museum
-- **Getting there from hotel:** Hôtel Le Cercle Tour Eiffel → walk to La Motte-Picquet–Grenelle (8 min) → Line 12 direct to Abbesses (~25 min). Or Uber (~€18, 20 min).
+- **Getting there from hotel:** Hotel le Relais Saint Charles → La Motte-Picquet-Grenelle metro (~250m) → Line 8/Line 12 routing to Abbesses (~30-40 min, 1-2 transfers). Or Uber (~€20-22, 20-25 min) — recommended to start the day stress-free.
 - **Booking:** thetourguy.com — **BOOKED** (confirmation sent to victortang212@gmail.com)
 - **Note:** Chose standard group ($145/pp) over semi-private max 6 ($194/pp) — same itinerary, same operator, same rating. Larger group = more relaxed, less pressure to engage.
 
 | Time        | Activity                     | Details                                                                                                                                                                                              |
 | ----------- | ---------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | 08:00-08:30 | Breakfast                    | Fresh croissants & pain au chocolat from a boulangerie near hotel (~€5/pp)                                                                                                                           |
-| 08:00-08:30 | Travel to meeting point      | Metro Line 12 from La Motte-Picquet–Grenelle to Abbesses (~25 min). Or Uber (~€18).                                                                                                                  |
+| 08:00-08:30 | Travel to meeting point      | Uber to Abbesses (~€20-22, 20-25 min, recommended) — or metro from La Motte-Picquet-Grenelle (250m) via Line 8/12 to Abbesses (~30-40 min, 1-2 transfers).                                           |
 | 08:45       | Tour starts at Abbesses      | Meet guide at Abbesses Metro Station in Montmartre                                                                                                                                                   |
 | 09:00-10:30 | Montmartre & Sacré-Cœur      | Guided walking tour: Wall of Love, Moulin de la Galette, cobbled streets, Sacré-Cœur exterior with panoramic views                                                                                   |
 | 10:30-11:00 | Metro to Île de la Cité      | Ride metro with guide — small group keeps transfers stress-free                                                                                                                                      |
@@ -201,7 +210,7 @@ The standard recommendation is 4 nights Paris. We chose 3-2-3 because:
 | 13:30-15:30 | Louvre Museum                | Skip-the-line entry with live guide. Highlights: Mona Lisa, Venus de Milo, Winged Victory. Tour ends inside — stay longer on your own if you want                                                    |
 | ~15:30      | Tour ends inside the Louvre  | Free to keep exploring or exit                                                                                                                                                                       |
 | 15:30-16:30 | Optional: Seine cruise       | Walk to Pont Neuf (~10 min from Louvre) → Vedettes du Pont Neuf or Bateaux Mouches, ~€16/pp for 1hr cruise. *Not included in tour — book separately or walk up.*                                     |
-| 16:30-18:00 | Free time / rest             | Uber back to hotel (~€12). Relax or stroll nearby Rue Cler (market street in 7th arr., 5 min walk)                                                                                                   |
+| 16:30-18:00 | Free time / rest             | Uber back to Hotel le Relais Saint Charles (~€15-18). Relax, or stroll Rue du Commerce / Rue Cler nearby.                                                                                            |
 | 19:00-20:30 | Dinner                       | **Bouillon Racine** (if not used for lunch) or local bistro near hotel, ~€20-30/pp                                                                                                                   |
 | 20:30-21:30 | Evening walk: Opera district | **OPTIONAL** — Uber to Palais Garnier (~€12). Stroll past the Opera and Haussmann boulevards lit up at dusk. Uber back (~€12). *Skip if tired after a full tour day — crash near the hotel instead.* |
 
@@ -262,12 +271,12 @@ Paris has one of the best Vietnamese food scenes outside Vietnam, centered in th
 
 | Category                                                                            | Estimated Cost   |
 | ----------------------------------------------------------------------------------- | ---------------- |
-| Accommodation (3 nights, Hôtel Le Cercle Tour Eiffel — ~€110-130/night)             | €330-390         |
-| Guided tour Day 2 (Louvre, Montmartre, Seine cruise — 2 pax)                        | €336-400         |
+| Accommodation (3 nights, Hotel le Relais Saint Charles — BOOKED, non-refundable)    | **€640.58**      |
+| Guided tour Day 2 (Louvre, Montmartre — BOOKED)                                     | €336             |
 | Attractions booked separately (Eiffel Tower 2nd floor + champagne, Arc de Triomphe) | €119-135         |
 | Food (6 meals out + breakfasts)                                                     | €200-260         |
-| Uber rides (Day 2 evening + Day 3 all day)                                          | €75-85           |
-| **Paris Total (2 pax)**                                                             | **€1,060-1,310** |
+| Uber rides (Day 2 evening + Day 3 all day, longer routes from 15th arr.)            | €90-110          |
+| **Paris Total (2 pax)**                                                             | **€1,386-1,482** |
 
 *Note: The Day 2 guided tour replaces separate Louvre tickets (€44), Orangerie (€30), Sacré-Cœur dome (€12), Seine cruise (~€40), and metro pass (€60-80). Net cost increase vs. self-guided: ~€185-265 for 2 pax, in exchange for secured transport and guided experience.*
 
@@ -275,29 +284,47 @@ Paris has one of the best Vietnamese food scenes outside Vietnam, centered in th
 
 ## 5. Luxembourg City (2 Nights: Tue Jun 9 – Thu Jun 11)
 
+### Accommodation: Appartement à Bonnevoie (Airbnb) ✅ BOOKED
+- **Address:** 93 Rue Pierre Krier, 3rd floor, 1880 Luxembourg (Bonnevoie-Sud)
+- **Host:** Stay (co-hosts: Cathy, Marina Stay, Daniel)
+- **Confirmation code:** **HMY5YR3QC3**
+- **Price:** **€250 total (€125/night, 2 nights, 2 adults)** — €0 due today, €250 charged on May 27
+- **Cancellation:** Free cancellation before **3:00 PM on June 4, 2026**
+- **Rating:** 4.5/5 (104 reviews)
+- **Check-in:** Tue Jun 9 from **3:00 PM** (lockbox, self check-in — instructions sent 48h before)
+- **Check-out:** Thu Jun 11 by **10:00 AM** (firm, confirmed by co-host Marina)
+- **Host availability:** Every day 10:00-20:00 via Airbnb chat
+- **⚠️ ID required upon arrival:** Send passport photos for both guests via Airbnb chat after arrival (Luxembourg legal requirement; missing docs → cancellation)
+- **House rules:** No parties, no smoking inside, no loud noise 22:00-08:00, only registered guests inside (penalty up to €1,000)
+- **Welcome supplies (first night only, not replenished):** 30ml shower gel/shampoo per person, 2 toilet rolls, 1 coffee capsule + 1 teabag per person, dish soap, sponge, kitchen towel. Plan to buy supplements locally.
+- **Check-out tasks:** Remove belongings, bag garbage and sort waste (plastic/paper/organic/glass), return key to lockbox, leave tidy
+- **Location:** Bonnevoie-Sud is a quiet residential area ~1.5-2 km southeast of Luxembourg Gare. Walkable + free tram/bus access to Gare and Ville Haute.
+- **Why this place:** Best value of researched options (€250 vs Hotel Perrin €435, vs alternative Airbnb €310). Hotel Simoncini was sold out for these dates. Airbnb works well in Luxembourg given the country's safety and free public transport.
+
 ### Getting Around Luxembourg
 - **ALL public transport is FREE** — buses, trams, trains (2nd class), funiculars
 - No tickets needed, just hop on
 - Use Mobiliteit.lu app for route planning
 - Tram runs from Central Station (Gare) to Kirchberg
 - City is compact and very walkable (upper + lower town connected by elevator)
+- From Bonnevoie to Gare: walk ~15-20 min, or 1-2 stops by free bus
 
 ### Day 4 (Tue Jun 9): Paris → Luxembourg + Afternoon Arrival
 *TGV INOUI 2815: Paris Gare de l'Est 10:40 → Luxembourg 12:51 (Ref: UQKH22)*
 
-| Time        | Activity                                  | Details                                                                                                                                                                                             |
-| ----------- | ----------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 10:40       | Depart Paris Gare de l'Est                | TGV INOUI 2815 direct to Luxembourg (2h11). Voiture 17, Places 774-775.                                                                                                                             |
-| 12:51       | Arrive Luxembourg Gare                    | Free tram/bus or 15-min walk to city center                                                                                                                                                         |
-| 13:00-14:00 | Lunch near Gare or Place d'Armes          | Arrive early enough for a proper sit-down lunch                                                                                                                                                     |
-| 14:00-15:00 | Check in hotel + Gromperekichelcher snack | City Centre or Gare area (mid-range, ~€130-200/night). Potato pancakes from a street vendor at Place d'Armes                                                                                        |
-| 16:00-17:30 | Chemin de la Corniche walk                | "Europe's Most Beautiful Balcony" — 600m rampart promenade with stunning views of Alzette Valley, Grund rooftops, and bridges. Free.                                                                |
-| 17:30-18:00 | Pfaffenthal Panoramic Elevator            | Free glass elevator (71m) down to Pfaffenthal valley — panoramic views                                                                                                                              |
-| 18:00-18:45 | Grund District stroll                     | Wander riverside cobblestone streets in the lower town                                                                                                                                              |
-| 19:00-20:30 | Dinner                                    | **Fu Lu Shou Inn** (Vietnamese/Asian, €€-€€€, 4.4/5) — pho, bo bun, spring rolls. Or local: try **Judd mat Gaardebounen** (national dish: smoked pork with broad beans) at a traditional restaurant |
-| 20:30-21:30 | Evening walk                              | Place Guillaume II & Place d'Armes lit up at night. Sunset ~21:30 in June.                                                                                                                          |
+| Time        | Activity                                | Details                                                                                                                                                                                             |
+| ----------- | --------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 10:40       | Depart Paris Gare de l'Est              | TGV INOUI 2815 direct to Luxembourg (2h11). Voiture 17, Places 774-775.                                                                                                                             |
+| 12:51       | Arrive Luxembourg Gare                  | Walk or free bus/tram to city center (15-20 min). Drop luggage at Gare lockers (~€5) or carry to lunch.                                                                                             |
+| 13:00-14:30 | Lunch near Place d'Armes                | Arrive early enough for proper sit-down lunch in old town (apartment check-in not until 15:00)                                                                                                      |
+| 14:30-15:00 | Bus/walk to apartment, check-in (15:00) | Bonnevoie apartment — self check-in via lockbox at 93 Rue Pierre Krier. Drop bags. Gromperekichelcher snack from Place d'Armes street vendor before/after.                                          |
+| 16:00-17:30 | Chemin de la Corniche walk              | "Europe's Most Beautiful Balcony" — 600m rampart promenade with stunning views of Alzette Valley, Grund rooftops, and bridges. Free.                                                                |
+| 17:30-18:00 | Pfaffenthal Panoramic Elevator          | Free glass elevator (71m) down to Pfaffenthal valley — panoramic views                                                                                                                              |
+| 18:00-18:45 | Grund District stroll                   | Wander riverside cobblestone streets in the lower town                                                                                                                                              |
+| 19:00-20:30 | Dinner                                  | **Fu Lu Shou Inn** (Vietnamese/Asian, €€-€€€, 4.4/5) — pho, bo bun, spring rolls. Or local: try **Judd mat Gaardebounen** (national dish: smoked pork with broad beans) at a traditional restaurant |
+| 20:30-21:30 | Evening walk                            | Place Guillaume II & Place d'Armes lit up at night. Sunset ~21:30 in June.                                                                                                                          |
 
-**Day 4 costs (2 pax):** Train from Paris ~€30-70, meals ~€50-70, hotel ~€130-200 = **~€210-340**
+**Day 4 costs (2 pax):** Train from Paris €108 BOOKED, meals ~€50-70, apartment €125 (Day 4 portion) = **~€283-303**
 
 ### Day 5 (Wed Jun 10): Luxembourg Morning + Belval University Visit with Friend
 *Morning sightseeing solo, then afternoon at Belval campus with friend*
@@ -320,7 +347,7 @@ Paris has one of the best Vietnamese food scenes outside Vietnam, centered in th
 | 19:00-20:30 | Farewell dinner with friend                            | **Schuman Restaurant** (European, €€-€€€) — steak tartare, shared plates, terrace. Or **Batucada** (Brazilian steakhouse, €€-€€€) for meat lovers.      |
 | 20:30-21:30 | Sunset from Corniche                                   | Return to Chemin de la Corniche for sunset views (~21:30 in June). Last Luxembourg evening.                                                             |
 
-**Day 5 costs (2 pax):** Casemates €16, meals ~€70-100, hotel ~€130-200 = **~€216-316**
+**Day 5 costs (2 pax):** Casemates €16, meals ~€70-100, apartment €125 (Day 5 portion) = **~€211-241**
 
 ### Luxembourg Food Highlights
 
@@ -353,24 +380,36 @@ Luxembourg has a solid Vietnamese food scene:
 
 ### Luxembourg Cost Estimate (2 persons, 2 nights)
 
-| Category                                              | Estimated Cost |
-| ----------------------------------------------------- | -------------- |
-| Accommodation (2 nights, mid-range hotel city center) | €260-400       |
-| Attractions (Casemates, MUDAM)                        | €30-45         |
-| Food (4 meals out + breakfasts + snacks)              | €130-180       |
-| Local transport                                       | €0 (free!)     |
-| **Luxembourg Total (2 pax)**                          | **€420-625**   |
+| Category                                                   | Estimated Cost |
+| ---------------------------------------------------------- | -------------- |
+| Accommodation (2 nights, Appartement à Bonnevoie — BOOKED) | **€250**       |
+| Attractions (Casemates, MUDAM)                             | €30-45         |
+| Food (4 meals out + breakfasts + snacks)                   | €130-180       |
+| Local transport                                            | €0 (free!)     |
+| **Luxembourg Total (2 pax)**                               | **€410-475**   |
 
 *References: [luxembourg-attractions-2026.md](references/luxembourg-attractions-2026.md), [luxembourg-food-2026.md](references/luxembourg-food-2026.md)*
 
 ## 6. Frankfurt (3 Nights: Thu Jun 11 – Sun Jun 14)
 
+### Accommodation: Citadines City Centre Frankfurt ✅ BOOKED
+- **Address**: Europa-Allee 23, Gallusviertel, 60327 Frankfurt | +49 69 9203850
+- **Booking.com confirmation**: **5126519788** | PIN **8038** (confidential)
+- **Room**: Classic Double Room (23 m²), 2 adults, with in-room safe ✅
+- **Total**: **€293.70** (€281.70 charged Jun 8 via PayPal; €12 city tax at property)
+- **Cancellation**: Free until **Jun 9, 2026 11:59 PM CEST**
+- **Check-in**: Thu Jun 11 from **3:00 PM** (24h front desk — drop bags earlier OK)
+- **Check-out**: Sun Jun 14 by **11:00 AM**
+- **Closest U-Bahn**: Güterplatz (200m, U9 line). Skyline Plaza mall directly opposite.
+- **Cashless property** since Jan 1, 2026.
+
 ### Getting Around Frankfurt
 - **Frankfurt Card (2-day)**: €21 — unlimited RMV transport + discounts at museums, restaurants, shops
 - **RMV Day Ticket**: €7.75/day if not using Frankfurt Card
 - Single metro/tram ticket: ~€3.00
-- From Hauptbahnhof to city center: walk ~15 min, or U-Bahn 1 stop to Willy-Brandt-Platz
-- To Sachsenhausen: U1/U2/U3/U8 or walk across Eiserner Steg bridge (~20 min from Römerberg)
+- **Hauptbahnhof → Citadines (Güterplatz)**: U9 ~4-5 min, or 15-20 min walk via Gutleutstraße (avoid Bahnhofsviertel side streets)
+- **Citadines → Altstadt (Dom/Römer)**: U9 ~8 min
+- To Sachsenhausen: U1/U2/U3/U8 from Willy-Brandt-Platz, or walk across Eiserner Steg bridge (~20 min from Römerberg)
 - **MuseumsuferTicket**: €21 for 2-day access to all 39 museums (excellent value if visiting 2+ museums)
 
 ### Day 6 (Thu Jun 11): Luxembourg → Frankfurt + Evening Exploring
@@ -379,16 +418,17 @@ Luxembourg has a solid Vietnamese food scene:
 | Time        | Activity                            | Details                                                                                                                                                                                                                                    |
 | ----------- | ----------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | 09:15       | Depart Luxembourg (Bus stop 101)    | Bus 82122 to Saarbrücken Hbf (1h20m), then TGV 9551 to Frankfurt(Main)Hbf (2h02m). **BOOKED** — DB order 582684496693.                                                                                                                     |
-| 13:00       | Arrive Frankfurt(Main)Hbf           | Walk or tram to hotel. Recommend staying near Römerberg or Sachsenhausen.                                                                                                                                                                  |
-| 14:00-14:30 | Check in hotel                      | Mid-range hotel in Altstadt or Sachsenhausen (~€100-160/night)                                                                                                                                                                             |
-| 14:30-15:00 | Lunch                               | **Kleinmarkthalle** (Hasengasse 5-7) — indoor food market. Try Frankfurter Würstchen, local cheeses, fresh bread. Budget ~€8-12/pp.                                                                                                        |
+| 13:00       | Arrive Frankfurt(Main)Hbf           | U9 from Hauptbahnhof → Güterplatz (4-5 min), 200m walk to Citadines.                                                                                                                                                                       |
+| 13:15-13:45 | Drop bags at Citadines              | 24h front desk holds luggage. Early check-in (13:00-14:00) requested but not guaranteed — confirm at desk.                                                                                                                                 |
+| 13:45-14:30 | Lunch at Skyline Plaza              | Mall directly across from Citadines — food court, supermarket, casual restaurants. ~€10-15/pp. *Or U9 to Dom/Römer (8 min) and lunch at Kleinmarkthalle if preferred.*                                                                     |
+| 14:30-15:00 | U9 to Altstadt (Dom/Römer station)  | ~8 min ride. If room ready early, drop extra bags first.                                                                                                                                                                                   |
 | 15:30-17:00 | Römerberg & Old Town                | Explore Frankfurt's historic center: Römer city hall (exterior), Justice Fountain, half-timbered Ostzeile houses, Paulskirche (cradle of German democracy, free).                                                                          |
 | 17:00-17:30 | Eiserner Steg bridge                | Walk across the 1869 iron footbridge — love locks, stunning skyline views. Free.                                                                                                                                                           |
 | 17:30-18:30 | Main Riverfront walk                | Stroll along the south bank (Museumsufer side) toward Sachsenhausen. River views, cafés, street performers.                                                                                                                                |
 | 19:00-21:00 | Apple wine evening in Sachsenhausen | First taste of Frankfurt's signature experience. **Zum Gemalten Haus** (Schweizer Str. 67) — iconic historic tavern. Order: Apfelwein in a Bembel (pitcher), **Handkäse mit Musik**, **Frankfurter Rippchen** with sauerkraut. ~€15-25/pp. |
 | 21:00-21:30 | Evening walk                        | Sachsenhausen cobblestone streets at dusk. Sunset ~21:30 in June.                                                                                                                                                                          |
 
-**Day 6 costs (2 pax):** Train from Luxembourg ~€50-80, meals ~€50-75, hotel ~€100-160 = **~€200-315**
+**Day 6 costs (2 pax):** Train from Luxembourg €39.98 BOOKED, meals ~€50-75, hotel €98 (Citadines, 1 of 3 nights, BOOKED) = **~€188-213**
 
 ### Day 7 (Fri Jun 12): Museums, Culture & Riverside
 *Full day sightseeing — the big museum & culture day*
@@ -406,7 +446,7 @@ Luxembourg has a solid Vietnamese food scene:
 | 19:00-20:30 | Dinner                             | **Apfelwein Wagner** (Schweizer Str. 71) — traditional tavern, excellent Grüne Soße with schnitzel and boiled eggs. Pair with Apfelwein. ~€15-25/pp.                                                                                          |
 | 20:30-21:30 | Sunset at Eiserner Steg            | Return to the bridge for golden hour skyline views (~21:30 sunset in June). Walk along Mainkai.                                                                                                                                               |
 
-**Day 7 costs (2 pax):** Städel €32, Senckenberg €24, Palmengarten ~€14, Main Tower €18, meals ~€70-100, hotel ~€100-160 = **~€258-348**
+**Day 7 costs (2 pax):** Städel €32, Senckenberg €24, Palmengarten ~€14, Main Tower €18, meals ~€70-100, hotel €98 (Citadines BOOKED) = **~€256-286**
 
 ### Day 8 (Sat Jun 13): Sachsenhausen Deep Dive & Vietnamese Food
 *Full day — last full day before departure Sunday*
@@ -424,7 +464,7 @@ Luxembourg has a solid Vietnamese food scene:
 | 19:00-20:30 | Farewell dinner                   | **Fichtekränzi** (Wallstr. 5) — cozy Hessian tavern, authentic atmosphere. Order a full Hessian spread: Rippchen, Grüne Soße, Handkäse, all with apple wine. ~€18-25/pp.     |
 | 20:30-21:30 | Last evening walk                 | Main riverfront → Eiserner Steg at sunset. Pack for tomorrow's departure.                                                                                                    |
 
-**Day 8 costs (2 pax):** Goethe House ~€20, meals ~€80-120, drinks ~€20-30, hotel ~€100-160 = **~€220-330**
+**Day 8 costs (2 pax):** Goethe House ~€20, meals ~€80-120, drinks ~€20-30, hotel €98 (Citadines BOOKED) = **~€218-268**
 
 ### Day 9 (Sun Jun 14): Morning Walk & Departure
 *Depart Frankfurt 13:08, arrive Breda ~17:15-17:30 (well before 20:00 deadline)*
@@ -472,11 +512,11 @@ Frankfurt has a solid Vietnamese scene:
 
 | Category                                                                  | Estimated Cost |
 | ------------------------------------------------------------------------- | -------------- |
-| Accommodation (3 nights, mid-range hotel Altstadt/Sachsenhausen)          | €300-480       |
+| Accommodation (Citadines City Centre Frankfurt — **BOOKED**)              | **€293.70**    |
 | Attractions (Städel, Senckenberg, Palmengarten, Main Tower, Goethe House) | €130-150       |
 | Food (7 meals out + breakfasts + market snacks)                           | €230-340       |
 | Local transport (Frankfurt Card 2-day + day ticket)                       | €30-40         |
-| **Frankfurt Total (2 pax)**                                               | **€690-1,010** |
+| **Frankfurt Total (2 pax)**                                               | **€684-824**   |
 
 *References: [frankfurt-attractions-2026.md](references/frankfurt-attractions-2026.md), [frankfurt-food-2026.md](references/frankfurt-food-2026.md)*
 
@@ -485,47 +525,48 @@ Frankfurt has a solid Vietnamese scene:
 This section consolidates the entire 9-day trip into one unified view. For full details on each activity, see the city-specific sections above.
 
 ### Day 1 — Sat Jun 6: Breda → Paris (Arrival + Eiffel Tower)
-| Time        | Activity                                              | Location                |
-| ----------- | ----------------------------------------------------- | ----------------------- |
-| 08:42       | Depart Breda (EuroCity → Eurostar, DNR: GTRTJBC)      | Breda → Antwerp → Paris |
-| 11:35       | Arrive Paris Gare du Nord                             | Paris                   |
-| 11:35-12:15 | Uber to Hôtel Le Cercle Tour Eiffel                   | Paris                   |
-| 12:15-13:00 | Check in Le Cercle Tour Eiffel, settle in             | Paris 7th               |
-| 13:00-14:00 | Lunch at Chez Gladines                                | Paris 7th               |
-| 15:00-17:00 | Eiffel Tower (pre-booked timed tickets)               | Paris 7th               |
-| 17:00-18:30 | Champs de Mars → Trocadero (iconic photo spot)        | Paris 7th/16th          |
-| 19:00-20:30 | Dinner at Le Recamier                                 | Paris 7th               |
-| 20:30-22:00 | Seine sunset walk (Quai d'Orsay → Pont Alexandre III) | Paris 7th               |
+| Time        | Activity                                                          | Location                |
+| ----------- | ----------------------------------------------------------------- | ----------------------- |
+| 08:42       | Depart Breda (EuroCity → Eurostar, DNR: GTRTJBC)                  | Breda → Antwerp → Paris |
+| 11:35       | Arrive Paris Gare du Nord                                         | Paris                   |
+| 11:35-12:30 | Uber to Hotel le Relais Saint Charles (Trip.com 1658111551817085) | Paris 15th              |
+| 12:30-14:30 | Drop bags + lunch nearby (Rue du Commerce / Rue Cler)             | Paris 15th              |
+| 14:30-14:50 | Check in (€150 deposit), settle into Courtyard View               | Paris 15th              |
+| 14:50-15:00 | Walk to Eiffel Tower (~10-12 min)                                 | Paris 15th → 7th        |
+| 15:00-17:00 | Eiffel Tower (pre-booked timed tickets)                           | Paris 7th               |
+| 17:00-18:30 | Champs de Mars → Trocadero (iconic photo spot)                    | Paris 7th/16th          |
+| 19:00-20:30 | Dinner at Le Recamier                                             | Paris 7th               |
+| 20:30-22:00 | Seine sunset walk (Quai d'Orsay → Pont Alexandre III)             | Paris 7th               |
 
 ### Day 2 — Sun Jun 7: Paris (**Guided Tour** — Louvre, Montmartre & Seine Cruise)
-| Time        | Activity                                                     | Location      |
-| ----------- | ------------------------------------------------------------ | ------------- |
-| 08:30-09:00 | Breakfast (boulangerie)                                      | Paris 7th     |
-| ~09:00      | Hotel pickup (guided tour, max 6 people)                     | Paris 7th     |
-| 09:00-11:00 | Montmartre & Sacré-Cœur (guided walk)                        | Paris 18th    |
-| 11:00-13:00 | Louvre Museum (skip-the-line, live guide)                    | Paris 1st     |
-| 13:00-14:00 | Lunch break (Bouillon Racine or near Louvre)                 | Paris 1st/5th |
-| 14:00-15:30 | Île de la Cité & Notre-Dame area (guided walk)               | Paris 4th     |
-| 15:30-16:30 | Seine river cruise (included)                                | Paris         |
-| ~17:00      | Hotel drop-off                                               | Paris 7th     |
-| 19:00-20:30 | Dinner (local bistro near hotel)                             | Paris 7th     |
-| 20:30-21:30 | Evening walk: Uber to Palais Garnier, Uber back **OPTIONAL** | Paris 9th     |
+| Time        | Activity                                                     | Location          |
+| ----------- | ------------------------------------------------------------ | ----------------- |
+| 08:00-08:30 | Breakfast (boulangerie)                                      | Paris 15th        |
+| 08:00-08:30 | Uber/metro to Abbesses for tour meeting                      | Paris 15th → 18th |
+| 08:45       | Tour starts at Abbesses                                      | Paris 18th        |
+| 09:00-10:30 | Montmartre & Sacré-Cœur (guided walk)                        | Paris 18th        |
+| 11:00-12:00 | Île de la Cité & Notre-Dame area (guided walk)               | Paris 4th         |
+| 12:30-13:30 | Lunch break (Bouillon Racine or near Louvre)                 | Paris 1st/5th     |
+| 13:30-15:30 | Louvre Museum (skip-the-line, live guide)                    | Paris 1st         |
+| ~17:00      | Uber back to hotel (Bd de Grenelle, ~€15-18)                 | Paris 15th        |
+| 19:00-20:30 | Dinner (local bistro near hotel)                             | Paris 15th        |
+| 20:30-21:30 | Evening walk: Uber to Palais Garnier, Uber back **OPTIONAL** | Paris 9th         |
 
 ### Day 3 — Mon Jun 8: Paris (Le Marais, Vietnamese Food & Arc de Triomphe — **Uber, no metro**)
-| Time        | Activity                                                    | Location         |
-| ----------- | ----------------------------------------------------------- | ---------------- |
-| 09:00-09:30 | Breakfast (boulangerie)                                     | Paris 7th        |
-| 09:30       | Uber to Le Marais (~€12)                                    | Paris 7th → 4th  |
-| 09:45-11:30 | Le Marais walk (Place des Vosges)                           | Paris 3rd/4th    |
-| 11:30-12:30 | Lunch at L'As du Falafel                                    | Paris 4th        |
-| 12:45       | Uber to Champs-Élysées (~€12)                               | Paris 4th → 8th  |
-| 13:00-15:30 | Champs-Élysées walk **DROPPABLE** → Arc de Triomphe rooftop | Paris 8th        |
-| 15:45       | Uber to 13th arr. (~€15)                                    | Paris 8th → 13th |
-| 16:00-17:30 | Vietnamese food in 13th arr. (Pho Tai)                      | Paris 13th       |
-| 17:45       | Uber to Jardin du Luxembourg (~€10)                         | Paris 13th → 6th |
-| 18:00-19:00 | Jardin du Luxembourg                                        | Paris 6th        |
-| 19:30-21:00 | Farewell dinner at Le Bouillon Chartier (~10 min walk)      | Paris 10th       |
-| 21:00-22:00 | Evening Seine stroll, Uber back to hotel **OPTIONAL**       | Paris 1st/4th    |
+| Time        | Activity                                                        | Location         |
+| ----------- | --------------------------------------------------------------- | ---------------- |
+| 09:00-09:30 | Breakfast (boulangerie)                                         | Paris 15th       |
+| 09:30       | Uber to Le Marais (~€15-18)                                     | Paris 15th → 4th |
+| 09:45-11:30 | Le Marais walk (Place des Vosges)                               | Paris 3rd/4th    |
+| 11:30-12:30 | Lunch at L'As du Falafel                                        | Paris 4th        |
+| 12:45       | Uber to Champs-Élysées (~€12)                                   | Paris 4th → 8th  |
+| 13:00-15:30 | Champs-Élysées walk **DROPPABLE** → Arc de Triomphe rooftop     | Paris 8th        |
+| 15:45       | Uber to 13th arr. (~€15)                                        | Paris 8th → 13th |
+| 16:00-17:30 | Vietnamese food in 13th arr. (Pho Tai)                          | Paris 13th       |
+| 17:45       | Uber to Jardin du Luxembourg (~€10)                             | Paris 13th → 6th |
+| 18:00-19:00 | Jardin du Luxembourg                                            | Paris 6th        |
+| 19:30-21:00 | Farewell dinner at Le Bouillon Chartier (~10 min walk)          | Paris 10th       |
+| 21:00-22:00 | Evening Seine stroll, Uber back to hotel (~€15-18) **OPTIONAL** | Paris 1st/4th    |
 
 ### Day 4 — Tue Jun 9: Paris → Luxembourg City (Travel + Evening Exploring)
 | Time        | Activity                                                            | Location               |
@@ -534,8 +575,8 @@ This section consolidates the entire 9-day trip into one unified view. For full 
 | 09:45-10:20 | Walk to Gare de l'Est (or quick Canal Saint-Martin stroll en route) | Paris 10th             |
 | 10:40       | Depart Paris Gare de l'Est (TGV INOUI 2815 direct, Ref: UQKH22)     | Paris → Luxembourg     |
 | 12:51       | Arrive Luxembourg Gare                                              | Luxembourg             |
-| 13:00-14:00 | Lunch near Gare or Place d'Armes                                    | Luxembourg Centre      |
-| 14:00-15:00 | Check in hotel + Gromperekichelcher snack                           | Luxembourg Centre      |
+| 13:00-14:30 | Lunch near Place d'Armes (apartment check-in not until 15:00)       | Luxembourg Centre      |
+| 14:30-15:00 | Bus/walk to Bonnevoie apartment, self check-in via lockbox at 15:00 | Luxembourg Bonnevoie   |
 | 16:00-17:30 | Chemin de la Corniche ("Europe's Most Beautiful Balcony")           | Luxembourg Old Town    |
 | 17:30-18:00 | Pfaffenthal Panoramic Elevator                                      | Luxembourg Pfaffenthal |
 | 18:00-18:45 | Grund District stroll (lower town riverside)                        | Luxembourg Grund       |
@@ -558,18 +599,18 @@ This section consolidates the entire 9-day trip into one unified view. For full 
 | 20:30-21:30 | Sunset from Chemin de la Corniche                      | Luxembourg Old Town   |
 
 ### Day 6 — Thu Jun 11: Luxembourg → Frankfurt (Travel + Römerberg & Apple Wine)
-| Time        | Activity                                             | Location                |
-| ----------- | ---------------------------------------------------- | ----------------------- |
-| 08:00-09:00 | Breakfast, pack, check out                           | Luxembourg              |
-| 09:15       | Depart Luxembourg (Bus 82122 → TGV 9551, 1 transfer) | Luxembourg → Frankfurt  |
-| 13:00       | Arrive Frankfurt(Main)Hbf                            | Frankfurt               |
-| 14:00-14:30 | Check in hotel (Altstadt or Sachsenhausen)           | Frankfurt               |
-| 14:30-15:00 | Lunch at Kleinmarkthalle (indoor food market)        | Frankfurt Altstadt      |
-| 15:30-17:00 | Römerberg & Old Town (Römer, Paulskirche)            | Frankfurt Altstadt      |
-| 17:00-17:30 | Eiserner Steg bridge (skyline views)                 | Frankfurt Altstadt      |
-| 17:30-18:30 | Main Riverfront walk (south bank)                    | Frankfurt Sachsenhausen |
-| 19:00-21:00 | Apple wine evening at Zum Gemalten Haus              | Frankfurt Sachsenhausen |
-| 21:00-21:30 | Evening walk in Sachsenhausen                        | Frankfurt Sachsenhausen |
+| Time        | Activity                                                    | Location                |
+| ----------- | ----------------------------------------------------------- | ----------------------- |
+| 08:00-09:00 | Breakfast, pack, check out                                  | Luxembourg              |
+| 09:15       | Depart Luxembourg (Bus 82122 → TGV 9551, 1 transfer)        | Luxembourg → Frankfurt  |
+| 13:00       | Arrive Frankfurt(Main)Hbf                                   | Frankfurt               |
+| 13:15-13:45 | U9 to Güterplatz, drop bags at Citadines (conf. 5126519788) | Frankfurt Europaviertel |
+| 13:45-14:30 | Lunch at Skyline Plaza (or U9 to Kleinmarkthalle)           | Frankfurt Europaviertel |
+| 15:30-17:00 | Römerberg & Old Town (Römer, Paulskirche)                   | Frankfurt Altstadt      |
+| 17:00-17:30 | Eiserner Steg bridge (skyline views)                        | Frankfurt Altstadt      |
+| 17:30-18:30 | Main Riverfront walk (south bank)                           | Frankfurt Sachsenhausen |
+| 19:00-21:00 | Apple wine evening at Zum Gemalten Haus                     | Frankfurt Sachsenhausen |
+| 21:00-21:30 | Evening walk in Sachsenhausen                               | Frankfurt Sachsenhausen |
 
 ### Day 7 — Fri Jun 12: Frankfurt (Museums, Culture & Riverside)
 | Time        | Activity                                        | Location                |
@@ -637,10 +678,10 @@ This section consolidates the entire 9-day trip into one unified view. For full 
 | Category                     | Low Estimate | High Estimate | Notes                                                                                                                                      |
 | ---------------------------- | ------------ | ------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
 | **Inter-city Transport**     | €240         | €420          | 4 train legs (€432.76 booked: Eurostar €176.80 + TGV €108 + Lux→Frankfurt €39.98 + Frankfurt→Venlo €107.98; Venlo→Breda free with NS card) |
-| **Accommodation (8 nights)** | €890         | €1,270        | Le Cercle Tour Eiffel (Paris) + mid-range (Lux, Frankfurt)                                                                                 |
-| — Paris (3 nights)           | €330         | €390          | Hôtel Le Cercle Tour Eiffel, ~€110-130/night                                                                                               |
-| — Luxembourg (2 nights)      | €260         | €400          | City centre, 3-star                                                                                                                        |
-| — Frankfurt (3 nights)       | €300         | €480          | Altstadt or Sachsenhausen                                                                                                                  |
+| **Accommodation (8 nights)** | €1,184.58    | €1,184.58     | All 3 cities BOOKED — fixed total                                                                                                          |
+| — Paris (3 nights)           | €640.58      | €640.58       | **Hotel le Relais Saint Charles — BOOKED** (€640.58 total, NON-REFUNDABLE, Trip.com 1658111551817085, paid PayPal)                         |
+| — Luxembourg (2 nights)      | €250         | €250          | **Appartement à Bonnevoie (Airbnb) — BOOKED** (€250 total, free cancel before Jun 4 3PM, code HMY5YR3QC3)                                  |
+| — Frankfurt (3 nights)       | €294         | €294          | **Citadines City Centre Frankfurt — BOOKED** (€293.70 total, free cancel before Jun 9 11:59 PM, conf. 5126519788)                          |
 | **Attractions & Museums**    | €360         | €415          | All ticketed sights across 3 cities                                                                                                        |
 | — Paris                      | €219         | €235          | Eiffel Tower (2nd fl + champagne), guided tour (Louvre+Montmartre), Arc                                                                    |
 | — Luxembourg                 | €30          | €45           | Casemates du Bock, MUDAM                                                                                                                   |
@@ -650,7 +691,7 @@ This section consolidates the entire 9-day trip into one unified view. For full 
 | — Luxembourg (2 days)        | €130         | €180          | 4 main meals + breakfasts                                                                                                                  |
 | — Frankfurt (3.5 days)       | €230         | €340          | 7 main meals + breakfasts + market snacks                                                                                                  |
 | **Local Transport**          | €90          | €120          | Metro/bus/tram within cities                                                                                                               |
-| — Paris                      | €60          | €80           | Uber rides (no metro) — hotel walkable to Eiffel Tower                                                                                     |
+| — Paris                      | €90          | €110          | Uber rides (no metro) — hotel in 15th arr., longer cross-city rides                                                                        |
 | — Luxembourg                 | €0           | €0            | Free public transport!                                                                                                                     |
 | — Frankfurt                  | €30          | €40           | Frankfurt Card 2-day + day ticket                                                                                                          |
 | **Miscellaneous**            | €50          | €100          | Souvenirs, tips, SIM data, unexpected costs                                                                                                |
@@ -659,16 +700,18 @@ This section consolidates the entire 9-day trip into one unified view. For full 
 
 | Scenario                                   | Total (2 persons) | Per Person |
 | ------------------------------------------ | ----------------- | ---------- |
-| **Budget** (early booking, cheaper meals)  | **€2,220**        | **€1,110** |
-| **Mid-range** (comfortable, some splurges) | **€2,610**        | **€1,305** |
-| **Upper** (mid-range hotels, full dining)  | **€3,145**        | **€1,573** |
+| **Budget** (early booking, cheaper meals)  | **€2,545**        | **€1,272** |
+| **Mid-range** (comfortable, some splurges) | **€2,705**        | **€1,352** |
+| **Upper** (mid-range hotels, full dining)  | **€3,090**        | **€1,545** |
+
+*Updated 2026-05-05: All 8 nights of accommodation BOOKED (€1,184.58 total). Paris €640.58 (+€251-311 vs initial estimate; rebooked to Hotel le Relais Saint Charles via Trip.com after PayPal-payment slip on the original ibis booking — saved €22 vs ibis and €164 vs Booking.com listing for the same room). Luxembourg €250 (-€10-150 vs estimate). Frankfurt Citadines €294 (-€6 to -€186 vs estimate). Paris Uber bumped €30 for longer rides from 15th arr.*
 
 ### Cost Per Day
 
 | Metric                  | Budget | Mid-range | Upper |
 | ----------------------- | ------ | --------- | ----- |
-| Per day (2 pax, 9 days) | €247   | €290      | €350  |
-| Per person per day      | €123   | €145      | €175  |
+| Per day (2 pax, 9 days) | €283   | €301      | €343  |
+| Per person per day      | €141   | €150      | €172  |
 
 ### Money-Saving Tips
 1. **Book trains early** — Thalys/TGV and ICE offer advance fares 50-70% cheaper than walk-up prices
@@ -767,16 +810,17 @@ Eiffel Tower 2nd floor + champagne tickets purchased (2 adults, €89 total). No
 
 > **Today is April 12, 2026. Several booking windows are now critical — 55 days until departure!**
 
-| Priority         | Action                                    | Deadline                                  | Status                                                                                                       |
-| ---------------- | ----------------------------------------- | ----------------------------------------- | ------------------------------------------------------------------------------------------------------------ |
-| ✅ **DONE**       | Holiday request (Jun 6–14) approved at work | Before booking non-refundable items     | **APPROVED** — confirmed 2026-04-29                                                                          |
-| ✅ **DONE**       | Book Eiffel Tower timed tickets           | Opened ~Apr 7 (60 days ahead)             | **BOOKED** — 2nd floor + champagne, 2 adults, €89 total. ticket.toureiffel.paris                             |
-| ✅ **DONE**       | Book Eurostar Breda→Paris (via Rotterdam) | Best fares disappear 2+ months out        | **BOOKED** — 08:42 Breda → 11:35 Paris, 2 adults, €176.80. NS Int'l DNR: GTRTJBC                             |
-| ✅ **DONE**       | Book Paris guided tour                    | ~~June Sundays sell out fast~~ **BOOKED** | **BOOKED** — TheTourGuy.com, Sun Jun 7, 8:45 AM, 2 adults, $363.56 (~€336). Order #1094999                   |
-| ✅ **DONE**       | Book TGV Paris→Luxembourg                 | ~~SNCF advance fares~~ **BOOKED**         | **BOOKED** — TGV INOUI 2815, 10:40→12:51, 2 adults, €108. SNCF Ref: UQKH22                                   |
-| ✅ **DONE**       | Book Luxembourg→Frankfurt                 | ~~DB advance fares~~ **BOOKED**           | **BOOKED** — Bus+TGV, 09:15→13:00, 2 adults, €39.98. DB order 582684496693                                   |
-| 🟡 **This month** | Book hotels (all 3 cities)                | June is peak season                       | **Paris: Hôtel Le Cercle Tour Eiffel SELECTED** — book on booking.com. Lux + Frankfurt: book by end of April |
-| 🟡 **This month** | Buy travel insurance                      | Before booking non-refundable items       | Compare policies by end of April                                                                             |
-| 🟢 **May**        | Book Arc de Triomphe rooftop tickets      | 2-4 weeks ahead                           | Book ~mid-May                                                                                                |
+| Priority   | Action                                      | Deadline                                  | Status                                                                                                                                                                                                                                          |
+| ---------- | ------------------------------------------- | ----------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| ✅ **DONE** | Holiday request (Jun 6–14) approved at work | Before booking non-refundable items       | **APPROVED** — confirmed 2026-04-29                                                                                                                                                                                                             |
+| ✅ **DONE** | Book Eiffel Tower timed tickets             | Opened ~Apr 7 (60 days ahead)             | **BOOKED** — 2nd floor + champagne, 2 adults, €89 total. ticket.toureiffel.paris                                                                                                                                                                |
+| ✅ **DONE** | Book Eurostar Breda→Paris (via Rotterdam)   | Best fares disappear 2+ months out        | **BOOKED** — 08:42 Breda → 11:35 Paris, 2 adults, €176.80. NS Int'l DNR: GTRTJBC                                                                                                                                                                |
+| ✅ **DONE** | Book Paris guided tour                      | ~~June Sundays sell out fast~~ **BOOKED** | **BOOKED** — TheTourGuy.com, Sun Jun 7, 8:45 AM, 2 adults, $363.56 (~€336). Order #1094999                                                                                                                                                      |
+| ✅ **DONE** | Book TGV Paris→Luxembourg                   | ~~SNCF advance fares~~ **BOOKED**         | **BOOKED** — TGV INOUI 2815, 10:40→12:51, 2 adults, €108. SNCF Ref: UQKH22                                                                                                                                                                      |
+| ✅ **DONE** | Book Luxembourg→Frankfurt                   | ~~DB advance fares~~ **BOOKED**           | **BOOKED** — Bus+TGV, 09:15→13:00, 2 adults, €39.98. DB order 582684496693                                                                                                                                                                      |
+| ✅ **DONE** | Book Paris hotel                            | June is peak season                       | **BOOKED** — Hotel le Relais Saint Charles - Eiffel Tower Paris, Jun 6-9, 2 adults, €640.58 total (€589.88 paid PayPal + €50.70 city tax). Trip.com 1658111551817085, PIN 4760. **Non-refundable.** (Replaced cancelled ibis Cambronne booking) |
+| ✅ **DONE** | Book Luxembourg accommodation (Jun 9-11)    | June is peak season                       | **BOOKED** — Appartement à Bonnevoie (Airbnb), Jun 9-11, 2 adults, €250 total. Code HMY5YR3QC3 (free cancel before Jun 4 3PM)                                                                                                                   |
+| ✅ **DONE** | Book Frankfurt hotel (3 nights, Jun 11-14)  | June is peak season                       | **BOOKED** — Citadines City Centre Frankfurt, Jun 11-14, 2 adults, €293.70 total. Booking.com conf. 5126519788, PIN 8038 (free cancel until Jun 9 11:59 PM)                                                                                     |
+| 🟢 **May**  | Book Arc de Triomphe rooftop tickets        | 2-4 weeks ahead                           | Book ~mid-May. Note: actual price €22/pp in June peak (was budgeted €13-16/pp).                                                                                                                                                                 |
 
 *Reference: [practical-info-2026.md](references/practical-info-2026.md)*
