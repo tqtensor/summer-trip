@@ -675,26 +675,27 @@ This section consolidates the entire 9-day trip into one unified view. For full 
 
 ### Cost by Category (2 persons)
 
-| Category                     | Low Estimate | High Estimate | Notes                                                                                                                                      |
-| ---------------------------- | ------------ | ------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
-| **Inter-city Transport**     | €240         | €420          | 4 train legs (€432.76 booked: Eurostar €176.80 + TGV €108 + Lux→Frankfurt €39.98 + Frankfurt→Venlo €107.98; Venlo→Breda free with NS card) |
-| **Accommodation (8 nights)** | €1,184.58    | €1,184.58     | All 3 cities BOOKED — fixed total                                                                                                          |
-| — Paris (3 nights)           | €640.58      | €640.58       | **Hotel le Relais Saint Charles — BOOKED** (€640.58 total, NON-REFUNDABLE, Trip.com 1658111551817085, paid PayPal)                         |
-| — Luxembourg (2 nights)      | €250         | €250          | **Appartement à Bonnevoie (Airbnb) — BOOKED** (€250 total, free cancel before Jun 4 3PM, code HMY5YR3QC3)                                  |
-| — Frankfurt (3 nights)       | €294         | €294          | **Citadines City Centre Frankfurt — BOOKED** (€293.70 total, free cancel before Jun 9 11:59 PM, conf. 5126519788)                          |
-| **Attractions & Museums**    | €360         | €415          | All ticketed sights across 3 cities                                                                                                        |
-| — Paris                      | €219         | €235          | Eiffel Tower (2nd fl + champagne), guided tour (Louvre+Montmartre), Arc                                                                    |
-| — Luxembourg                 | €30          | €45           | Casemates du Bock, MUDAM                                                                                                                   |
-| — Frankfurt                  | €130         | €150          | Städel, Senckenberg, Palmengarten, Main Tower, Goethe House                                                                                |
-| **Food & Drinks**            | €590         | €820          | All meals, breakfasts, snacks, drinks                                                                                                      |
-| — Paris (3 days)             | €230         | €300          | 6 main meals + breakfasts                                                                                                                  |
-| — Luxembourg (2 days)        | €130         | €180          | 4 main meals + breakfasts                                                                                                                  |
-| — Frankfurt (3.5 days)       | €230         | €340          | 7 main meals + breakfasts + market snacks                                                                                                  |
-| **Local Transport**          | €90          | €120          | Metro/bus/tram within cities                                                                                                               |
-| — Paris                      | €90          | €110          | Uber rides (no metro) — hotel in 15th arr., longer cross-city rides                                                                        |
-| — Luxembourg                 | €0           | €0            | Free public transport!                                                                                                                     |
-| — Frankfurt                  | €30          | €40           | Frankfurt Card 2-day + day ticket                                                                                                          |
-| **Miscellaneous**            | €50          | €100          | Souvenirs, tips, SIM data, unexpected costs                                                                                                |
+| Category                     | Low Estimate | High Estimate | Notes                                                                                                                                       |
+| ---------------------------- | ------------ | ------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Inter-city Transport**     | €240         | €420          | 4 train legs (€432.76 booked: Eurostar €176.80 + TGV €108 + Lux→Frankfurt €39.98 + Frankfurt→Venlo €107.98; Venlo→Breda free with NS card)  |
+| **Accommodation (8 nights)** | €1,184.58    | €1,184.58     | All 3 cities BOOKED — fixed total                                                                                                           |
+| — Paris (3 nights)           | €640.58      | €640.58       | **Hotel le Relais Saint Charles — BOOKED** (€640.58 total, NON-REFUNDABLE, Trip.com 1658111551817085, paid PayPal)                          |
+| — Luxembourg (2 nights)      | €250         | €250          | **Appartement à Bonnevoie (Airbnb) — BOOKED** (€250 total, free cancel before Jun 4 3PM, code HMY5YR3QC3)                                   |
+| — Frankfurt (3 nights)       | €294         | €294          | **Citadines City Centre Frankfurt — BOOKED** (€293.70 total, free cancel before Jun 9 11:59 PM, conf. 5126519788)                           |
+| **Attractions & Museums**    | €360         | €415          | All ticketed sights across 3 cities                                                                                                         |
+| — Paris                      | €219         | €235          | Eiffel Tower (2nd fl + champagne), guided tour (Louvre+Montmartre), Arc                                                                     |
+| — Luxembourg                 | €30          | €45           | Casemates du Bock, MUDAM                                                                                                                    |
+| — Frankfurt                  | €130         | €150          | Städel, Senckenberg, Palmengarten, Main Tower, Goethe House                                                                                 |
+| **Food & Drinks**            | €590         | €820          | All meals, breakfasts, snacks, drinks                                                                                                       |
+| — Paris (3 days)             | €230         | €300          | 6 main meals + breakfasts                                                                                                                   |
+| — Luxembourg (2 days)        | €130         | €180          | 4 main meals + breakfasts                                                                                                                   |
+| — Frankfurt (3.5 days)       | €230         | €340          | 7 main meals + breakfasts + market snacks                                                                                                   |
+| **Local Transport**          | €90          | €120          | Metro/bus/tram within cities                                                                                                                |
+| — Paris                      | €90          | €110          | Uber rides (no metro) — hotel in 15th arr., longer cross-city rides                                                                         |
+| — Luxembourg                 | €0           | €0            | Free public transport!                                                                                                                      |
+| — Frankfurt                  | €30          | €40           | Frankfurt Card 2-day + day ticket                                                                                                           |
+| **Travel Insurance**         | €37.26       | €37.26        | **BOOKED** — Allianz Assistance Kortlopende Uitgebreid (205) via Independer, polis QNLT19YPO139 (2 adults, 9 days, Europe, MacBook covered) |
+| **Miscellaneous**            | €50          | €100          | Souvenirs, tips, SIM data, unexpected costs                                                                                                 |
 
 ### Grand Total
 
@@ -774,7 +775,7 @@ All cities enjoy ~16 hours of daylight. Expect warm days and cool evenings. Rain
 - Valid passport or Dutch residence permit (verblijfsvergunning)
 - EU travel within Schengen — no border checks expected
 - European Health Insurance Card (EHIC/zorgpas) for medical emergencies
-- **Travel insurance** — buy a policy covering trip cancellation, medical emergencies, and theft (especially important when carrying MacBook). Compare options on independer.nl or poliswijzer.nl. Add to booking action items.
+- **Travel insurance** — ✅ **BOOKED**: Allianz Assistance Kortlopende Reisverzekering Uitgebreid (205) via Independer.nl. Polisnummer **QNLT19YPO139**. €37.26 total (2 adults, 9 days, Europe). Includes baggage (€3,500 cap covers MacBook), medical (€0 deductible, full abroad), SOS, rechtsbijstand, repatriation. Annulering skipped (Paris hotel already non-refundable). Alarm center: **0031 20 592 9292**.
 
 ## 10. Backup Plans & Contingencies
 
@@ -821,6 +822,7 @@ Eiffel Tower 2nd floor + champagne tickets purchased (2 adults, €89 total). No
 | ✅ **DONE** | Book Paris hotel                            | June is peak season                       | **BOOKED** — Hotel le Relais Saint Charles - Eiffel Tower Paris, Jun 6-9, 2 adults, €640.58 total (€589.88 paid PayPal + €50.70 city tax). Trip.com 1658111551817085, PIN 4760. **Non-refundable.** (Replaced cancelled ibis Cambronne booking) |
 | ✅ **DONE** | Book Luxembourg accommodation (Jun 9-11)    | June is peak season                       | **BOOKED** — Appartement à Bonnevoie (Airbnb), Jun 9-11, 2 adults, €250 total. Code HMY5YR3QC3 (free cancel before Jun 4 3PM)                                                                                                                   |
 | ✅ **DONE** | Book Frankfurt hotel (3 nights, Jun 11-14)  | June is peak season                       | **BOOKED** — Citadines City Centre Frankfurt, Jun 11-14, 2 adults, €293.70 total. Booking.com conf. 5126519788, PIN 8038 (free cancel until Jun 9 11:59 PM)                                                                                     |
+| ✅ **DONE** | Book travel insurance                       | Before departure                          | **BOOKED** — Allianz Assistance Kortlopende Uitgebreid (205) via Independer.nl, polis **QNLT19YPO139**, 2 adults, 9 days, Europe, €37.26 total. Baggage (€3,500 cap, MacBook covered) + medical + SOS. Annulering skipped.                      |
 | 🟢 **May**  | Book Arc de Triomphe rooftop tickets        | 2-4 weeks ahead                           | Book ~mid-May. Note: actual price €22/pp in June peak (was budgeted €13-16/pp).                                                                                                                                                                 |
 
 *Reference: [practical-info-2026.md](references/practical-info-2026.md)*

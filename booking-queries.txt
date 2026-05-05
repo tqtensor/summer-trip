@@ -136,9 +136,50 @@ Property amenities: in-room safe ✅ (for MacBook), AC, soundproof, free WiFi, 2
 Note: Motel One Frankfurt-Römer (original top pick) sold out for these dates. Numa Frankfurt Blau in Bahnhofsviertel rejected — listing's own reviews confirm open drug/homeless scene; Perplexity confirmed Bahnhofsviertel is Frankfurt's worst-rated tourist district 2025-2026. Citadines in Europaviertel/Gallusviertel is a separate, safer redevelopment district. Highest rating + cheapest free-cancel option (€294 vs €388-447 nearby alternatives). Trade-off: 30 min walk to Römerberg vs U9 8 min — fine since itinerary uses U-Bahn anyway.
 
 
-🟡 10. TRAVEL INSURANCE
------------------------
-Best travel insurance for 2 Dutch residents traveling within EU (France, Luxembourg, Germany) for 9 days in June 2026. Must cover: trip cancellation, medical emergencies, theft/loss of electronics (MacBook worth ~€2000). Compare policies on independer.nl, poliswijzer.nl, or anwb.nl. What are the top options and prices?
+✅ 10. TRAVEL INSURANCE — BOOKED (May 5, 2026)
+------------------------------------------------
+BOOKED: Allianz Assistance Kortlopende Reisverzekering Uitgebreid (205) via Independer.nl.
+Polisnummer: QNLT19YPO139. Verzekeringnemer: Quoc Thai Tang. Verzekerde #2: Thuy Dung Ngo.
+Coverage area: Europe. 9 days, Jun 6-14, 2026, 2 adults.
+Price: €37.26 total (subtotal €36.32 + assurantiebelasting €0.94). Policy fee €0.
+Payment: Automatische incasso (doorlopende machtiging).
+Confirmation sent to victortang212@gmail.com.
+Policy quality score: 8.2 (Independer).
+Modules included: Bagage + Geneeskundige kosten + SOS Hulpverlening + Rechtsbijstand.
+Modules SKIPPED: Annulering, Autohulp, Wintersport/Risicosporten, Ongevallen.
+
+Coverage highlights:
+- Bagage: €5,000/person total. Eigen risico €50.
+- Laptop / Computerapparatuur / Foto: €3,500/person for digital/electrical equipment
+  (MacBook ~€2,000 fully covered — this was the deciding factor).
+- Tablet / Smartphone: €750/person.
+- Sieraden / horloges / kostbaarheden: €5,000/person, €1,000/object.
+- Medische kosten: €0 deductible, full reimbursement abroad. Includes basisverzekering
+  verplicht eigen risico (€385) reimbursement. Tandheelkundig spoed €500/person.
+- Repatriëring: fully covered.
+- Opsporings-/reddingsacties: up to €50,000.
+- Aansprakelijkheid logies: €500/person.
+- Alarm center: 0031 20 592 9292 (24/7).
+
+Why this option (vs. cheapest €14.88 alternative):
+- Cheapest policy capped laptop at €325/item — useless for €2,000 MacBook.
+- Allianz at €39.24 covers the MacBook fully (~10× the laptop protection for +€24).
+- Better policy score (8.2 vs 7.2). Medical with €0 deductible.
+
+Why annulering skipped:
+- Paris hotel (€640) already non-refundable — risk crystallized.
+- Lux Airbnb cancellable until Jun 4 (3PM) for free anyway.
+- Trains mostly non-flex; small refundable portion not worth ~€60-80 premium.
+- Annulering only covers unforeseen events from purchase forward, not anything known.
+
+Why ING annual offer (15% off) rejected:
+- ING Doorlopende Reisverzekering ~€50-85/pp year 1, full price year 2.
+- Annual makes sense only if planning 2+ more trips before mid-2027.
+- For a single trip, kortlopend at €39.24 total is dramatically cheaper.
+
+Note: MacBook ALSO likely covered under Dutch inboedelverzekering buitenshuisdekking
+  (typically up to €1,250-€2,500 worldwide with police report). Travel insurance acts
+  as primary; home contents as secondary backup.
 
 
 🟢 11. ARC DE TRIOMPHE (book in May)
