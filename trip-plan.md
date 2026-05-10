@@ -221,23 +221,24 @@ The standard recommendation is 4 nights Paris. We chose 3-2-3 because:
 
 **Transport strategy:** Uber for all cross-city moves (~€10-15 per ride). No metro needed. Budget ~€50-60 total for 2 pax (4-5 rides).
 
-| Time        | Activity                     | Details                                                                                                                                                                                                                             |
-| ----------- | ---------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 09:00-09:30 | Breakfast                    | Boulangerie near hotel (~€5/pp)                                                                                                                                                                                                     |
-| 09:30       | Uber to Le Marais            | ~15 min, ~€12 from 7th arr.                                                                                                                                                                                                         |
-| 09:45-11:30 | Le Marais walk               | Place des Vosges (Paris's oldest planned square, free), Maison Victor Hugo, narrow medieval streets. Window shopping, galleries.                                                                                                    |
-| 11:30-12:30 | Lunch                        | **L'As du Falafel** (Le Marais) — legendary loaded falafel <€10/pp                                                                                                                                                                  |
-| 12:45       | Uber to Champs-Élysées       | ~15 min, ~€12 from Le Marais                                                                                                                                                                                                        |
-| 13:00-14:30 | Champs-Élysées               | **DROPPABLE** — Walk the 2km boulevard from Concorde toward the Arc. *If low on energy, Uber directly to Arc de Triomphe instead.* If you want Orangerie, swap this block for a visit (Tue closed, Mon is fine).                    |
-| 14:30-15:30 | Arc de Triomphe              | Climb to rooftop. €13-16/pp. Panoramic views down 12 radiating avenues — many consider this the best viewpoint in Paris.                                                                                                            |
-| 15:45       | Uber to 13th arr.            | ~20 min, ~€15 from Étoile                                                                                                                                                                                                           |
-| 16:00-17:30 | Vietnamese food trip         | Paris's Chinatown (13th arr.). Visit **Pho Tai** (13 Rue Philibert Lucot) — regarded as best Vietnamese in Paris. Steaming pho, crispy spring rolls, banh cuon. Expect a queue. Alternative: **Pho Bida Viet Nam** (Rue Nationale). |
-| 17:45       | Uber to Jardin du Luxembourg | ~10 min, ~€10 from 13th arr.                                                                                                                                                                                                        |
-| 18:00-19:00 | Jardin du Luxembourg         | Paris's prettiest park — flowerbeds, Fontaine de Medicis, ponds. Relax before dinner.                                                                                                                                               |
-| 19:30-21:00 | Farewell Paris dinner        | **Le Bouillon Chartier** (~10 min walk from Luxembourg) — iconic budget brasserie. Steak-frites, duck confit, escargot, table wine. ~€15-20/pp. A quintessential Paris experience.                                                  |
-| 21:00-22:00 | Evening Seine stroll         | **OPTIONAL** — Walk from Chartier to Pont des Arts or Île Saint-Louis (~20 min) for last Paris sunset views. Uber back to hotel (~€12). *Skip if done after a full day — Uber straight back from Chartier.*                         |
+| Time        | Activity                     | Details                                                                                                                                                                                                                                                                         |
+| ----------- | ---------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 09:00-09:30 | Breakfast                    | Boulangerie near hotel (~€5/pp)                                                                                                                                                                                                                                                 |
+| 09:30       | Uber to Le Marais            | ~15 min, ~€12 from 7th arr.                                                                                                                                                                                                                                                     |
+| 09:45-11:30 | Le Marais walk               | Place des Vosges (Paris's oldest planned square, free), Maison Victor Hugo, narrow medieval streets. Window shopping, galleries.                                                                                                                                                |
+| 11:30-12:30 | Lunch                        | **L'As du Falafel** (Le Marais) — legendary loaded falafel <€10/pp                                                                                                                                                                                                              |
+| 12:45       | Uber to Musée de l'Orangerie | ~15 min, ~€12 from Le Marais. Drop at Place de la Concorde / Jardin des Tuileries entrance.                                                                                                                                                                                     |
+| 13:00-14:30 | Musée de l'Orangerie         | **Monet's Water Lilies (Nymphéas)** in two oval rooms — the iconic immersive experience. Plus Renoir, Cézanne, Modigliani, Picasso in the lower galleries. €12.50/pp. **Pre-book timed entry on musee-orangerie.fr** — walk-up not reliable. Closed Tue (Mon fine). Allow 1.5h. |
+| 14:30-15:00 | Walk up Champs-Élysées       | ~25 min stroll from Concorde toward the Arc, or Uber (~€10, 10 min) if low on energy.                                                                                                                                                                                           |
+| 15:00-16:00 | Arc de Triomphe              | Climb to rooftop. €13-16/pp. Panoramic views down 12 radiating avenues — many consider this the best viewpoint in Paris.                                                                                                                                                        |
+| 16:15       | Uber to 13th arr.            | ~20 min, ~€15 from Étoile                                                                                                                                                                                                                                                       |
+| 16:30-17:45 | Vietnamese food trip         | Paris's Chinatown (13th arr.). Visit **Pho Tai** (13 Rue Philibert Lucot) — regarded as best Vietnamese in Paris. Steaming pho, crispy spring rolls, banh cuon. Expect a queue. Alternative: **Pho Bida Viet Nam** (Rue Nationale).                                             |
+| 18:00       | Uber to Jardin du Luxembourg | ~10 min, ~€10 from 13th arr.                                                                                                                                                                                                                                                    |
+| 18:15-19:15 | Jardin du Luxembourg         | Paris's prettiest park — flowerbeds, Fontaine de Medicis, ponds. Relax before dinner.                                                                                                                                                                                           |
+| 19:30-21:00 | Farewell Paris dinner        | **Le Bouillon Chartier** (~10 min walk from Luxembourg) — iconic budget brasserie. Steak-frites, duck confit, escargot, table wine. ~€15-20/pp. A quintessential Paris experience.                                                                                              |
+| 21:00-22:00 | Evening Seine stroll         | **OPTIONAL** — Walk from Chartier to Pont des Arts or Île Saint-Louis (~20 min) for last Paris sunset views. Uber back to hotel (~€12). *Skip if done after a full day — Uber straight back from Chartier.*                                                                     |
 
-**Day 3 costs (2 pax):** Arc de Triomphe ~€30, meals ~€60-80, Uber rides ~€50-60 = **~€140-170**
+**Day 3 costs (2 pax):** Orangerie €25, Arc de Triomphe ~€30, meals ~€60-80, Uber rides ~€50-60 = **~€165-195**
 
 ### Paris Food Highlights
 
@@ -269,14 +270,14 @@ Paris has one of the best Vietnamese food scenes outside Vietnam, centered in th
 
 ### Paris Cost Estimate (2 persons, 3 days)
 
-| Category                                                                            | Estimated Cost   |
-| ----------------------------------------------------------------------------------- | ---------------- |
-| Accommodation (3 nights, Hotel le Relais Saint Charles — BOOKED, non-refundable)    | **€640.58**      |
-| Guided tour Day 2 (Louvre, Montmartre — BOOKED)                                     | €336             |
-| Attractions booked separately (Eiffel Tower 2nd floor + champagne, Arc de Triomphe) | €119-135         |
-| Food (6 meals out + breakfasts)                                                     | €200-260         |
-| Uber rides (Day 2 evening + Day 3 all day, longer routes from 15th arr.)            | €90-110          |
-| **Paris Total (2 pax)**                                                             | **€1,386-1,482** |
+| Category                                                                                       | Estimated Cost   |
+| ---------------------------------------------------------------------------------------------- | ---------------- |
+| Accommodation (3 nights, Hotel le Relais Saint Charles — BOOKED, non-refundable)               | **€640.58**      |
+| Guided tour Day 2 (Louvre, Montmartre — BOOKED)                                                | €336             |
+| Attractions booked separately (Eiffel Tower 2nd floor + champagne, Orangerie, Arc de Triomphe) | €144-160         |
+| Food (6 meals out + breakfasts)                                                                | €200-260         |
+| Uber rides (Day 2 evening + Day 3 all day, longer routes from 15th arr.)                       | €90-110          |
+| **Paris Total (2 pax)**                                                                        | **€1,411-1,507** |
 
 *Note: The Day 2 guided tour replaces separate Louvre tickets (€44), Orangerie (€30), Sacré-Cœur dome (€12), Seine cruise (~€40), and metro pass (€60-80). Net cost increase vs. self-guided: ~€185-265 for 2 pax, in exchange for secured transport and guided experience.*
 
@@ -559,12 +560,14 @@ This section consolidates the entire 9-day trip into one unified view. For full 
 | 09:30       | Uber to Le Marais (~€15-18)                                     | Paris 15th → 4th |
 | 09:45-11:30 | Le Marais walk (Place des Vosges)                               | Paris 3rd/4th    |
 | 11:30-12:30 | Lunch at L'As du Falafel                                        | Paris 4th        |
-| 12:45       | Uber to Champs-Élysées (~€12)                                   | Paris 4th → 8th  |
-| 13:00-15:30 | Champs-Élysées walk **DROPPABLE** → Arc de Triomphe rooftop     | Paris 8th        |
-| 15:45       | Uber to 13th arr. (~€15)                                        | Paris 8th → 13th |
-| 16:00-17:30 | Vietnamese food in 13th arr. (Pho Tai)                          | Paris 13th       |
-| 17:45       | Uber to Jardin du Luxembourg (~€10)                             | Paris 13th → 6th |
-| 18:00-19:00 | Jardin du Luxembourg                                            | Paris 6th        |
+| 12:45       | Uber to Musée de l'Orangerie (~€12)                             | Paris 4th → 1st  |
+| 13:00-14:30 | Musée de l'Orangerie (Monet's Water Lilies + Impressionists)    | Paris 1st        |
+| 14:30-15:00 | Walk up Champs-Élysées (or Uber if tired)                       | Paris 8th        |
+| 15:00-16:00 | Arc de Triomphe rooftop                                         | Paris 8th        |
+| 16:15       | Uber to 13th arr. (~€15)                                        | Paris 8th → 13th |
+| 16:30-17:45 | Vietnamese food in 13th arr. (Pho Tai)                          | Paris 13th       |
+| 18:00       | Uber to Jardin du Luxembourg (~€10)                             | Paris 13th → 6th |
+| 18:15-19:15 | Jardin du Luxembourg                                            | Paris 6th        |
 | 19:30-21:00 | Farewell dinner at Le Bouillon Chartier (~10 min walk)          | Paris 10th       |
 | 21:00-22:00 | Evening Seine stroll, Uber back to hotel (~€15-18) **OPTIONAL** | Paris 1st/4th    |
 
