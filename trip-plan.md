@@ -117,17 +117,17 @@ The standard recommendation is 4 nights Paris. We chose 3-2-3 because:
 4. **Diminishing returns**: 3rd and 4th days in Paris often overlap; 3 focused days covers the essentials
 
 ### Schedule Overview
-| Date       | Day   | Location               | Activity                                                           |
-| ---------- | ----- | ---------------------- | ------------------------------------------------------------------ |
-| Sat Jun 6  | Day 1 | Travel → Paris         | Arrive ~12:30, Eiffel Tower afternoon (walking, no metro)          |
-| Sun Jun 7  | Day 2 | Paris                  | **Guided tour** (Louvre + Montmartre + Notre-Dame, via metro)      |
-| Mon Jun 8  | Day 3 | Paris                  | Self-guided (Le Marais, Arc, Vietnamese food — **Uber, no metro**) |
-| Tue Jun 9  | Day 4 | Paris → Luxembourg     | Morning in Paris, TGV 10:40→12:51, afternoon+evening Luxembourg    |
-| Wed Jun 10 | Day 5 | Luxembourg City        | Morning sightseeing, afternoon Belval campus + friend              |
-| Thu Jun 11 | Day 6 | Luxembourg → Frankfurt | Morning Luxembourg, train to Frankfurt, evening exploring          |
-| Fri Jun 12 | Day 7 | Frankfurt              | Full day sightseeing                                               |
-| Sat Jun 13 | Day 8 | Frankfurt              | Full day sightseeing                                               |
-| Sun Jun 14 | Day 9 | Frankfurt → Breda      | Morning walk, depart ~12:00, arrive Breda ~17:00                   |
+| Date       | Day   | Location               | Activity                                                                                    |
+| ---------- | ----- | ---------------------- | ------------------------------------------------------------------------------------------- |
+| Sat Jun 6  | Day 1 | Travel → Paris         | Arrive ~12:30, Eiffel Tower afternoon (walking, no metro)                                   |
+| Sun Jun 7  | Day 2 | Paris                  | **Guided tour** (Louvre + Montmartre + Notre-Dame, via metro)                               |
+| Mon Jun 8  | Day 3 | Paris                  | Self-guided (Le Marais vintage shopping, Orangerie, Luxembourg Garden — **Uber, no metro**) |
+| Tue Jun 9  | Day 4 | Paris → Luxembourg     | Morning in Paris, TGV 10:40→12:51, afternoon+evening Luxembourg                             |
+| Wed Jun 10 | Day 5 | Luxembourg City        | Morning sightseeing, afternoon Belval campus + friend                                       |
+| Thu Jun 11 | Day 6 | Luxembourg → Frankfurt | Morning Luxembourg, train to Frankfurt, evening exploring                                   |
+| Fri Jun 12 | Day 7 | Frankfurt              | Full day sightseeing                                                                        |
+| Sat Jun 13 | Day 8 | Frankfurt              | Full day sightseeing                                                                        |
+| Sun Jun 14 | Day 9 | Frankfurt → Breda      | Morning walk, depart ~12:00, arrive Breda ~17:00                                            |
 
 *Reference: [night-allocation-research.md](references/night-allocation-research.md)*
 
@@ -216,29 +216,29 @@ The standard recommendation is 4 nights Paris. We chose 3-2-3 because:
 
 **Day 2 costs (2 pax):** Tour ~€336, optional Seine cruise ~€32, meals ~€60-80, Uber ~€36-54 = **~€428-502**
 
-### Day 3 (Mon Jun 8): Le Marais, Vietnamese Food & Arc de Triomphe
+### Day 3 (Mon Jun 8): Le Marais Vintage Shopping, Orangerie & Luxembourg Garden
 *Full day — last day in Paris before departing Tue morning. Use Uber instead of metro for safe transport.*
 
-**Transport strategy:** Uber for all cross-city moves (~€10-15 per ride). No metro needed. Budget ~€50-60 total for 2 pax (4-5 rides).
+**Transport strategy:** Uber for all cross-city moves (~€10-15 per ride). No metro needed. Budget ~€55-65 total for 2 pax (4-5 rides).
 
-| Time        | Activity                     | Details                                                                                                                                                                                                                                                                         |
-| ----------- | ---------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 09:00-09:30 | Breakfast                    | Boulangerie near hotel (~€5/pp)                                                                                                                                                                                                                                                 |
-| 09:30       | Uber to Le Marais            | ~15 min, ~€12 from 7th arr.                                                                                                                                                                                                                                                     |
-| 09:45-11:30 | Le Marais walk               | Place des Vosges (Paris's oldest planned square, free), Maison Victor Hugo, narrow medieval streets. Window shopping, galleries.                                                                                                                                                |
-| 11:30-12:30 | Lunch                        | **L'As du Falafel** (Le Marais) — legendary loaded falafel <€10/pp                                                                                                                                                                                                              |
-| 12:45       | Uber to Musée de l'Orangerie | ~15 min, ~€12 from Le Marais. Drop at Place de la Concorde / Jardin des Tuileries entrance.                                                                                                                                                                                     |
-| 13:00-14:30 | Musée de l'Orangerie         | **Monet's Water Lilies (Nymphéas)** in two oval rooms — the iconic immersive experience. Plus Renoir, Cézanne, Modigliani, Picasso in the lower galleries. €12.50/pp. **Pre-book timed entry on musee-orangerie.fr** — walk-up not reliable. Closed Tue (Mon fine). Allow 1.5h. |
-| 14:30-15:00 | Walk up Champs-Élysées       | ~25 min stroll from Concorde toward the Arc, or Uber (~€10, 10 min) if low on energy.                                                                                                                                                                                           |
-| 15:00-16:00 | Arc de Triomphe              | Climb to rooftop. €13-16/pp. Panoramic views down 12 radiating avenues — many consider this the best viewpoint in Paris.                                                                                                                                                        |
-| 16:15       | Uber to 13th arr.            | ~20 min, ~€15 from Étoile                                                                                                                                                                                                                                                       |
-| 16:30-17:45 | Vietnamese food trip         | Paris's Chinatown (13th arr.). Visit **Pho Tai** (13 Rue Philibert Lucot) — regarded as best Vietnamese in Paris. Steaming pho, crispy spring rolls, banh cuon. Expect a queue. Alternative: **Pho Bida Viet Nam** (Rue Nationale).                                             |
-| 18:00       | Uber to Jardin du Luxembourg | ~10 min, ~€10 from 13th arr.                                                                                                                                                                                                                                                    |
-| 18:15-19:15 | Jardin du Luxembourg         | Paris's prettiest park — flowerbeds, Fontaine de Medicis, ponds. Relax before dinner.                                                                                                                                                                                           |
-| 19:30-21:00 | Farewell Paris dinner        | **Le Bouillon Chartier** (~10 min walk from Luxembourg) — iconic budget brasserie. Steak-frites, duck confit, escargot, table wine. ~€15-20/pp. A quintessential Paris experience.                                                                                              |
-| 21:00-22:00 | Evening Seine stroll         | **OPTIONAL** — Walk from Chartier to Pont des Arts or Île Saint-Louis (~20 min) for last Paris sunset views. Uber back to hotel (~€12). *Skip if done after a full day — Uber straight back from Chartier.*                                                                     |
+| Time        | Activity                     | Details                                                                                                                                                                                                                                                                                                   |
+| ----------- | ---------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 09:00-09:30 | Breakfast                    | Boulangerie near hotel (~€5/pp)                                                                                                                                                                                                                                                                           |
+| 09:30       | Uber to Le Marais            | ~15 min, ~€12 from 15th arr.                                                                                                                                                                                                                                                                              |
+| 09:45-10:30 | Place des Vosges walk        | Paris's oldest planned square (free), Maison Victor Hugo, narrow medieval streets.                                                                                                                                                                                                                        |
+| 10:30-12:15 | **Vintage shopping**         | **Rue de Turenne** area — high-end vintage boutiques (open ~10:30). Hunt for tweed jackets, quiet luxury pieces, vintage Dior bags. Le Marais is Paris's top spot for curated vintage.                                                                                                                    |
+| 12:15-13:00 | Lunch                        | **L'As du Falafel** (Le Marais) — legendary loaded falafel <€10/pp                                                                                                                                                                                                                                        |
+| 13:00       | Uber to Musée de l'Orangerie | ~15 min, ~€12 from Le Marais. Drop at Place de la Concorde / Jardin des Tuileries entrance.                                                                                                                                                                                                               |
+| 13:30-15:00 | Musée de l'Orangerie         | **BOOKED** — Monet's Water Lilies (Nymphéas) in two oval rooms + Renoir, Cézanne, Modigliani, Picasso. Timed entry 13h30, €12.50/pp (€25 total). Tickets #73301535599447 (Tang), #73302688772354 (Ngo). Transaction ID 197297725. Non-exchangeable, non-refundable. Enter within 30 min of reserved time. |
+| 15:15       | Uber to 13th arr.            | ~15 min, ~€12 from Tuileries                                                                                                                                                                                                                                                                              |
+| 15:30-16:45 | Vietnamese food trip         | Paris's Chinatown (13th arr.). Visit **Pho Tai** (13 Rue Philibert Lucot) — regarded as best Vietnamese in Paris. Steaming pho, crispy spring rolls, banh cuon. Expect a queue. Alternative: **Pho Bida Viet Nam** (Rue Nationale).                                                                       |
+| 16:45       | Uber to Jardin du Luxembourg | ~10 min, ~€10 from 13th arr.                                                                                                                                                                                                                                                                              |
+| 17:00-18:00 | **Jardin du Luxembourg**     | Paris's prettiest park — flowerbeds, Fontaine de Medicis, palace gardens, ponds. Relaxed afternoon stroll.                                                                                                                                                                                                |
+| 18:15       | Uber/walk to dinner          | ~15 min Uber or walk from Luxembourg                                                                                                                                                                                                                                                                      |
+| 19:00-20:30 | Farewell Paris dinner        | **Le Bouillon Chartier** — iconic budget brasserie. Steak-frites, duck confit, escargot, table wine. ~€15-20/pp. A quintessential Paris experience.                                                                                                                                                       |
+| 20:30-21:30 | Evening Seine stroll         | **OPTIONAL** — Walk from Chartier to Pont des Arts or Île Saint-Louis (~20 min) for last Paris sunset views. Uber back to hotel (~€12). *Skip if done after a full day — Uber straight back from Chartier.*                                                                                               |
 
-**Day 3 costs (2 pax):** Orangerie €25, Arc de Triomphe ~€30, meals ~€60-80, Uber rides ~€50-60 = **~€165-195**
+**Day 3 costs (2 pax):** Orangerie €26, meals ~€60-80, Uber rides ~€55-65, vintage shopping budget TBD = **~€141-171** (+ shopping)
 
 ### Paris Food Highlights
 
@@ -259,25 +259,25 @@ Paris has one of the best Vietnamese food scenes outside Vietnam, centered in th
 
 ### Paris Scenic Views (Summary)
 
-| Viewpoint                  | Cost   | Best Time         | Highlight                |
-| -------------------------- | ------ | ----------------- | ------------------------ |
-| Trocadero Esplanade        | Free   | Sunset            | Eiffel Tower face-on     |
-| Galeries Lafayette Rooftop | Free   | Late afternoon    | 360° panorama            |
-| Arc de Triomphe Rooftop    | €13-16 | Afternoon         | 12 avenues radiating out |
-| Sacre-Coeur Dome           | €6     | Morning           | All of Paris below       |
-| Pont Alexandre III         | Free   | Sunset (~9:30 PM) | Most romantic bridge     |
-| Square du Vert-Galant      | Free   | Anytime           | Secluded Seine tip       |
+| Viewpoint                   | Cost       | Best Time         | Highlight                                                              |
+| --------------------------- | ---------- | ----------------- | ---------------------------------------------------------------------- |
+| Trocadero Esplanade         | Free       | Sunset            | Eiffel Tower face-on                                                   |
+| Galeries Lafayette Rooftop  | Free       | Late afternoon    | 360° panorama                                                          |
+| ~~Arc de Triomphe Rooftop~~ | ~~€13-16~~ | ~~Afternoon~~     | ~~12 avenues radiating out~~ (skipped — replaced by Luxembourg Garden) |
+| Sacre-Coeur Dome            | €6         | Morning           | All of Paris below                                                     |
+| Pont Alexandre III          | Free       | Sunset (~9:30 PM) | Most romantic bridge                                                   |
+| Square du Vert-Galant       | Free       | Anytime           | Secluded Seine tip                                                     |
 
 ### Paris Cost Estimate (2 persons, 3 days)
 
-| Category                                                                                       | Estimated Cost   |
-| ---------------------------------------------------------------------------------------------- | ---------------- |
-| Accommodation (3 nights, Hotel le Relais Saint Charles — BOOKED, non-refundable)               | **€640.58**      |
-| Guided tour Day 2 (Louvre, Montmartre — BOOKED)                                                | €336             |
-| Attractions booked separately (Eiffel Tower 2nd floor + champagne, Orangerie, Arc de Triomphe) | €144-160         |
-| Food (6 meals out + breakfasts)                                                                | €200-260         |
-| Uber rides (Day 2 evening + Day 3 all day, longer routes from 15th arr.)                       | €90-110          |
-| **Paris Total (2 pax)**                                                                        | **€1,411-1,507** |
+| Category                                                                                            | Estimated Cost   |
+| --------------------------------------------------------------------------------------------------- | ---------------- |
+| Accommodation (3 nights, Hotel le Relais Saint Charles — BOOKED, non-refundable)                    | **€640.58**      |
+| Guided tour Day 2 (Louvre, Montmartre — BOOKED)                                                     | €336             |
+| Attractions booked separately (Eiffel Tower 2nd floor + champagne **BOOKED**, Orangerie **BOOKED**) | **€114**         |
+| Food (6 meals out + breakfasts)                                                                     | €200-260         |
+| Uber rides (Day 2 evening + Day 3 all day, longer routes from 15th arr.)                            | €90-110          |
+| **Paris Total (2 pax)**                                                                             | **€1,411-1,507** |
 
 *Note: The Day 2 guided tour replaces separate Louvre tickets (€44), Orangerie (€30), Sacré-Cœur dome (€12), Seine cruise (~€40), and metro pass (€60-80). Net cost increase vs. self-guided: ~€185-265 for 2 pax, in exchange for secured transport and guided experience.*
 
@@ -405,8 +405,8 @@ Luxembourg has a solid Vietnamese food scene:
 - **Cashless property** since Jan 1, 2026.
 
 ### Getting Around Frankfurt
-- **Frankfurt Card (2-day)**: €21 — unlimited RMV transport + discounts at museums, restaurants, shops
-- **RMV Day Ticket**: €7.75/day if not using Frankfurt Card
+- **Frankfurt Card (2-day)**: ✅ **BOOKED** — €24.45/pp ($48.90 total for 2 adults). Valid **Jun 11 → Jun 13, 2026 05:00**. Unlimited RMV transport (incl. airport) + 20-50% discounts at museums, Main Tower, Palmengarten, restaurants, shops. Tickets: Tang #92605108796, Ngo #92605108803. Print@Home — bring photo ID. Purchased via frankfurt-card.com.
+- **RMV Day Ticket**: €7.75/day — for Sat Jun 13 (Day 8) after Frankfurt Card expires
 - Single metro/tram ticket: ~€3.00
 - **Hauptbahnhof → Citadines (Güterplatz)**: U9 ~4-5 min, or 15-20 min walk via Gutleutstraße (avoid Bahnhofsviertel side streets)
 - **Citadines → Altstadt (Dom/Römer)**: U9 ~8 min
@@ -516,7 +516,7 @@ Frankfurt has a solid Vietnamese scene:
 | Accommodation (Citadines City Centre Frankfurt — **BOOKED**)              | **€293.70**    |
 | Attractions (Städel, Senckenberg, Palmengarten, Main Tower, Goethe House) | €130-150       |
 | Food (7 meals out + breakfasts + market snacks)                           | €230-340       |
-| Local transport (Frankfurt Card 2-day + day ticket)                       | €30-40         |
+| Local transport (Frankfurt Card 2-day **BOOKED** + day ticket)            | **€45 + €8**   |
 | **Frankfurt Total (2 pax)**                                               | **€684-824**   |
 
 *References: [frankfurt-attractions-2026.md](references/frankfurt-attractions-2026.md), [frankfurt-food-2026.md](references/frankfurt-food-2026.md)*
@@ -553,23 +553,23 @@ This section consolidates the entire 9-day trip into one unified view. For full 
 | 19:00-20:30 | Dinner (local bistro near hotel)                             | Paris 15th        |
 | 20:30-21:30 | Evening walk: Uber to Palais Garnier, Uber back **OPTIONAL** | Paris 9th         |
 
-### Day 3 — Mon Jun 8: Paris (Le Marais, Vietnamese Food & Arc de Triomphe — **Uber, no metro**)
-| Time        | Activity                                                        | Location         |
-| ----------- | --------------------------------------------------------------- | ---------------- |
-| 09:00-09:30 | Breakfast (boulangerie)                                         | Paris 15th       |
-| 09:30       | Uber to Le Marais (~€15-18)                                     | Paris 15th → 4th |
-| 09:45-11:30 | Le Marais walk (Place des Vosges)                               | Paris 3rd/4th    |
-| 11:30-12:30 | Lunch at L'As du Falafel                                        | Paris 4th        |
-| 12:45       | Uber to Musée de l'Orangerie (~€12)                             | Paris 4th → 1st  |
-| 13:00-14:30 | Musée de l'Orangerie (Monet's Water Lilies + Impressionists)    | Paris 1st        |
-| 14:30-15:00 | Walk up Champs-Élysées (or Uber if tired)                       | Paris 8th        |
-| 15:00-16:00 | Arc de Triomphe rooftop                                         | Paris 8th        |
-| 16:15       | Uber to 13th arr. (~€15)                                        | Paris 8th → 13th |
-| 16:30-17:45 | Vietnamese food in 13th arr. (Pho Tai)                          | Paris 13th       |
-| 18:00       | Uber to Jardin du Luxembourg (~€10)                             | Paris 13th → 6th |
-| 18:15-19:15 | Jardin du Luxembourg                                            | Paris 6th        |
-| 19:30-21:00 | Farewell dinner at Le Bouillon Chartier (~10 min walk)          | Paris 10th       |
-| 21:00-22:00 | Evening Seine stroll, Uber back to hotel (~€15-18) **OPTIONAL** | Paris 1st/4th    |
+### Day 3 — Mon Jun 8: Paris (Le Marais Vintage Shopping, Orangerie & Luxembourg Garden — **Uber, no metro**)
+| Time        | Activity                                                                                             | Location         |
+| ----------- | ---------------------------------------------------------------------------------------------------- | ---------------- |
+| 09:00-09:30 | Breakfast (boulangerie)                                                                              | Paris 15th       |
+| 09:30       | Uber to Le Marais (~€15-18)                                                                          | Paris 15th → 4th |
+| 09:45-10:30 | Place des Vosges walk                                                                                | Paris 3rd/4th    |
+| 10:30-12:15 | **Vintage shopping on Rue de Turenne** (high-end vintage boutiques, quiet luxury, Dior vintage bags) | Paris 3rd/4th    |
+| 12:15-13:00 | Lunch at L'As du Falafel                                                                             | Paris 4th        |
+| 13:00       | Uber to Musée de l'Orangerie (~€12)                                                                  | Paris 4th → 1st  |
+| 13:30-15:00 | Musée de l'Orangerie (**BOOKED** 13h30, tickets #733...447 / #733...354)                             | Paris 1st        |
+| 15:15       | Uber to 13th arr. (~€12)                                                                             | Paris 1st → 13th |
+| 15:30-16:45 | Vietnamese food in 13th arr. (Pho Tai)                                                               | Paris 13th       |
+| 16:45       | Uber to Jardin du Luxembourg (~€10)                                                                  | Paris 13th → 6th |
+| 17:00-18:00 | **Jardin du Luxembourg** (Medici Fountain, palace gardens, relax)                                    | Paris 6th        |
+| 18:15       | Uber/walk to Le Bouillon Chartier                                                                    | Paris 6th → 10th |
+| 19:00-20:30 | Farewell dinner at Le Bouillon Chartier                                                              | Paris 10th       |
+| 20:30-21:30 | Evening Seine stroll, Uber back to hotel (~€15-18) **OPTIONAL**                                      | Paris 1st/4th    |
 
 ### Day 4 — Tue Jun 9: Paris → Luxembourg City (Travel + Evening Exploring)
 | Time        | Activity                                                            | Location               |
@@ -686,7 +686,7 @@ This section consolidates the entire 9-day trip into one unified view. For full 
 | — Luxembourg (2 nights)      | €250         | €250          | **Appartement à Bonnevoie (Airbnb) — BOOKED** (€250 total, free cancel before Jun 4 3PM, code HMY5YR3QC3)                                   |
 | — Frankfurt (3 nights)       | €294         | €294          | **Citadines City Centre Frankfurt — BOOKED** (€293.70 total, free cancel before Jun 9 11:59 PM, conf. 5126519788)                           |
 | **Attractions & Museums**    | €360         | €415          | All ticketed sights across 3 cities                                                                                                         |
-| — Paris                      | €219         | €235          | Eiffel Tower (2nd fl + champagne), guided tour (Louvre+Montmartre), Arc                                                                     |
+| — Paris                      | €190         | €200          | Eiffel Tower (2nd fl + champagne), guided tour (Louvre+Montmartre), Orangerie                                                               |
 | — Luxembourg                 | €30          | €45           | Casemates du Bock, MUDAM                                                                                                                    |
 | — Frankfurt                  | €130         | €150          | Städel, Senckenberg, Palmengarten, Main Tower, Goethe House                                                                                 |
 | **Food & Drinks**            | €590         | €820          | All meals, breakfasts, snacks, drinks                                                                                                       |
@@ -696,7 +696,7 @@ This section consolidates the entire 9-day trip into one unified view. For full 
 | **Local Transport**          | €90          | €120          | Metro/bus/tram within cities                                                                                                                |
 | — Paris                      | €90          | €110          | Uber rides (no metro) — hotel in 15th arr., longer cross-city rides                                                                         |
 | — Luxembourg                 | €0           | €0            | Free public transport!                                                                                                                      |
-| — Frankfurt                  | €30          | €40           | Frankfurt Card 2-day + day ticket                                                                                                           |
+| — Frankfurt                  | €53          | €53           | **BOOKED** — Frankfurt Card 2-day €45 ($48.90) + Day 8 RMV day ticket ~€8                                                                   |
 | **Travel Insurance**         | €37.26       | €37.26        | **BOOKED** — Allianz Assistance Kortlopende Uitgebreid (205) via Independer, polis QNLT19YPO139 (2 adults, 9 days, Europe, MacBook covered) |
 | **Miscellaneous**            | €50          | €100          | Souvenirs, tips, SIM data, unexpected costs                                                                                                 |
 
@@ -826,6 +826,8 @@ Eiffel Tower 2nd floor + champagne tickets purchased (2 adults, €89 total). No
 | ✅ **DONE** | Book Luxembourg accommodation (Jun 9-11)    | June is peak season                       | **BOOKED** — Appartement à Bonnevoie (Airbnb), Jun 9-11, 2 adults, €250 total. Code HMY5YR3QC3 (free cancel before Jun 4 3PM)                                                                                                                   |
 | ✅ **DONE** | Book Frankfurt hotel (3 nights, Jun 11-14)  | June is peak season                       | **BOOKED** — Citadines City Centre Frankfurt, Jun 11-14, 2 adults, €293.70 total. Booking.com conf. 5126519788, PIN 8038 (free cancel until Jun 9 11:59 PM)                                                                                     |
 | ✅ **DONE** | Book travel insurance                       | Before departure                          | **BOOKED** — Allianz Assistance Kortlopende Uitgebreid (205) via Independer.nl, polis **QNLT19YPO139**, 2 adults, 9 days, Europe, €37.26 total. Baggage (€3,500 cap, MacBook covered) + medical + SOS. Annulering skipped.                      |
-| 🟢 **May**  | Book Arc de Triomphe rooftop tickets        | 2-4 weeks ahead                           | Book ~mid-May. Note: actual price €22/pp in June peak (was budgeted €13-16/pp).                                                                                                                                                                 |
+| ✅ **DONE** | Book Frankfurt Card (2-day, 2 adults)       | Before departure                          | **BOOKED** — Frankfurt Card 2 Tage, Jun 11-13, 2 adults, $48.90 (~€45) total. Tang #92605108796, Ngo #92605108803. Print@Home via frankfurt-card.com. Bring photo ID.                                                                           |
+| ~~SKIP~~   | ~~Book Arc de Triomphe rooftop tickets~~    | ~~2-4 weeks ahead~~                       | **SKIPPED** — replaced by Jardin du Luxembourg + extended vintage shopping in Le Marais                                                                                                                                                         |
+| ✅ **DONE** | Book Musée de l'Orangerie timed entry       | Before departure                          | **BOOKED** — Mon Jun 8, 13h30, 2 adults, €25 total (€12.50/pp). Tickets #73301535599447 (Tang), #73302688772354 (Ngo). Transaction 197297725. Non-refundable.                                                                                   |
 
 *Reference: [practical-info-2026.md](references/practical-info-2026.md)*
