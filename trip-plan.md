@@ -3,8 +3,10 @@
 ## Overview
 - **Dates**: Saturday June 6 – Sunday June 14, 2026 (8 nights)
 - **Travelers**: 2 people (Vietnamese, Dutch permanent residents — no visa needed for EU travel)
-- **Route**: Breda → Paris → Luxembourg City → Frankfurt → Breda
+- **Route**: Breda → Paris → Luxembourg City → Breda (Frankfurt leg cancelled)
 - **Style**: Train travel, beautiful views, local cuisine
+
+> ⚠️ **REVISED Jun 3, 2026** — Breda commitment Thu Jun 11 at 11:00 forces early return to NL. Frankfurt leg (3 nights) **CANCELLED**. New shape: Paris 3 nights → Luxembourg 2 nights → return to Breda Wed Jun 10 evening → Breda commitment Thu Jun 11 → Fri Jun 12-Sun Jun 14 TBD (pending discussion).
 
 ---
 
@@ -30,39 +32,34 @@
 - **Conditions**: Exchangeable & refundable without fees until Jun 2 (J-7). From Jun 3: €19 fee. From 30 min before departure: exchangeable once, non-refundable.
 - **Notes**: Tarif Standard Seconde. Confirmation sent to victortang212@gmail.com. Carte Avantage not applicable to this journey pattern.
 
-### Leg 3: Luxembourg City → Frankfurt Hauptbahnhof ✅ BOOKED
-- **Route**: Luxembourg → Saarbrücken Hbf (Bus 82122) → Frankfurt(Main)Hbf (TGV 9551)
-- **Departure**: 09:15 from Luxembourg (Bus stop 101)
-- **Transfer**: Saarbrücken Hbf, 23 min connection (arrive 10:35, depart 10:58, Platform 5)
-- **Arrival**: 13:00 at Frankfurt(Main)Hbf (Platform 3)
-- **Travel time**: 3h 45m (1 transfer)
-- **Price**: €19.99 per person (€39.98 total for 2 adults) — Super Sparpreis Europa, 2nd class
-- **Booking**: Deutsche Bahn — Order number: **582684496693**
-- **Passengers**: Quoc Thai Tang + Thuy Dung Ngo
-- **Confirmation**: Sent to victortang212@gmail.com
-- **Conditions**: No cancellations, no changes. Train-specific. Compulsory reservation on Bus 82122 included.
-- **Notes**: Load ticket via DB Navigator app or print PDF. Bring ID document.
+### Leg 3: Luxembourg → Breda (Wed Jun 10 evening) 🆕 TO BOOK
+- **Route**: Luxembourg → Brussels-Midi (IC/EC) → Breda (Belgian/Dutch IC, 1 change)
+- **Departure**: 17:11 from Luxembourg Gare
+- **Arrival**: 22:19 at Breda
+- **Travel time**: 5h 08m (1 transfer)
+- **Price**: €64.80 per person (€129.60 total for 2 adults) — Standard class, B-Europe / SNCB International "Cheapest" fare
+- **Booking**: TO BE BOOKED — via Belgian Rail (b-europe.com) or NS International
+- **Why this train**: Same arrival time as 17:16 option but only 1 change (vs 2). 16:16 option is +€22 with 2 changes for 1h earlier arrival — not worth it. 18:11 arrives 00:07 Thu, too late before 11am commitment.
+- **Bag plan**: Pack Wed morning, drop bags in Luxembourg Gare lockers (~€5-7) before Casemates. Walk straight from Chocolate House to platform at 17:11.
 
-### Leg 4: Frankfurt → Breda via Venlo ✅ BOOKED
-- **Route**: Frankfurt (Main) Hbf → Venlo (booked) → Breda (NS card, free)
-- **Frankfurt → Venlo**: Depart 13:08, arrive 15:56 (2h48)
-- **Venlo → Breda**: NS domestic (free with NS card), ~1h15-1h30 via Eindhoven
-- **Estimated arrival Breda**: ~17:15-17:30 (well before 20:00 deadline)
-- **Price**: €53.99 per person (€107.98 total for 2 adults) — 2nd class, Non-flex fare
-- **Booking**: NS International — DNR: **GFFQWBK**
-- **Passengers**: Quoc Thai Tang + Thuy Dung Ngo
-- **Confirmation**: Sent to victortang212@gmail.com
-- **Notes**: Only international portion booked (Frankfurt→Venlo). Dutch leg Venlo→Breda covered by NS card (free). Saved ~€30-70 vs. booking full Frankfurt→Breda. Load e-ticket into NS International app or print before departure.
+### ~~Leg 3 (original): Luxembourg → Frankfurt~~ ❌ CANCELLED (booking unrecoverable)
+- ~~Bus 82122 + TGV 9551, 09:15 → 13:00, €39.98 total. DB order 582684496693.~~
+- **Status**: Super Sparpreis non-refundable. €39.98 **sunk cost**, no claim possible. Don't board.
+
+### ~~Leg 4 (original): Frankfurt → Breda via Venlo~~ ❌ CANCELLED (booking unrecoverable)
+- ~~Frankfurt → Venlo NS Int'l 13:08 → 15:56, €107.98 total. DNR GFFQWBK.~~
+- **Status**: Non-flex fare, non-refundable. €107.98 **sunk cost**, no claim possible. Don't board.
 
 ### Transport Cost Summary (2 persons)
-| Leg                    | Per Person            | Total (2 pax)                        |
-| ---------------------- | --------------------- | ------------------------------------ |
-| Breda → Paris          | ~~€50-80~~ **€88.40** | ~~€100-160~~ **€176.80 BOOKED**      |
-| Paris → Luxembourg     | ~~€15-35~~ **€54.00** | ~~€30-70~~ **€108.00 BOOKED**        |
-| Luxembourg → Frankfurt | ~~€25-40~~ **€19.99** | ~~€50-80~~ **€39.98 BOOKED**         |
-| Frankfurt → Venlo      | ~~€30-55~~ **€53.99** | ~~€60-110~~ **€107.98 BOOKED**       |
-| Venlo → Breda          | **€0 (NS card)**      | **€0 (NS card)**                     |
-| **Total Transport**    | **€120-210**          | **€240-420** (€432.76 booked so far) |
+| Leg                             | Per Person  | Total (2 pax)                         |
+| ------------------------------- | ----------- | ------------------------------------- |
+| Breda → Paris                   | **€88.40**  | **€176.80 BOOKED**                    |
+| Paris → Luxembourg              | **€54.00**  | **€108.00 BOOKED**                    |
+| Luxembourg → Breda (Wed eve)    | **€64.80**  | **€129.60 TO BOOK**                   |
+| ~~Lux → Frankfurt~~             | ~~€19.99~~  | ~~€39.98~~ **SUNK COST**              |
+| ~~Frankfurt → Venlo~~           | ~~€53.99~~  | ~~€107.98~~ **SUNK COST**             |
+| **Total Transport (new shape)** | **€207.20** | **€414.40** (after booking Lux→Breda) |
+| **Sunk Frankfurt train losses** | —           | **€147.96 unrecoverable**             |
 
 ---
 
@@ -116,18 +113,18 @@ The standard recommendation is 4 nights Paris. We chose 3-2-3 because:
 3. **Luxembourg interest**: User is genuinely interested, not just visiting a friend
 4. **Diminishing returns**: 3rd and 4th days in Paris often overlap; 3 focused days covers the essentials
 
-### Schedule Overview
-| Date       | Day   | Location               | Activity                                                                                             |
-| ---------- | ----- | ---------------------- | ---------------------------------------------------------------------------------------------------- |
-| Sat Jun 6  | Day 1 | Travel → Paris         | Arrive ~12:30, Eiffel Tower afternoon (walking, no metro)                                            |
-| Sun Jun 7  | Day 2 | Paris                  | **Guided tour** (Louvre + Montmartre + Notre-Dame, via metro)                                        |
-| Mon Jun 8  | Day 3 | Paris                  | Self-guided (Le Marais vintage shopping, Orangerie, Luxembourg Garden — **Uber, no metro**)          |
-| Tue Jun 9  | Day 4 | Paris → Luxembourg     | Morning in Paris, TGV 10:40→12:51, afternoon+evening Luxembourg                                      |
-| Wed Jun 10 | Day 5 | Luxembourg City        | Light morning (Casemates + wander), long lunch with friend from 12:30, coffee + casual walk + dinner |
-| Thu Jun 11 | Day 6 | Luxembourg → Frankfurt | Morning Luxembourg, train to Frankfurt, evening exploring                                            |
-| Fri Jun 12 | Day 7 | Frankfurt              | Full day sightseeing                                                                                 |
-| Sat Jun 13 | Day 8 | Frankfurt              | Full day sightseeing                                                                                 |
-| Sun Jun 14 | Day 9 | Frankfurt → Breda      | Morning walk, depart ~12:00, arrive Breda ~17:00                                                     |
+### Schedule Overview (revised Jun 3, 2026)
+| Date       | Day   | Location           | Activity                                                                                            |
+| ---------- | ----- | ------------------ | --------------------------------------------------------------------------------------------------- |
+| Sat Jun 6  | Day 1 | Travel → Paris     | Arrive ~12:30, Eiffel Tower afternoon (walking, no metro)                                           |
+| Sun Jun 7  | Day 2 | Paris              | **Guided tour** (Louvre + Montmartre + Notre-Dame, via metro)                                       |
+| Mon Jun 8  | Day 3 | Paris              | Self-guided (Le Marais vintage shopping, Orangerie, Luxembourg Garden — **Uber, no metro**)         |
+| Tue Jun 9  | Day 4 | Paris → Luxembourg | Morning in Paris, TGV 10:40→12:51, afternoon+evening Luxembourg                                     |
+| Wed Jun 10 | Day 5 | Luxembourg → Breda | Casemates AM, long lunch with friend 12:30-15:00, Chocolate House, **17:11 train back, home 22:19** |
+| Thu Jun 11 | Day 6 | Breda              | **11:00 Breda commitment** — rest of day at home                                                    |
+| Fri Jun 12 | Day 7 | TBD                | Pending wife discussion (Ghent? Home? Other?)                                                       |
+| Sat Jun 13 | Day 8 | TBD                | Pending wife discussion                                                                             |
+| Sun Jun 14 | Day 9 | TBD                | Pending wife discussion                                                                             |
 
 *Reference: [night-allocation-research.md](references/night-allocation-research.md)*
 
@@ -327,24 +324,23 @@ Paris has one of the best Vietnamese food scenes outside Vietnam, centered in th
 
 **Day 4 costs (2 pax):** Train from Paris €108 BOOKED, meals ~€50-70, apartment €125 (Day 4 portion) = **~€283-303**
 
-### Day 5 (Wed Jun 10): Light Old Town Morning + Long Lunch & Afternoon with Friend
-*Belval skipped — friend confirmed the campus has nothing to see. Day built around catching up with friend over a long lunch and coffee, not sight-hopping. Mudam + Dräi Eechelen dropped — Day 4 already covered the main scenic loop (Corniche, Pfaffenthal, Grund, Pétrusse).*
-*Core priorities: Casemates in the morning, then long lunch + Chocolate House + casual walk + dinner with friend.*
+### Day 5 (Wed Jun 10): Casemates + Long Lunch with Friend + Evening Train Home
+*REVISED Jun 3, 2026 — early return to NL for Thu Jun 11 11:00 Breda commitment. Day truncated at Chocolate House (16:30); evening walk + aperitif + dinner with friend dropped. Lunch + Chocolate House remain the friend visit.*
 
-| Time        | Activity                       | Details                                                                                                                                                                                         |
-| ----------- | ------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 09:30-10:00 | Breakfast                      | Hotel or bakery near Place d'Armes (~€5-8/pp). Sleep in if needed — no rush.                                                                                                                    |
-| 10:00-11:15 | Casemates du Bock              | 17th-century underground tunnels with Alzette Valley views. €8/pp. Opens 10 AM. The one must-do of the morning.                                                                                 |
-| 11:15-12:15 | Light wander                   | Constitution Square viewpoint → Notre-Dame Cathedral (free) → Grand Ducal Palace exterior → Place Guillaume II. Stop whenever you've had enough. Drift toward the lunch spot.                   |
-| **12:30**   | **Meet friend in city centre** | Place d'Armes or directly at the restaurant. Friend takes the free train Belval → Luxembourg Gare (~25-30 min) and tram/walk into the centre.                                                   |
-| 12:30-15:00 | **Long lunch with friend**     | Pick a brasserie with a terrace where lingering 2-2.5h is fine. **Schuman Restaurant** (European, €€-€€€, terrace, steak tartare + shared plates) works well — or let friend pick a local spot. |
-| 15:00-16:30 | **Chocolate House**            | Famous café directly across from the Palace — signature hot chocolate spoons, cakes. Friend's pick. Sit as long as you want.                                                                    |
-| 16:30-18:30 | Casual walk with friend        | Let friend lead — Corniche → Pfaffenthal lift down → Grund loop is the obvious one if he hasn't shown you yet. Otherwise just sit somewhere with a view.                                        |
-| 18:30-19:30 | Aperitif / Kachkéis & Riesling | Luxembourg's soft cheese spread with a glass of Moselle Riesling at a café. Or skip if lunch was huge and keep walking/chatting.                                                                |
-| 19:30-21:00 | Dinner with friend (optional)  | Skip if still full from lunch. Otherwise: **Batucada** (Brazilian steakhouse) or another local spot friend picks.                                                                               |
-| 21:00-21:30 | Sunset from Corniche           | Return to Chemin de la Corniche for sunset (~21:30 in June). Last Luxembourg evening.                                                                                                           |
+| Time        | Activity                       | Details                                                                                                                                                                                   |
+| ----------- | ------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 08:00-09:00 | **Pack + check out of Airbnb** | Bags packed, apartment cleaned per house rules, key in lockbox. Take bags to Lux Gare lockers (~€5-7/day). Don't carry them around all day.                                               |
+| 09:30-10:00 | Breakfast                      | Bakery near Place d'Armes (~€5-8/pp).                                                                                                                                                     |
+| 10:00-11:15 | Casemates du Bock              | 17th-century underground tunnels with Alzette Valley views. €8/pp. Opens 10 AM. The one must-do of the morning.                                                                           |
+| 11:15-12:15 | Light wander                   | Constitution Square viewpoint → Notre-Dame Cathedral (free) → Grand Ducal Palace exterior → Place Guillaume II. Drift toward the lunch spot.                                              |
+| **12:30**   | **Meet friend in city centre** | Place d'Armes or directly at the restaurant. Friend takes the free train Belval → Luxembourg Gare (~25-30 min). **Tell friend ahead: visit is lunch + Chocolate House; you leave 17:11.** |
+| 12:30-15:00 | **Long lunch with friend**     | Brasserie with terrace where lingering 2-2.5h is fine. **Schuman Restaurant** (European, €€-€€€, terrace) — or let friend pick.                                                           |
+| 15:00-16:30 | **Chocolate House**            | Famous café directly across from the Palace — signature hot chocolate spoons, cakes. Friend's pick.                                                                                       |
+| 16:30-16:50 | **Walk/bus to Lux Gare**       | ~15-20 min walk from centre to Gare, or 1-2 stops by free bus/tram. Pick up bags from lockers. Aim to be on platform by 17:00.                                                            |
+| **17:11**   | **Depart Luxembourg**          | IC/EC → Brussels-Midi → Breda (1 change, 5h 08m). €64.80/pp standard.                                                                                                                     |
+| 22:19       | **Arrive Breda**               | Home by ~22:45. Bed before midnight — fresh for 11:00 commitment Thursday.                                                                                                                |
 
-**Day 5 costs (2 pax):** Casemates €16, Chocolate House ~€15, long lunch ~€60-90, dinner ~€40-70 (if eaten), apartment €125 (Day 5 portion) = **~€216-296**
+**Day 5 costs (2 pax):** Casemates €16, Chocolate House ~€15, long lunch ~€60-90, Lux Gare lockers ~€7, train to Breda €129.60, apartment €125 (Day 5 portion, sleep at home Wed night) = **~€352-382** (dinner skipped — eat light on train or grab snacks at Brussels-Midi during transfer)
 
 ### Luxembourg Food Highlights
 
@@ -387,7 +383,18 @@ Luxembourg has a solid Vietnamese food scene:
 
 *References: [luxembourg-attractions-2026.md](references/luxembourg-attractions-2026.md), [luxembourg-food-2026.md](references/luxembourg-food-2026.md)*
 
-## 6. Frankfurt (3 Nights: Thu Jun 11 – Sun Jun 14)
+## 6. ~~Frankfurt (3 Nights: Thu Jun 11 – Sun Jun 14)~~ ❌ CANCELLED
+
+> ⚠️ **Section retained for historical record only.** Frankfurt leg cancelled Jun 3, 2026 due to Breda commitment Thu Jun 11 11:00.
+>
+> **Cancellation actions:**
+> - **Citadines hotel** (€293.70, Booking.com 5126519788) — cancel on Booking.com before **Jun 9 23:59 CEST** for full refund.
+> - **Frankfurt Card 2-day** (€45, Tang #92605108796, Ngo #92605108803) — email frankfurt-card.com to request refund. May be denied (Print@Home tickets).
+> - **Lux → Frankfurt train** (€39.98, DB 582684496693) — non-refundable, sunk cost.
+> - **Frankfurt → Venlo train** (€107.98, NS DNR GFFQWBK) — non-refundable, sunk cost.
+> - **Total unrecoverable**: €147.96 + possibly €45 = up to €193.
+
+### Original Frankfurt plan (cancelled)
 
 ### Accommodation: Citadines City Centre Frankfurt ✅ BOOKED
 - **Address**: Europa-Allee 23, Gallusviertel, 60327 Frankfurt | +49 69 9203850
@@ -582,81 +589,45 @@ This section consolidates the entire 9-day trip into one unified view. For full 
 | 19:00-20:30 | Dinner (Fu Lu Shou Inn or local spot)                               | Luxembourg Centre         |
 | 20:30-21:30 | Evening walk: Place Guillaume II & Place d'Armes                    | Luxembourg Centre         |
 
-### Day 5 — Wed Jun 10: Light Morning + Long Lunch & Afternoon with Friend
-| Time        | Activity                                               | Location            |
-| ----------- | ------------------------------------------------------ | ------------------- |
-| 09:30-10:00 | Breakfast                                              | Luxembourg Centre   |
-| 10:00-11:15 | Casemates du Bock (underground tunnels)                | Luxembourg Old Town |
-| 11:15-12:15 | Light wander: Constitution Sq, Notre-Dame, Palace ext. | Luxembourg Centre   |
-| **12:30**   | **Meet friend** (Place d'Armes or restaurant)          | Luxembourg Centre   |
-| 12:30-15:00 | Long lunch with friend (Schuman or friend's pick)      | Luxembourg Centre   |
-| 15:00-16:30 | Chocolate House (coffee + cakes, lingering)            | Luxembourg Centre   |
-| 16:30-18:30 | Casual walk with friend (Corniche / Grund loop)        | Luxembourg Old Town |
-| 18:30-19:30 | Aperitif / Kachkéis & Riesling                         | Luxembourg Centre   |
-| 19:30-21:00 | Dinner with friend (optional if still full)            | Luxembourg Centre   |
-| 21:00-21:30 | Sunset from Chemin de la Corniche                      | Luxembourg Old Town |
+### Day 5 — Wed Jun 10: Casemates + Long Lunch with Friend + Train Home (REVISED)
+| Time        | Activity                                                       | Location            |
+| ----------- | -------------------------------------------------------------- | ------------------- |
+| 08:00-09:00 | Pack, check out Airbnb, drop bags at Lux Gare lockers          | Bonnevoie → Gare    |
+| 09:30-10:00 | Breakfast                                                      | Luxembourg Centre   |
+| 10:00-11:15 | Casemates du Bock (underground tunnels)                        | Luxembourg Old Town |
+| 11:15-12:15 | Light wander: Constitution Sq, Notre-Dame, Palace ext.         | Luxembourg Centre   |
+| **12:30**   | **Meet friend** (Place d'Armes or restaurant)                  | Luxembourg Centre   |
+| 12:30-15:00 | Long lunch with friend (Schuman or friend's pick)              | Luxembourg Centre   |
+| 15:00-16:30 | Chocolate House (coffee + cakes, lingering)                    | Luxembourg Centre   |
+| 16:30-16:50 | Walk/bus to Lux Gare, pick up bags from lockers                | Luxembourg Gare     |
+| **17:11**   | **Depart Luxembourg → Brussels-Midi → Breda** (1 change, 5h08) | Train               |
+| **22:19**   | **Arrive Breda**, home ~22:45                                  | **Breda**           |
 
-### Day 6 — Thu Jun 11: Luxembourg → Frankfurt (Travel + Römerberg & Apple Wine)
-| Time        | Activity                                                    | Location                |
-| ----------- | ----------------------------------------------------------- | ----------------------- |
-| 08:00-09:00 | Breakfast, pack, check out                                  | Luxembourg              |
-| 09:15       | Depart Luxembourg (Bus 82122 → TGV 9551, 1 transfer)        | Luxembourg → Frankfurt  |
-| 13:00       | Arrive Frankfurt(Main)Hbf                                   | Frankfurt               |
-| 13:15-13:45 | U9 to Güterplatz, drop bags at Citadines (conf. 5126519788) | Frankfurt Europaviertel |
-| 13:45-14:30 | Lunch at Skyline Plaza (or U9 to Kleinmarkthalle)           | Frankfurt Europaviertel |
-| 15:30-17:00 | Römerberg & Old Town (Römer, Paulskirche)                   | Frankfurt Altstadt      |
-| 17:00-17:30 | Eiserner Steg bridge (skyline views)                        | Frankfurt Altstadt      |
-| 17:30-18:30 | Main Riverfront walk (south bank)                           | Frankfurt Sachsenhausen |
-| 19:00-21:00 | Apple wine evening at Zum Gemalten Haus                     | Frankfurt Sachsenhausen |
-| 21:00-21:30 | Evening walk in Sachsenhausen                               | Frankfurt Sachsenhausen |
+### Day 6 — Thu Jun 11: Breda (commitment day)
+| Time      | Activity                          | Location |
+| --------- | --------------------------------- | -------- |
+| Morning   | Rest at home, prep for commitment | Breda    |
+| **11:00** | **Breda commitment** (fixed)      | Breda    |
+| Afternoon | Rest / decompress                 | Breda    |
+| Evening   | Home dinner                       | Breda    |
 
-### Day 7 — Fri Jun 12: Frankfurt (Museums, Culture & Riverside)
-| Time        | Activity                                        | Location                |
-| ----------- | ----------------------------------------------- | ----------------------- |
-| 08:30-09:00 | Breakfast                                       | Frankfurt               |
-| 09:30-12:00 | Städel Museum (Botticelli to Picasso)           | Frankfurt Sachsenhausen |
-| 12:00-12:30 | Museum Embankment walk                          | Frankfurt Sachsenhausen |
-| 12:30-13:30 | Lunch at MainNizza (river terrace)              | Frankfurt Altstadt      |
-| 14:00-15:30 | Senckenberg Natural History Museum **OPTIONAL** | Frankfurt Bockenheim    |
-| 16:00-17:00 | Palmengarten (botanical gardens) **OPTIONAL**   | Frankfurt Bockenheim    |
-| 17:30-18:30 | Main Tower observation deck (200m, 360° views)  | Frankfurt Innenstadt    |
-| 19:00-20:30 | Dinner at Apfelwein Wagner (Grüne Soße!)        | Frankfurt Sachsenhausen |
-| 20:30-21:30 | Sunset at Eiserner Steg                         | Frankfurt Altstadt      |
+### Day 7 — Fri Jun 12: TBD (pending wife discussion)
+*Options on the table: Ghent overnight, day trip somewhere close (Antwerp/Maastricht), stay home and cancel leave for the day (reclaim 1 leave day), or chill in Breda.*
 
-### Day 8 — Sat Jun 13: Frankfurt (Sachsenhausen Deep Dive & Vietnamese Food)
-| Time        | Activity                                            | Location                |
-| ----------- | --------------------------------------------------- | ----------------------- |
-| 09:00-09:30 | Breakfast                                           | Frankfurt               |
-| 09:30-11:00 | Goethe House & Museum                               | Frankfurt Altstadt      |
-| 11:00-12:00 | Zeil shopping street & Hauptwache                   | Frankfurt Innenstadt    |
-| 12:00-13:00 | Vietnamese lunch at Góc Phố                         | Frankfurt Altstadt      |
-| 13:30-15:00 | Sachsenhausen afternoon walk (Schweizer Platz area) | Frankfurt Sachsenhausen |
-| 15:00-16:00 | Deutschherrnbrücke viewpoint **OPTIONAL**           | Frankfurt East          |
-| 16:00-17:00 | Relax at Main riverside café                        | Frankfurt Sachsenhausen |
-| 17:30-18:30 | Farewell apple wine at Lorsbacher Thal              | Frankfurt Sachsenhausen |
-| 19:00-20:30 | Farewell dinner at Fichtekränzi                     | Frankfurt Sachsenhausen |
-| 20:30-21:30 | Last evening walk: Eiserner Steg at sunset          | Frankfurt Altstadt      |
+### Day 8 — Sat Jun 13: TBD (pending wife discussion)
 
-### Day 9 — Sun Jun 14: Frankfurt → Venlo → Breda (Morning Walk & Departure)
-| Time             | Activity                                             | Location           |
-| ---------------- | ---------------------------------------------------- | ------------------ |
-| 08:30-09:00      | Breakfast                                            | Frankfurt          |
-| 09:00-11:00      | Morning walk: Römerberg → Mainkai                    | Frankfurt Altstadt |
-| 11:00-12:30      | Pack, check out, head to Frankfurt Hbf               | Frankfurt          |
-| 13:08            | Depart Frankfurt Hbf (DNR: GFFQWBK)                  | Frankfurt → Venlo  |
-| 15:56            | Arrive Venlo, transfer to NS domestic (free)         | Venlo              |
-| **~17:15-17:30** | **Arrive Breda** (safe buffer before 20:00 deadline) | **Breda**          |
+### Day 9 — Sun Jun 14: TBD (pending wife discussion)
+*Note: original Frankfurt → Breda return train (NS DNR GFFQWBK) is non-refundable but cancelled — sunk cost.*
 
-### Trip Rhythm Summary
+### Trip Rhythm Summary (revised)
 
-| Phase          | Days                                   | Nights | Vibe                                          |
-| -------------- | -------------------------------------- | ------ | --------------------------------------------- |
-| **Paris**      | Days 1-3 (+ morning Day 4)             | 3      | Grand monuments, food, culture, energy        |
-| **Travel Day** | Day 4 afternoon                        | —      | TGV, easy transition                          |
-| **Luxembourg** | Days 4 evening - 5 (+ morning Day 6)   | 2      | Compact, scenic, friend visit, free transport |
-| **Travel Day** | Day 6 morning                          | —      | Train through Moselle Valley                  |
-| **Frankfurt**  | Days 6 afternoon - 8 (+ morning Day 9) | 3      | Apple wine, museums, riverside, local food    |
-| **Return**     | Day 9 afternoon                        | —      | ICE home, arrive with buffer                  |
+| Phase            | Days                          | Nights | Vibe                                          |
+| ---------------- | ----------------------------- | ------ | --------------------------------------------- |
+| **Paris**        | Days 1-3 (+ morning Day 4)    | 3      | Grand monuments, food, culture, energy        |
+| **Travel Day**   | Day 4 afternoon               | —      | TGV, easy transition                          |
+| **Luxembourg**   | Day 4 evening - Day 5         | 2      | Compact, scenic, friend visit, free transport |
+| **Return to NL** | Day 5 evening (17:11 → 22:19) | —      | IC via Brussels, home Wed night               |
+| **Breda + TBD**  | Day 6 - Day 9                 | 4      | Thu commitment, Fri-Sun pending plan          |
 
 ### Key Booking Deadlines
 
@@ -671,37 +642,43 @@ This section consolidates the entire 9-day trip into one unified view. For full 
 
 ## 8. Total Cost Estimate
 
-### Cost by Category (2 persons)
+### Cost by Category (2 persons) — REVISED Jun 3, 2026
 
-| Category                     | Low Estimate | High Estimate | Notes                                                                                                                                       |
-| ---------------------------- | ------------ | ------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Inter-city Transport**     | €240         | €420          | 4 train legs (€432.76 booked: Eurostar €176.80 + TGV €108 + Lux→Frankfurt €39.98 + Frankfurt→Venlo €107.98; Venlo→Breda free with NS card)  |
-| **Accommodation (8 nights)** | €1,184.58    | €1,184.58     | All 3 cities BOOKED — fixed total                                                                                                           |
-| — Paris (3 nights)           | €640.58      | €640.58       | **Hotel le Relais Saint Charles — BOOKED** (€640.58 total, NON-REFUNDABLE, Trip.com 1658111551817085, paid PayPal)                          |
-| — Luxembourg (2 nights)      | €250         | €250          | **Appartement à Bonnevoie (Airbnb) — BOOKED** (€250 total, free cancel before Jun 4 3PM, code HMY5YR3QC3)                                   |
-| — Frankfurt (3 nights)       | €294         | €294          | **Citadines City Centre Frankfurt — BOOKED** (€293.70 total, free cancel before Jun 9 11:59 PM, conf. 5126519788)                           |
-| **Attractions & Museums**    | €360         | €415          | All ticketed sights across 3 cities                                                                                                         |
-| — Paris                      | €190         | €200          | Eiffel Tower (2nd fl + champagne), guided tour (Louvre+Montmartre), Orangerie                                                               |
-| — Luxembourg                 | €30          | €45           | Casemates du Bock, MUDAM                                                                                                                    |
-| — Frankfurt                  | €130         | €150          | Städel, Senckenberg, Palmengarten, Main Tower, Goethe House                                                                                 |
-| **Food & Drinks**            | €590         | €820          | All meals, breakfasts, snacks, drinks                                                                                                       |
-| — Paris (3 days)             | €230         | €300          | 6 main meals + breakfasts                                                                                                                   |
-| — Luxembourg (2 days)        | €130         | €180          | 4 main meals + breakfasts                                                                                                                   |
-| — Frankfurt (3.5 days)       | €230         | €340          | 7 main meals + breakfasts + market snacks                                                                                                   |
-| **Local Transport**          | €90          | €120          | Metro/bus/tram within cities                                                                                                                |
-| — Paris                      | €90          | €110          | Uber rides (no metro) — hotel in 15th arr., longer cross-city rides                                                                         |
-| — Luxembourg                 | €0           | €0            | Free public transport!                                                                                                                      |
-| — Frankfurt                  | €53          | €53           | **BOOKED** — Frankfurt Card 2-day €45 ($48.90) + Day 8 RMV day ticket ~€8                                                                   |
-| **Travel Insurance**         | €37.26       | €37.26        | **BOOKED** — Allianz Assistance Kortlopende Uitgebreid (205) via Independer, polis QNLT19YPO139 (2 adults, 9 days, Europe, MacBook covered) |
-| **Miscellaneous**            | €50          | €100          | Souvenirs, tips, SIM data, unexpected costs                                                                                                 |
+| Category                                   | Low Estimate | High Estimate | Notes                                                                                                                      |
+| ------------------------------------------ | ------------ | ------------- | -------------------------------------------------------------------------------------------------------------------------- |
+| **Inter-city Transport**                   | €414.40      | €414.40       | 3 active legs: Eurostar €176.80 + TGV €108 + Lux→Breda €129.60 (TO BOOK). Frankfurt legs (€147.96) cancelled — sunk.       |
+| **Accommodation (5 nights)**               | €890.58      | €890.58       | Paris €640.58 + Luxembourg €250. Frankfurt €293.70 will refund (cancel by Jun 9 23:59).                                    |
+| — Paris (3 nights)                         | €640.58      | €640.58       | **Hotel le Relais Saint Charles — BOOKED** (€640.58 total, NON-REFUNDABLE, Trip.com 1658111551817085, paid PayPal)         |
+| — Luxembourg (2 nights)                    | €250         | €250          | **Appartement à Bonnevoie (Airbnb) — BOOKED** (€250 total, code HMY5YR3QC3) — keep as-is                                   |
+| — ~~Frankfurt (3 nights)~~                 | —            | —             | **CANCEL by Jun 9 23:59** for full €293.70 refund. Booking.com 5126519788, PIN 8038.                                       |
+| — Fri-Sun (Jun 12-14)                      | TBD          | TBD           | Pending wife discussion                                                                                                    |
+| **Attractions & Museums**                  | €214         | €214          | Paris €190-200 + Luxembourg Casemates €16. Frankfurt attractions dropped. (Frankfurt Card €45 — try to refund, else sunk.) |
+| — Paris                                    | €190         | €200          | Eiffel Tower (2nd fl + champagne), guided tour (Louvre+Montmartre), Orangerie                                              |
+| — Luxembourg                               | €16          | €16           | Casemates du Bock only (MUDAM dropped)                                                                                     |
+| — ~~Frankfurt Card~~                       | —            | —             | €45 — request refund from frankfurt-card.com; may be denied (sunk)                                                         |
+| **Food & Drinks**                          | €360         | €480          | Paris + Luxembourg only; Fri-Sun TBD                                                                                       |
+| — Paris (3 days)                           | €230         | €300          | 6 main meals + breakfasts                                                                                                  |
+| — Luxembourg (1.5 days)                    | €130         | €180          | Lunch + dinner Tue, breakfast + long lunch + Chocolate House Wed                                                           |
+| **Local Transport**                        | €90          | €110          | Paris Uber only (Luxembourg free, no Frankfurt)                                                                            |
+| **Travel Insurance**                       | €37.26       | €37.26        | **BOOKED** — Allianz QNLT19YPO139 — coverage unchanged                                                                     |
+| **Miscellaneous**                          | €50          | €100          | Souvenirs, tips, SIM data, unexpected costs                                                                                |
+| **Sunk losses (cancelled Frankfurt legs)** | €147.96      | €192.96       | Lux→FRA €40 + FRA→Venlo €108 + Frankfurt Card €45 (if not refunded)                                                        |
 
-### Grand Total
+### Grand Total — REVISED (Paris + Luxembourg + cancelled Frankfurt; Fri-Sun TBD)
 
-| Scenario                                   | Total (2 persons) | Per Person |
-| ------------------------------------------ | ----------------- | ---------- |
-| **Budget** (early booking, cheaper meals)  | **€2,545**        | **€1,272** |
-| **Mid-range** (comfortable, some splurges) | **€2,705**        | **€1,352** |
-| **Upper** (mid-range hotels, full dining)  | **€3,090**        | **€1,545** |
+| Line                                          | Total (2 pax)    |
+| --------------------------------------------- | ---------------- |
+| Transport (3 active legs)                     | €414.40          |
+| Accommodation (Paris + Luxembourg)            | €890.58          |
+| Attractions Paris + Luxembourg                | €206-216         |
+| Food Paris + Luxembourg                       | €360-480         |
+| Local transport                               | €90-110          |
+| Travel insurance                              | €37.26           |
+| Misc                                          | €50-100          |
+| **Subtotal (committed trip through Wed eve)** | **€2,048-2,248** |
+| Sunk Frankfurt losses                         | €148-193         |
+| **Total with sunk costs (no Fri-Sun)**        | **€2,196-2,441** |
+| Fri Jun 12 - Sun Jun 14 (TBD)                 | +0 to +€500      |
 
 *Updated 2026-05-05: All 8 nights of accommodation BOOKED (€1,184.58 total). Paris €640.58 (+€251-311 vs initial estimate; rebooked to Hotel le Relais Saint Charles via Trip.com after PayPal-payment slip on the original ibis booking — saved €22 vs ibis and €164 vs Booking.com listing for the same room). Luxembourg €250 (-€10-150 vs estimate). Frankfurt Citadines €294 (-€6 to -€186 vs estimate). Paris Uber bumped €30 for longer rides from 15th arr.*
 
@@ -806,6 +783,37 @@ On transfer days (Day 4: Paris → Luxembourg, Day 6: Luxembourg → Frankfurt),
 Eiffel Tower 2nd floor + champagne tickets purchased (2 adults, €89 total). No time limit, elevator access. Backup no longer needed.
 
 ## 11. URGENT: Booking Action Items
+
+> **REVISED Jun 3, 2026 — 3 days until departure. Frankfurt leg cancelled (see Section 6). New action list below.**
+
+### 🚨 Revised Action List (Jun 3, 2026)
+
+| Priority           | Action                                                 | Deadline                | Status                                                                                                       |
+| ------------------ | ------------------------------------------------------ | ----------------------- | ------------------------------------------------------------------------------------------------------------ |
+| 🔴 **DO TODAY**     | **Book Lux → Breda train** (17:11 Wed Jun 10, €129.60) | Today/tomorrow          | Standard fare €64.80/pp via b-europe.com or NS International. Lock before price rises.                       |
+| 🔴 **DO TODAY**     | **Cancel Citadines Frankfurt** on Booking.com          | **Jun 9 23:59 CEST**    | Booking.com conf. 5126519788, PIN 8038. Full refund €293.70.                                                 |
+| 🟡 **EMAIL TODAY**  | **Request Frankfurt Card refund**                      | ASAP                    | Email frankfurt-card.com. Tickets #92605108796 (Tang), #92605108803 (Ngo). May be denied — try anyway.       |
+| 🟡 **TELL FRIEND**  | **Notify Luxembourg friend** of new departure          | This week               | Lunch + Chocolate House is the visit; you leave 17:11 Wed. No evening walk/dinner.                           |
+| 🟢 **DO Wed AM**    | Drop bags at **Luxembourg Gare lockers** Wed morning   | Wed Jun 10              | ~€5-7/day. Frees you up for Casemates and lunch unencumbered.                                                |
+| ⚪ **NO ACTION**    | Luxembourg Airbnb                                      | Free-cancel Jun 4 15:00 | **Keep** — still using Tue night and Wed daytime. Don't cancel.                                              |
+| ⚪ **NO ACTION**    | Travel insurance (Allianz QNLT19YPO139)                | —                       | Coverage unchanged — still valid for any Europe travel within 9-day window.                                  |
+| ❌ **SUNK COSTS**   | Lux → Frankfurt train (€39.98)                         | —                       | Super Sparpreis, non-refundable. Don't board. €39.98 lost.                                                   |
+| ❌ **SUNK COSTS**   | Frankfurt → Venlo train (€107.98)                      | —                       | NS Int'l Non-flex, non-refundable. Don't board. €107.98 lost.                                                |
+| 🤝 **WIFE DISCUSS** | Fri Jun 12 - Sun Jun 14 plan                           | Before Wed Jun 10       | Options: Ghent overnight, day trips, stay home + reclaim leave for Fri, etc. Lock plan before leaving Paris. |
+
+### 💰 Money flow summary
+
+| Recover                                                                         | Lose                                         |
+| ------------------------------------------------------------------------------- | -------------------------------------------- |
+| Citadines refund: **+€293.70**                                                  | Lux → Frankfurt train: **−€39.98** (sunk)    |
+| Frankfurt Card (maybe): **+€45**                                                | Frankfurt → Venlo train: **−€107.98** (sunk) |
+|                                                                                 | New Lux → Breda train: **−€129.60**          |
+| **Total recovery: €293.70-338.70**                                              | **Total new/sunk spend: €277.56**            |
+| **Net change vs Frankfurt plan: +€16 to +€61 saved** (before any Fri-Sun spend) |
+
+---
+
+### Previous Action Items (mostly DONE, retained for reference)
 
 > **Today is April 12, 2026. Several booking windows are now critical — 55 days until departure!**
 
