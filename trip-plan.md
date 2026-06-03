@@ -117,17 +117,17 @@ The standard recommendation is 4 nights Paris. We chose 3-2-3 because:
 4. **Diminishing returns**: 3rd and 4th days in Paris often overlap; 3 focused days covers the essentials
 
 ### Schedule Overview
-| Date       | Day   | Location               | Activity                                                                                    |
-| ---------- | ----- | ---------------------- | ------------------------------------------------------------------------------------------- |
-| Sat Jun 6  | Day 1 | Travel → Paris         | Arrive ~12:30, Eiffel Tower afternoon (walking, no metro)                                   |
-| Sun Jun 7  | Day 2 | Paris                  | **Guided tour** (Louvre + Montmartre + Notre-Dame, via metro)                               |
-| Mon Jun 8  | Day 3 | Paris                  | Self-guided (Le Marais vintage shopping, Orangerie, Luxembourg Garden — **Uber, no metro**) |
-| Tue Jun 9  | Day 4 | Paris → Luxembourg     | Morning in Paris, TGV 10:40→12:51, afternoon+evening Luxembourg                             |
-| Wed Jun 10 | Day 5 | Luxembourg City        | Morning sightseeing, afternoon Belval campus + friend                                       |
-| Thu Jun 11 | Day 6 | Luxembourg → Frankfurt | Morning Luxembourg, train to Frankfurt, evening exploring                                   |
-| Fri Jun 12 | Day 7 | Frankfurt              | Full day sightseeing                                                                        |
-| Sat Jun 13 | Day 8 | Frankfurt              | Full day sightseeing                                                                        |
-| Sun Jun 14 | Day 9 | Frankfurt → Breda      | Morning walk, depart ~12:00, arrive Breda ~17:00                                            |
+| Date       | Day   | Location               | Activity                                                                                             |
+| ---------- | ----- | ---------------------- | ---------------------------------------------------------------------------------------------------- |
+| Sat Jun 6  | Day 1 | Travel → Paris         | Arrive ~12:30, Eiffel Tower afternoon (walking, no metro)                                            |
+| Sun Jun 7  | Day 2 | Paris                  | **Guided tour** (Louvre + Montmartre + Notre-Dame, via metro)                                        |
+| Mon Jun 8  | Day 3 | Paris                  | Self-guided (Le Marais vintage shopping, Orangerie, Luxembourg Garden — **Uber, no metro**)          |
+| Tue Jun 9  | Day 4 | Paris → Luxembourg     | Morning in Paris, TGV 10:40→12:51, afternoon+evening Luxembourg                                      |
+| Wed Jun 10 | Day 5 | Luxembourg City        | Light morning (Casemates + wander), long lunch with friend from 12:30, coffee + casual walk + dinner |
+| Thu Jun 11 | Day 6 | Luxembourg → Frankfurt | Morning Luxembourg, train to Frankfurt, evening exploring                                            |
+| Fri Jun 12 | Day 7 | Frankfurt              | Full day sightseeing                                                                                 |
+| Sat Jun 13 | Day 8 | Frankfurt              | Full day sightseeing                                                                                 |
+| Sun Jun 14 | Day 9 | Frankfurt → Breda      | Morning walk, depart ~12:00, arrive Breda ~17:00                                                     |
 
 *Reference: [night-allocation-research.md](references/night-allocation-research.md)*
 
@@ -319,36 +319,32 @@ Paris has one of the best Vietnamese food scenes outside Vietnam, centered in th
 | 12:51       | Arrive Luxembourg Gare                  | Walk or free bus/tram to city center (15-20 min). Drop luggage at Gare lockers (~€5) or carry to lunch.                                                                                             |
 | 13:00-14:30 | Lunch near Place d'Armes                | Arrive early enough for proper sit-down lunch in old town (apartment check-in not until 15:00)                                                                                                      |
 | 14:30-15:00 | Bus/walk to apartment, check-in (15:00) | Bonnevoie apartment — self check-in via lockbox at 93 Rue Pierre Krier. Drop bags. Gromperekichelcher snack from Place d'Armes street vendor before/after.                                          |
-| 16:00-17:30 | Chemin de la Corniche walk              | "Europe's Most Beautiful Balcony" — 600m rampart promenade with stunning views of Alzette Valley, Grund rooftops, and bridges. Free.                                                                |
-| 17:30-18:00 | Pfaffenthal Panoramic Elevator          | Free glass elevator (71m) down to Pfaffenthal valley — panoramic views                                                                                                                              |
-| 18:00-18:45 | Grund District stroll                   | Wander riverside cobblestone streets in the lower town                                                                                                                                              |
+| 16:00-17:00 | Chemin de la Corniche walk              | "Europe's Most Beautiful Balcony" — 600m rampart promenade with stunning views of Alzette Valley, Grund rooftops, and bridges. Free.                                                                |
+| 17:00-17:30 | Pfaffenthal Panoramic Elevator          | Free glass elevator (71m) down to Pfaffenthal valley — panoramic views                                                                                                                              |
+| 17:30-18:45 | Grund District + Pétrusse Valley walk   | Riverside cobblestone streets in the lower town, then continue along the Pétrusse stream — leafy park path beneath Adolphe Bridge. Friend's tip: the Pétrusse walk in the lower city.               |
 | 19:00-20:30 | Dinner                                  | **Fu Lu Shou Inn** (Vietnamese/Asian, €€-€€€, 4.4/5) — pho, bo bun, spring rolls. Or local: try **Judd mat Gaardebounen** (national dish: smoked pork with broad beans) at a traditional restaurant |
 | 20:30-21:30 | Evening walk                            | Place Guillaume II & Place d'Armes lit up at night. Sunset ~21:30 in June.                                                                                                                          |
 
 **Day 4 costs (2 pax):** Train from Paris €108 BOOKED, meals ~€50-70, apartment €125 (Day 4 portion) = **~€283-303**
 
-### Day 5 (Wed Jun 10): Luxembourg Morning + Belval University Visit with Friend
-*Morning sightseeing solo, then afternoon at Belval campus with friend*
-*Core priorities: Casemates du Bock morning + friend visit from afternoon onward.*
+### Day 5 (Wed Jun 10): Light Old Town Morning + Long Lunch & Afternoon with Friend
+*Belval skipped — friend confirmed the campus has nothing to see. Day built around catching up with friend over a long lunch and coffee, not sight-hopping. Mudam + Dräi Eechelen dropped — Day 4 already covered the main scenic loop (Corniche, Pfaffenthal, Grund, Pétrusse).*
+*Core priorities: Casemates in the morning, then long lunch + Chocolate House + casual walk + dinner with friend.*
 
-| Time        | Activity                                               | Details                                                                                                                                                 |
-| ----------- | ------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 08:30-09:15 | Breakfast                                              | Hotel or bakery near Place d'Armes (~€5-8/pp)                                                                                                           |
-| 09:15-10:00 | Morning walk: Place Guillaume II & Constitution Square | Explore upper town squares before crowds arrive. Constitution Square viewpoint.                                                                         |
-| 10:00-11:15 | Casemates du Bock                                      | 17th-century underground tunnels with Alzette Valley views. €8/pp. Opens 10 AM. Allow 60-75 min.                                                        |
-| 11:15-11:30 | Bock Promontory viewpoint                              | Fortress overlook of Grund and riverside — free, right next to casemates                                                                                |
-| 11:30-12:00 | Notre-Dame Cathedral                                   | Gothic Revival church, Grand Ducal family crypt. Free entry, 15-30 min.                                                                                 |
-| 12:00-12:15 | Grand Ducal Palace                                     | Exterior & guard area (interior tours July-Aug only). Photos of the ornate Renaissance façade.                                                          |
-| 12:15-13:00 | Lunch                                                  | **Il Tocco Ristorante** (Italian, €, 4.3/5) — great pizza/pasta, budget-friendly. Or **Mr Mai Vietnam Food** (Vietnamese, €, 4.8/5) — excellent bo bun. |
-| ~13:15      | Train to Belval-Université                             | Free train from Luxembourg Gare → Belval-Université (~25-30 min). Frequent service.                                                                     |
-| ~13:45      | Arrive Belval-Université                               | Meet friend at campus. University of Luxembourg main campus — modern complex with Blast Furnace landmark.                                               |
-| 14:00-17:00 | Afternoon with friend                                  | Visit campus, explore Belval area, hang out. Flexible — let friend show you around.                                                                     |
-| ~17:15      | Train back to Luxembourg City with friend              | Free train Belval-Université → Luxembourg Gare (~25-30 min). Friend can join for dinner in the city.                                                    |
-| 18:00-18:30 | Kachkéis & Riesling                                    | Try Luxembourg's soft cheese spread (Kachkéis) with a glass of Moselle Riesling at a café                                                               |
-| 19:00-20:30 | Farewell dinner with friend                            | **Schuman Restaurant** (European, €€-€€€) — steak tartare, shared plates, terrace. Or **Batucada** (Brazilian steakhouse, €€-€€€) for meat lovers.      |
-| 20:30-21:30 | Sunset from Corniche                                   | Return to Chemin de la Corniche for sunset views (~21:30 in June). Last Luxembourg evening.                                                             |
+| Time        | Activity                       | Details                                                                                                                                                                                         |
+| ----------- | ------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 09:30-10:00 | Breakfast                      | Hotel or bakery near Place d'Armes (~€5-8/pp). Sleep in if needed — no rush.                                                                                                                    |
+| 10:00-11:15 | Casemates du Bock              | 17th-century underground tunnels with Alzette Valley views. €8/pp. Opens 10 AM. The one must-do of the morning.                                                                                 |
+| 11:15-12:15 | Light wander                   | Constitution Square viewpoint → Notre-Dame Cathedral (free) → Grand Ducal Palace exterior → Place Guillaume II. Stop whenever you've had enough. Drift toward the lunch spot.                   |
+| **12:30**   | **Meet friend in city centre** | Place d'Armes or directly at the restaurant. Friend takes the free train Belval → Luxembourg Gare (~25-30 min) and tram/walk into the centre.                                                   |
+| 12:30-15:00 | **Long lunch with friend**     | Pick a brasserie with a terrace where lingering 2-2.5h is fine. **Schuman Restaurant** (European, €€-€€€, terrace, steak tartare + shared plates) works well — or let friend pick a local spot. |
+| 15:00-16:30 | **Chocolate House**            | Famous café directly across from the Palace — signature hot chocolate spoons, cakes. Friend's pick. Sit as long as you want.                                                                    |
+| 16:30-18:30 | Casual walk with friend        | Let friend lead — Corniche → Pfaffenthal lift down → Grund loop is the obvious one if he hasn't shown you yet. Otherwise just sit somewhere with a view.                                        |
+| 18:30-19:30 | Aperitif / Kachkéis & Riesling | Luxembourg's soft cheese spread with a glass of Moselle Riesling at a café. Or skip if lunch was huge and keep walking/chatting.                                                                |
+| 19:30-21:00 | Dinner with friend (optional)  | Skip if still full from lunch. Otherwise: **Batucada** (Brazilian steakhouse) or another local spot friend picks.                                                                               |
+| 21:00-21:30 | Sunset from Corniche           | Return to Chemin de la Corniche for sunset (~21:30 in June). Last Luxembourg evening.                                                                                                           |
 
-**Day 5 costs (2 pax):** Casemates €16, meals ~€70-100, apartment €125 (Day 5 portion) = **~€211-241**
+**Day 5 costs (2 pax):** Casemates €16, Chocolate House ~€15, long lunch ~€60-90, dinner ~€40-70 (if eaten), apartment €125 (Day 5 portion) = **~€216-296**
 
 ### Luxembourg Food Highlights
 
@@ -384,10 +380,10 @@ Luxembourg has a solid Vietnamese food scene:
 | Category                                                   | Estimated Cost |
 | ---------------------------------------------------------- | -------------- |
 | Accommodation (2 nights, Appartement à Bonnevoie — BOOKED) | **€250**       |
-| Attractions (Casemates, MUDAM)                             | €30-45         |
-| Food (4 meals out + breakfasts + snacks)                   | €130-180       |
+| Attractions (Casemates only)                               | €16            |
+| Food (long lunch + Chocolate House + dinner + breakfasts)  | €145-220       |
 | Local transport                                            | €0 (free!)     |
-| **Luxembourg Total (2 pax)**                               | **€410-475**   |
+| **Luxembourg Total (2 pax)**                               | **€411-500**   |
 
 *References: [luxembourg-attractions-2026.md](references/luxembourg-attractions-2026.md), [luxembourg-food-2026.md](references/luxembourg-food-2026.md)*
 
@@ -572,34 +568,33 @@ This section consolidates the entire 9-day trip into one unified view. For full 
 | 20:30-21:30 | Evening Seine stroll, Uber back to hotel (~€15-18) **OPTIONAL**                                      | Paris 1st/4th    |
 
 ### Day 4 — Tue Jun 9: Paris → Luxembourg City (Travel + Evening Exploring)
-| Time        | Activity                                                            | Location               |
-| ----------- | ------------------------------------------------------------------- | ---------------------- |
-| 09:00-09:45 | Pack, check out, store luggage at hotel or Gare de l'Est            | Paris                  |
-| 09:45-10:20 | Walk to Gare de l'Est (or quick Canal Saint-Martin stroll en route) | Paris 10th             |
-| 10:40       | Depart Paris Gare de l'Est (TGV INOUI 2815 direct, Ref: UQKH22)     | Paris → Luxembourg     |
-| 12:51       | Arrive Luxembourg Gare                                              | Luxembourg             |
-| 13:00-14:30 | Lunch near Place d'Armes (apartment check-in not until 15:00)       | Luxembourg Centre      |
-| 14:30-15:00 | Bus/walk to Bonnevoie apartment, self check-in via lockbox at 15:00 | Luxembourg Bonnevoie   |
-| 16:00-17:30 | Chemin de la Corniche ("Europe's Most Beautiful Balcony")           | Luxembourg Old Town    |
-| 17:30-18:00 | Pfaffenthal Panoramic Elevator                                      | Luxembourg Pfaffenthal |
-| 18:00-18:45 | Grund District stroll (lower town riverside)                        | Luxembourg Grund       |
-| 19:00-20:30 | Dinner (Fu Lu Shou Inn or local spot)                               | Luxembourg Centre      |
-| 20:30-21:30 | Evening walk: Place Guillaume II & Place d'Armes                    | Luxembourg Centre      |
+| Time        | Activity                                                            | Location                  |
+| ----------- | ------------------------------------------------------------------- | ------------------------- |
+| 09:00-09:45 | Pack, check out, store luggage at hotel or Gare de l'Est            | Paris                     |
+| 09:45-10:20 | Walk to Gare de l'Est (or quick Canal Saint-Martin stroll en route) | Paris 10th                |
+| 10:40       | Depart Paris Gare de l'Est (TGV INOUI 2815 direct, Ref: UQKH22)     | Paris → Luxembourg        |
+| 12:51       | Arrive Luxembourg Gare                                              | Luxembourg                |
+| 13:00-14:30 | Lunch near Place d'Armes (apartment check-in not until 15:00)       | Luxembourg Centre         |
+| 14:30-15:00 | Bus/walk to Bonnevoie apartment, self check-in via lockbox at 15:00 | Luxembourg Bonnevoie      |
+| 16:00-17:00 | Chemin de la Corniche ("Europe's Most Beautiful Balcony")           | Luxembourg Old Town       |
+| 17:00-17:30 | Pfaffenthal Panoramic Elevator                                      | Luxembourg Pfaffenthal    |
+| 17:30-18:45 | Grund District + Pétrusse Valley walk (lower town)                  | Luxembourg Grund/Pétrusse |
+| 19:00-20:30 | Dinner (Fu Lu Shou Inn or local spot)                               | Luxembourg Centre         |
+| 20:30-21:30 | Evening walk: Place Guillaume II & Place d'Armes                    | Luxembourg Centre         |
 
-### Day 5 — Wed Jun 10: Luxembourg Morning + Belval University Visit with Friend
-| Time        | Activity                                               | Location              |
-| ----------- | ------------------------------------------------------ | --------------------- |
-| 08:30-09:15 | Breakfast                                              | Luxembourg Centre     |
-| 09:15-10:00 | Place Guillaume II & Constitution Square               | Luxembourg Upper Town |
-| 10:00-11:15 | Casemates du Bock (underground tunnels)                | Luxembourg Old Town   |
-| 11:15-12:00 | Notre-Dame Cathedral → Grand Ducal Palace exterior     | Luxembourg Centre     |
-| 12:15-13:00 | Lunch (Il Tocco or Mr Mai Vietnam Food)                | Luxembourg Centre     |
-| ~13:15      | Train to Belval-Université (free, ~25-30 min)          | Luxembourg → Belval   |
-| 14:00-17:00 | University of Luxembourg visit + afternoon with friend | Belval-Université     |
-| ~17:15      | Train back to Luxembourg City with friend              | Belval → Luxembourg   |
-| 18:00-18:30 | Kachkéis & Moselle Riesling at a café                  | Luxembourg Centre     |
-| 19:00-20:30 | Farewell dinner with friend (Schuman or Batucada)      | Luxembourg Centre     |
-| 20:30-21:30 | Sunset from Chemin de la Corniche                      | Luxembourg Old Town   |
+### Day 5 — Wed Jun 10: Light Morning + Long Lunch & Afternoon with Friend
+| Time        | Activity                                               | Location            |
+| ----------- | ------------------------------------------------------ | ------------------- |
+| 09:30-10:00 | Breakfast                                              | Luxembourg Centre   |
+| 10:00-11:15 | Casemates du Bock (underground tunnels)                | Luxembourg Old Town |
+| 11:15-12:15 | Light wander: Constitution Sq, Notre-Dame, Palace ext. | Luxembourg Centre   |
+| **12:30**   | **Meet friend** (Place d'Armes or restaurant)          | Luxembourg Centre   |
+| 12:30-15:00 | Long lunch with friend (Schuman or friend's pick)      | Luxembourg Centre   |
+| 15:00-16:30 | Chocolate House (coffee + cakes, lingering)            | Luxembourg Centre   |
+| 16:30-18:30 | Casual walk with friend (Corniche / Grund loop)        | Luxembourg Old Town |
+| 18:30-19:30 | Aperitif / Kachkéis & Riesling                         | Luxembourg Centre   |
+| 19:30-21:00 | Dinner with friend (optional if still full)            | Luxembourg Centre   |
+| 21:00-21:30 | Sunset from Chemin de la Corniche                      | Luxembourg Old Town |
 
 ### Day 6 — Thu Jun 11: Luxembourg → Frankfurt (Travel + Römerberg & Apple Wine)
 | Time        | Activity                                                    | Location                |
