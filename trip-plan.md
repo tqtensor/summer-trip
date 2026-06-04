@@ -388,7 +388,7 @@ Luxembourg has a solid Vietnamese food scene:
 > ⚠️ **Section retained for historical record only.** Frankfurt leg cancelled Jun 3, 2026 due to Breda commitment Thu Jun 11 11:00.
 >
 > **Cancellation actions:**
-> - **Citadines hotel** (€293.70, Booking.com 5126519788) — cancel on Booking.com before **Jun 9 23:59 CEST** for full refund.
+> - **Citadines hotel** (€293.70, Booking.com 5126519788) — ✅ **CANCELLED Jun 3, 2026** — free of charge, card not charged. Confirmed by Booking.com (PIN 8038).
 > - **Frankfurt Card 2-day** (€45, Tang #92605108796, Ngo #92605108803) — email frankfurt-card.com to request refund. May be denied (Print@Home tickets).
 > - **Lux → Frankfurt train** (€39.98, DB 582684496693) — non-refundable, sunk cost.
 > - **Frankfurt → Venlo train** (€107.98, NS DNR GFFQWBK) — non-refundable, sunk cost.
@@ -396,12 +396,12 @@ Luxembourg has a solid Vietnamese food scene:
 
 ### Original Frankfurt plan (cancelled)
 
-### Accommodation: Citadines City Centre Frankfurt ✅ BOOKED
+### Accommodation: Citadines City Centre Frankfurt ❌ CANCELLED (Jun 3, 2026)
 - **Address**: Europa-Allee 23, Gallusviertel, 60327 Frankfurt | +49 69 9203850
 - **Booking.com confirmation**: **5126519788** | PIN **8038** (confidential)
 - **Room**: Classic Double Room (23 m²), 2 adults, with in-room safe ✅
-- **Total**: **€293.70** (€281.70 charged Jun 8 via PayPal; €12 city tax at property)
-- **Cancellation**: Free until **Jun 9, 2026 11:59 PM CEST**
+- **Total**: **€293.70** — **€0 charged** (cancellation confirmed free of charge by Booking.com)
+- **Cancellation status**: ✅ **CONFIRMED CANCELLED Jun 3, 2026** — free, card not charged. Scheduled payment also cancelled.
 - **Check-in**: Thu Jun 11 from **3:00 PM** (24h front desk — drop bags earlier OK)
 - **Check-out**: Sun Jun 14 by **11:00 AM**
 - **Closest U-Bahn**: Güterplatz (200m, U9 line). Skyline Plaza mall directly opposite.
@@ -647,10 +647,10 @@ This section consolidates the entire 9-day trip into one unified view. For full 
 | Category                                   | Low Estimate | High Estimate | Notes                                                                                                                      |
 | ------------------------------------------ | ------------ | ------------- | -------------------------------------------------------------------------------------------------------------------------- |
 | **Inter-city Transport**                   | €414.40      | €414.40       | 3 active legs: Eurostar €176.80 + TGV €108 + Lux→Breda €129.60 (TO BOOK). Frankfurt legs (€147.96) cancelled — sunk.       |
-| **Accommodation (5 nights)**               | €890.58      | €890.58       | Paris €640.58 + Luxembourg €250. Frankfurt €293.70 will refund (cancel by Jun 9 23:59).                                    |
+| **Accommodation (5 nights)**               | €890.58      | €890.58       | Paris €640.58 + Luxembourg €250. Frankfurt €293.70 ✅ **CANCELLED Jun 3, free of charge** — no charge to card.              |
 | — Paris (3 nights)                         | €640.58      | €640.58       | **Hotel le Relais Saint Charles — BOOKED** (€640.58 total, NON-REFUNDABLE, Trip.com 1658111551817085, paid PayPal)         |
 | — Luxembourg (2 nights)                    | €250         | €250          | **Appartement à Bonnevoie (Airbnb) — BOOKED** (€250 total, code HMY5YR3QC3) — keep as-is                                   |
-| — ~~Frankfurt (3 nights)~~                 | —            | —             | **CANCEL by Jun 9 23:59** for full €293.70 refund. Booking.com 5126519788, PIN 8038.                                       |
+| — ~~Frankfurt (3 nights)~~                 | —            | —             | ✅ **CANCELLED Jun 3, 2026** — free of charge, €0 charged. Booking.com 5126519788, PIN 8038.                                |
 | — Fri-Sun (Jun 12-14)                      | TBD          | TBD           | Pending wife discussion                                                                                                    |
 | **Attractions & Museums**                  | €214         | €214          | Paris €190-200 + Luxembourg Casemates €16. Frankfurt attractions dropped. (Frankfurt Card €45 — try to refund, else sunk.) |
 | — Paris                                    | €190         | €200          | Eiffel Tower (2nd fl + champagne), guided tour (Louvre+Montmartre), Orangerie                                              |
@@ -791,7 +791,7 @@ Eiffel Tower 2nd floor + champagne tickets purchased (2 adults, €89 total). No
 | Priority           | Action                                                 | Deadline                | Status                                                                                                       |
 | ------------------ | ------------------------------------------------------ | ----------------------- | ------------------------------------------------------------------------------------------------------------ |
 | 🔴 **DO TODAY**     | **Book Lux → Breda train** (17:11 Wed Jun 10, €129.60) | Today/tomorrow          | Standard fare €64.80/pp via b-europe.com or NS International. Lock before price rises.                       |
-| 🔴 **DO TODAY**     | **Cancel Citadines Frankfurt** on Booking.com          | **Jun 9 23:59 CEST**    | Booking.com conf. 5126519788, PIN 8038. Full refund €293.70.                                                 |
+| ✅ **DONE**         | **Cancel Citadines Frankfurt** on Booking.com          | ~~Jun 9 23:59 CEST~~    | ✅ **CANCELLED Jun 3, 2026** — free of charge, €0 charged. Conf. 5126519788, PIN 8038.                        |
 | 🟡 **EMAIL TODAY**  | **Request Frankfurt Card refund**                      | ASAP                    | Email frankfurt-card.com. Tickets #92605108796 (Tang), #92605108803 (Ngo). May be denied — try anyway.       |
 | 🟡 **TELL FRIEND**  | **Notify Luxembourg friend** of new departure          | This week               | Lunch + Chocolate House is the visit; you leave 17:11 Wed. No evening walk/dinner.                           |
 | 🟢 **DO Wed AM**    | Drop bags at **Luxembourg Gare lockers** Wed morning   | Wed Jun 10              | ~€5-7/day. Frees you up for Casemates and lunch unencumbered.                                                |
@@ -805,7 +805,7 @@ Eiffel Tower 2nd floor + champagne tickets purchased (2 adults, €89 total). No
 
 | Recover                                                                         | Lose                                         |
 | ------------------------------------------------------------------------------- | -------------------------------------------- |
-| Citadines refund: **+€293.70**                                                  | Lux → Frankfurt train: **−€39.98** (sunk)    |
+| Citadines refund: **+€293.70** ✅ confirmed (€0 charged, Jun 3)                  | Lux → Frankfurt train: **−€39.98** (sunk)    |
 | Frankfurt Card (maybe): **+€45**                                                | Frankfurt → Venlo train: **−€107.98** (sunk) |
 |                                                                                 | New Lux → Breda train: **−€129.60**          |
 | **Total recovery: €293.70-338.70**                                              | **Total new/sunk spend: €277.56**            |
