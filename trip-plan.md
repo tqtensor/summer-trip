@@ -114,17 +114,17 @@ The standard recommendation is 4 nights Paris. We chose 3-2-3 because:
 4. **Diminishing returns**: 3rd and 4th days in Paris often overlap; 3 focused days covers the essentials
 
 ### Schedule Overview (revised Jun 3, 2026)
-| Date       | Day   | Location           | Activity                                                                                            |
-| ---------- | ----- | ------------------ | --------------------------------------------------------------------------------------------------- |
-| Sat Jun 6  | Day 1 | Travel → Paris     | Arrive ~12:30, Eiffel Tower afternoon (walking, no metro)                                           |
-| Sun Jun 7  | Day 2 | Paris              | **Guided tour** (Louvre + Montmartre + Notre-Dame, via metro)                                       |
-| Mon Jun 8  | Day 3 | Paris              | Self-guided (Le Marais vintage shopping, Orangerie, Luxembourg Garden — **Uber, no metro**)         |
-| Tue Jun 9  | Day 4 | Paris → Luxembourg | Morning in Paris, TGV 10:40→12:51, afternoon+evening Luxembourg                                     |
-| Wed Jun 10 | Day 5 | Luxembourg → Breda | Casemates AM, long lunch with friend 12:30-15:00, Chocolate House, **17:11 train back, home 22:19** |
-| Thu Jun 11 | Day 6 | Breda              | **11:00 Breda commitment** — rest of day at home                                                    |
-| Fri Jun 12 | Day 7 | TBD                | Pending wife discussion (Ghent? Home? Other?)                                                       |
-| Sat Jun 13 | Day 8 | TBD                | Pending wife discussion                                                                             |
-| Sun Jun 14 | Day 9 | TBD                | Pending wife discussion                                                                             |
+| Date       | Day   | Location           | Activity                                                                                                                                           |
+| ---------- | ----- | ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Sat Jun 6  | Day 1 | Travel → Paris     | Arrive ~12:30, Eiffel Tower afternoon (walking, no metro)                                                                                          |
+| Sun Jun 7  | Day 2 | Paris              | **Guided tour** (Louvre + Montmartre + Notre-Dame, via metro)                                                                                      |
+| Mon Jun 8  | Day 3 | Paris              | Self-guided (Kalve Coffee → Rue de Turenne vintage incl. EREM + Fringe lunch, Orangerie, Jardin du Luxembourg + Saint-Germain — **metro all day**) |
+| Tue Jun 9  | Day 4 | Paris → Luxembourg | Morning in Paris, TGV 10:40→12:51, afternoon+evening Luxembourg                                                                                    |
+| Wed Jun 10 | Day 5 | Luxembourg → Breda | Casemates AM, long lunch with friend 12:30-15:00, Chocolate House, **17:11 train back, home 22:19**                                                |
+| Thu Jun 11 | Day 6 | Breda              | **11:00 Breda commitment** — rest of day at home                                                                                                   |
+| Fri Jun 12 | Day 7 | TBD                | Pending wife discussion (Ghent? Home? Other?)                                                                                                      |
+| Sat Jun 13 | Day 8 | TBD                | Pending wife discussion                                                                                                                            |
+| Sun Jun 14 | Day 9 | TBD                | Pending wife discussion                                                                                                                            |
 
 *Reference: [night-allocation-research.md](references/night-allocation-research.md)*
 
@@ -153,8 +153,8 @@ The standard recommendation is 4 nights Paris. We chose 3-2-3 because:
 ### Getting Around Paris
 - **Day 1 (arrival):** Walking — hotel is on Bd de Grenelle (15th arr.), ~10-12 min walk to Eiffel Tower / ~8 min to Champ de Mars. All Day 1 activities are walkable from there.
 - **Day 2 (tour day):** Metro with guide (tickets included in tour). Walk to La Motte-Picquet-Grenelle (Lines 6/8/10, ~250m); take Line 8 → transfer at Strasbourg-Saint-Denis to Line 4 → transfer at Marcadet-Poissonniers to Line 12 to Abbesses (~30-35 min, 2 transfers). Or Uber to Abbesses (~€20, 20-25 min) — recommended to avoid morning metro stress. Uber for evening outing (~€24-30 for 2 rides).
-- **Day 3 (self-guided):** **Uber for all cross-city moves** — safer than metro, ~€12-18 per ride from 15th arr., budget ~€60-75 total for 4-5 rides
-- **Metro note:** Metro OK when with a guide (Day 2). On self-guided days, prefer Uber for peace of mind (first-time visitors, pickpocketing concerns). Keep bags zipped and phones in front pockets on metro.
+- **Day 3 (self-guided):** **Metro all day** — buy a Navigo Easy day pass (~€8.65/pp Zone 1-2) or a carnet of 10 t+ tickets at La Motte-Picquet-Grenelle. Budget ~€20-25 total for 2 pax. ~4 rides covering 15th → Bastille → Marais → Concorde → Luxembourg/Saint-Germain → Chartier → home.
+- **Metro safety note:** Anti-theft bag under jacket, valuables in inner jacket pockets, phone in front pocket. Stay alert at busy interchanges (Châtelet, Gare du Nord, République, Strasbourg-Saint-Denis). Save Uber for late-night returns from risky lines (10th/18th/19th late evening) — otherwise metro is fine.
 - Walking is still the best way to explore within neighborhoods (Le Marais, Montmartre, etc.)
 
 ### Day 1 (Sat Jun 6): Arrival + Eiffel Tower & Seine
@@ -213,29 +213,32 @@ The standard recommendation is 4 nights Paris. We chose 3-2-3 because:
 
 **Day 2 costs (2 pax):** Tour ~€336, optional Seine cruise ~€32, meals ~€60-80, Uber ~€36-54 = **~€428-502**
 
-### Day 3 (Mon Jun 8): Le Marais Vintage Shopping, Orangerie & Luxembourg Garden
-*Full day — last day in Paris before departing Tue morning. Use Uber instead of metro for safe transport.*
+### Day 3 (Mon Jun 8): Rue de Turenne Vintage (EREM), Orangerie & Jardin du Luxembourg + Saint-Germain
+*Full day — last day in Paris before departing Tue morning. Metro for all moves (anti-theft bag + valuables in jacket).*
 
-**Transport strategy:** Uber for all cross-city moves (~€10-15 per ride). No metro needed. Budget ~€55-65 total for 2 pax (4-5 rides).
+**Transport strategy:** Metro all day, only 3 hops total (long walking stretches in between). Buy a **carnet (10 t+ tickets) or Navigo Easy day pass** at La Motte-Picquet-Grenelle. Single ticket €2.15, day pass Zone 1-2 €8.65/pp. Budget ~€20-25 total for 2 pax. Keep phones in front pockets and bag zipped/under jacket on platforms.
 
-| Time        | Activity                     | Details                                                                                                                                                                                                                                                                                                   |
-| ----------- | ---------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 09:00-09:30 | Breakfast                    | Boulangerie near hotel (~€5/pp)                                                                                                                                                                                                                                                                           |
-| 09:30       | Uber to Le Marais            | ~15 min, ~€12 from 15th arr.                                                                                                                                                                                                                                                                              |
-| 09:45-10:30 | Place des Vosges walk        | Paris's oldest planned square (free), Maison Victor Hugo, narrow medieval streets.                                                                                                                                                                                                                        |
-| 10:30-12:15 | **Vintage shopping**         | **Rue de Turenne** area — high-end vintage boutiques (open ~10:30). Hunt for tweed jackets, quiet luxury pieces, vintage Dior bags. Le Marais is Paris's top spot for curated vintage.                                                                                                                    |
-| 12:15-13:00 | Lunch                        | **L'As du Falafel** (Le Marais) — legendary loaded falafel <€10/pp                                                                                                                                                                                                                                        |
-| 13:00       | Uber to Musée de l'Orangerie | ~15 min, ~€12 from Le Marais. Drop at Place de la Concorde / Jardin des Tuileries entrance.                                                                                                                                                                                                               |
-| 13:30-15:00 | Musée de l'Orangerie         | **BOOKED** — Monet's Water Lilies (Nymphéas) in two oval rooms + Renoir, Cézanne, Modigliani, Picasso. Timed entry 13h30, €12.50/pp (€25 total). Tickets #73301535599447 (Tang), #73302688772354 (Ngo). Transaction ID 197297725. Non-exchangeable, non-refundable. Enter within 30 min of reserved time. |
-| 15:15       | Uber to 13th arr.            | ~15 min, ~€12 from Tuileries                                                                                                                                                                                                                                                                              |
-| 15:30-16:45 | Vietnamese food trip         | Paris's Chinatown (13th arr.). Visit **Pho Tai** (13 Rue Philibert Lucot) — regarded as best Vietnamese in Paris. Steaming pho, crispy spring rolls, banh cuon. Expect a queue. Alternative: **Pho Bida Viet Nam** (Rue Nationale).                                                                       |
-| 16:45       | Uber to Jardin du Luxembourg | ~10 min, ~€10 from 13th arr.                                                                                                                                                                                                                                                                              |
-| 17:00-18:00 | **Jardin du Luxembourg**     | Paris's prettiest park — flowerbeds, Fontaine de Medicis, palace gardens, ponds. Relaxed afternoon stroll.                                                                                                                                                                                                |
-| 18:15       | Uber/walk to dinner          | ~15 min Uber or walk from Luxembourg                                                                                                                                                                                                                                                                      |
-| 19:00-20:30 | Farewell Paris dinner        | **Le Bouillon Chartier** — iconic budget brasserie. Steak-frites, duck confit, escargot, table wine. ~€15-20/pp. A quintessential Paris experience.                                                                                                                                                       |
-| 20:30-21:30 | Evening Seine stroll         | **OPTIONAL** — Walk from Chartier to Pont des Arts or Île Saint-Louis (~20 min) for last Paris sunset views. Uber back to hotel (~€12). *Skip if done after a full day — Uber straight back from Chartier.*                                                                                               |
+| Time        | Activity                      | Details                                                                                                                                                                                                                                                                                                   |
+| ----------- | ----------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 08:20-08:30 | Walk to Kalve Coffee          | ~7 min walk from hotel along Bd de Grenelle → Rue Desaix.                                                                                                                                                                                                                                                 |
+| 08:30-09:50 | **Kalve Coffee Desaix**       | **40 Rue Desaix, 75015** — specialty coffee roaster, opens 08:00 Mon. Relaxed breakfast: filter coffee, espresso, pastries. ~€10-15/pp.                                                                                                                                                                   |
+| 09:50-10:05 | Walk to metro                 | ~7 min from Kalve back to La Motte-Picquet-Grenelle (Lines 6/8/10). Pick up day pass at the station.                                                                                                                                                                                                      |
+| 10:10       | Metro to Bastille             | La Motte-Picquet-Grenelle → **Line 8 dir. Pointe du Lac → Bastille** (~22 min, no transfer). Walk 5 min east to Place des Vosges.                                                                                                                                                                         |
+| 10:40-11:00 | Place des Vosges walk         | Paris's oldest planned square (free), Maison Victor Hugo exterior. Sits at the south end of Rue de Turenne — perfect launch point before the shops open at 11:00.                                                                                                                                         |
+| 11:00-12:30 | **Rue de Turenne vintage**    | **Walk south-to-north up Rue de Turenne, browsing vintage boutiques.** Anchor stop: **EREM Vintage, 132 Rue de Turenne, 75003** (wife's named target — opens 11:00, daily per IG @erem.vintage). Curated denim, leather, Americana. Several other vintage/concept shops along the way.                    |
+| 12:30-12:35 | Walk south to Fringe          | ~3 min walk back down Rue de Turenne from #132 → **Fringe, 106 Rue de Turenne, 75003** (wife's pick). Almost no detour — same street, just south.                                                                                                                                                         |
+| 12:35-13:05 | Lunch at Fringe               | **Fringe** — specialty espresso bar + light lunch (tartines €9 for two, salads €12, bowls). Open Mon 08:30-16:00. Quick service, ~€13-18/pp with drink.                                                                                                                                                   |
+| 13:05       | Metro to Concorde             | Walk 10 min south on Rue de Turenne to **Saint-Paul → Line 1 dir. La Défense → Concorde** (~8 min, direct). Walk 5 min to Orangerie. Arrive ~13:28.                                                                                                                                                       |
+| 13:30-15:00 | Musée de l'Orangerie          | **BOOKED** — Monet's Water Lilies (Nymphéas) in two oval rooms + Renoir, Cézanne, Modigliani, Picasso. Timed entry 13h30, €12.50/pp (€25 total). Tickets #73301535599447 (Tang), #73302688772354 (Ngo). Transaction ID 197297725. Non-exchangeable, non-refundable. Enter within 30 min of reserved time. |
+| 15:10       | Metro to Luxembourg Garden    | Concorde → **Line 12 dir. Mairie d'Issy → Notre-Dame-des-Champs** (~10 min, direct). Walk 5 min east to Jardin du Luxembourg.                                                                                                                                                                             |
+| 15:30-17:00 | **Jardin du Luxembourg**      | 6th arr., Latin Quarter / Saint-Germain border. Paris's prettiest park — flowerbeds, Fontaine de Medicis, palace gardens, model boat pond at the central basin. Take a green metal chair, sit by the basin, read or people-watch. Bring a snack from a boulangerie.                                       |
+| 17:00-17:45 | Saint-Germain-des-Prés stroll | Exit garden north → Église Saint-Sulpice (largest organ in France, free) → Place Saint-Sulpice → Rue Bonaparte. Browse antique shops, art galleries. Pass Café de Flore + Les Deux Magots exteriors (the Sartre/Hemingway haunts).                                                                        |
+| 17:45-18:30 | Café / pastry break           | **Pierre Hermé** (72 Rue Bonaparte) — legendary macarons & Ispahan pastries, takeaway. Or **Café de Flore** terrace for an apéritif (~€8 espresso, €15 glass of wine — pricey but iconic). Or any quiet bistro on Rue Mabillon.                                                                           |
+| 18:35       | Metro to dinner               | Saint-Germain-des-Prés → **Line 4 dir. Porte de Clignancourt → Strasbourg-Saint-Denis** (~12 min, direct). Walk 7 min to Chartier.                                                                                                                                                                        |
+| 19:00-20:30 | Farewell Paris dinner         | **Le Bouillon Chartier** (7 Rue du Faubourg Montmartre, 9th arr.) — iconic budget brasserie. Steak-frites, duck confit, escargot, table wine. ~€15-20/pp. A quintessential Paris experience.                                                                                                              |
+| 20:30-21:30 | Evening Seine stroll          | **OPTIONAL** — Walk south from Chartier to Pont des Arts or Île Saint-Louis (~20 min) for last Paris sunset views. Metro back: Pont Neuf L7 → Châtelet → L8 → La Motte-Picquet-Grenelle (~20 min). *Skip if done — Grands Boulevards L8 direct home from Chartier.*                                       |
 
-**Day 3 costs (2 pax):** Orangerie €26, meals ~€60-80, Uber rides ~€55-65, vintage shopping budget TBD = **~€141-171** (+ shopping)
+**Day 3 costs (2 pax):** Orangerie €26, Kalve breakfast + meals + café break ~€85-120, metro (day pass or carnet) ~€20-25, vintage shopping budget TBD = **~€131-171** (+ shopping)
 
 ### Paris Food Highlights
 
@@ -273,8 +276,8 @@ Paris has one of the best Vietnamese food scenes outside Vietnam, centered in th
 | Guided tour Day 2 (Louvre, Montmartre — BOOKED)                                                     | €336             |
 | Attractions booked separately (Eiffel Tower 2nd floor + champagne **BOOKED**, Orangerie **BOOKED**) | **€114**         |
 | Food (6 meals out + breakfasts)                                                                     | €200-260         |
-| Uber rides (Day 2 evening + Day 3 all day, longer routes from 15th arr.)                            | €90-110          |
-| **Paris Total (2 pax)**                                                                             | **€1,411-1,507** |
+| Local transport (Uber Gare du Nord arrival + Day 2 evening; Day 3 metro)                            | €50-65           |
+| **Paris Total (2 pax)**                                                                             | **€1,371-1,462** |
 
 *Note: The Day 2 guided tour replaces separate Louvre tickets (€44), Orangerie (€30), Sacré-Cœur dome (€12), Seine cruise (~€40), and metro pass (€60-80). Net cost increase vs. self-guided: ~€185-265 for 2 pax, in exchange for secured transport and guided experience.*
 
@@ -556,23 +559,26 @@ This section consolidates the entire 9-day trip into one unified view. For full 
 | 19:00-20:30 | Dinner (local bistro near hotel)                             | Paris 15th        |
 | 20:30-21:30 | Evening walk: Uber to Palais Garnier, Uber back **OPTIONAL** | Paris 9th         |
 
-### Day 3 — Mon Jun 8: Paris (Le Marais Vintage Shopping, Orangerie & Luxembourg Garden — **Uber, no metro**)
-| Time        | Activity                                                                                             | Location         |
-| ----------- | ---------------------------------------------------------------------------------------------------- | ---------------- |
-| 09:00-09:30 | Breakfast (boulangerie)                                                                              | Paris 15th       |
-| 09:30       | Uber to Le Marais (~€15-18)                                                                          | Paris 15th → 4th |
-| 09:45-10:30 | Place des Vosges walk                                                                                | Paris 3rd/4th    |
-| 10:30-12:15 | **Vintage shopping on Rue de Turenne** (high-end vintage boutiques, quiet luxury, Dior vintage bags) | Paris 3rd/4th    |
-| 12:15-13:00 | Lunch at L'As du Falafel                                                                             | Paris 4th        |
-| 13:00       | Uber to Musée de l'Orangerie (~€12)                                                                  | Paris 4th → 1st  |
-| 13:30-15:00 | Musée de l'Orangerie (**BOOKED** 13h30, tickets #733...447 / #733...354)                             | Paris 1st        |
-| 15:15       | Uber to 13th arr. (~€12)                                                                             | Paris 1st → 13th |
-| 15:30-16:45 | Vietnamese food in 13th arr. (Pho Tai)                                                               | Paris 13th       |
-| 16:45       | Uber to Jardin du Luxembourg (~€10)                                                                  | Paris 13th → 6th |
-| 17:00-18:00 | **Jardin du Luxembourg** (Medici Fountain, palace gardens, relax)                                    | Paris 6th        |
-| 18:15       | Uber/walk to Le Bouillon Chartier                                                                    | Paris 6th → 10th |
-| 19:00-20:30 | Farewell dinner at Le Bouillon Chartier                                                              | Paris 10th       |
-| 20:30-21:30 | Evening Seine stroll, Uber back to hotel (~€15-18) **OPTIONAL**                                      | Paris 1st/4th    |
+### Day 3 — Mon Jun 8: Paris (Kalve Coffee → Rue de Turenne Vintage incl. EREM, Orangerie & Jardin du Luxembourg + Saint-Germain — **metro all day**)
+| Time        | Activity                                                                                        | Location         |
+| ----------- | ----------------------------------------------------------------------------------------------- | ---------------- |
+| 08:20-08:30 | Walk to Kalve Coffee (~7 min along Bd de Grenelle → Rue Desaix)                                 | Paris 15th       |
+| 08:30-09:50 | **Kalve Coffee Desaix** (40 Rue Desaix) — breakfast + filter coffee                             | Paris 15th       |
+| 09:50-10:05 | Walk back to La Motte-Picquet-Grenelle, buy metro day pass                                      | Paris 15th       |
+| 10:10       | Metro L8 La Motte-Picquet-Grenelle → Bastille (~22 min, direct)                                 | Paris 15th → 4th |
+| 10:40-11:00 | Place des Vosges walk (south end of Rue de Turenne)                                             | Paris 3rd/4th    |
+| 11:00-12:30 | **Rue de Turenne vintage walk — anchor: EREM, 132 Rue de Turenne** (wife's target; opens 11:00) | Paris 3rd        |
+| 12:30-12:35 | Walk south ~3 min on Rue de Turenne to Fringe (#106, same street)                               | Paris 3rd        |
+| 12:35-13:05 | Lunch at **Fringe** (106 Rue de Turenne — specialty coffee + tartines/salads)                   | Paris 3rd        |
+| 13:05       | Walk 10 min to Saint-Paul → **Metro L1 → Concorde** (~8 min, direct)                            | Paris 3rd → 1st  |
+| 13:30-15:00 | Musée de l'Orangerie (**BOOKED** 13h30, tickets #733...447 / #733...354)                        | Paris 1st        |
+| 15:10       | Metro L12 Concorde → Notre-Dame-des-Champs (~10 min, direct)                                    | Paris 1st → 6th  |
+| 15:30-17:00 | **Jardin du Luxembourg** (Medici Fountain, palace gardens, basin chairs, relax)                 | Paris 6th        |
+| 17:00-17:45 | Saint-Germain-des-Prés stroll (Saint-Sulpice, Café de Flore exterior, galleries)                | Paris 6th        |
+| 17:45-18:30 | Café/pastry break (Pierre Hermé or Café de Flore terrace)                                       | Paris 6th        |
+| 18:35       | Metro L4 Saint-Germain-des-Prés → Strasbourg-Saint-Denis (~12 min), walk to Chartier            | Paris 6th → 9th  |
+| 19:00-20:30 | Farewell dinner at Le Bouillon Chartier                                                         | Paris 9th        |
+| 20:30-21:30 | Evening Seine stroll, metro L8 home from Grands Boulevards **OPTIONAL**                         | Paris 1st/4th    |
 
 ### Day 4 — Tue Jun 9: Paris → Luxembourg City (Travel + Evening Exploring)
 | Time        | Activity                                                            | Location                  |
